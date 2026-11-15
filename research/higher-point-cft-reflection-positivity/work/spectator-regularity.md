@@ -4,6 +4,8 @@ Status: a conformal differential obstruction and a local single-channel counterm
 
 The [source-descendant theorem](descendant-convergence.md) controls every fused-source derivative with the literal primary-and-level grouping, and the Ward argument controls every spectator derivative when there are at most three spectator positions. For four or more spectators, finite source-coefficient structure, all simultaneous Ward identities, all total-spectator Casimirs, and analyticity of the summed correlator still do not suffice by themselves. The obstruction below is specific to conformal coefficient functions: arbitrary spectator-only cross-ratio multipliers survive the full source descendant expansion.
 
+The later [low-point normality theorem](low-point-normality.md) upgrades the at-most-three-spectator case to local \(\ell^1\)-valued holomorphic convergence. It also gives such continuation along conformal orbits for larger spectator sets, but leaves the invariant cross-ratio directions below untouched.
+
 ## Invariant multiplier
 
 Let \(y=(y_1,\ldots,y_m)\) be the spectator positions, with \(m\geq4\). On a generic separated configuration neighborhood, choose a nonconstant spectator-only conformal invariant \(u(y)\), for example

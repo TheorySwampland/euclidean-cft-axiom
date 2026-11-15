@@ -1,6 +1,6 @@
 # Compatibility map
 
-Status: synthesis of the exploration through the twelfth batch, 2026-11-15. The fixed CFT proposition remains unresolved. This map distinguishes constructed counterexamples to auxiliary implications from candidates satisfying the actual CFT axioms.
+Status: synthesis of the exploration through the thirteenth batch, 2026-11-15. The fixed CFT proposition remains unresolved. This map distinguishes constructed counterexamples to auxiliary implications from candidates satisfying the actual CFT axioms.
 
 ## Counterexample scope
 
@@ -28,7 +28,8 @@ There is now an [admissible positive comparison hierarchy](primary-sum-boundary.
 The current positive results give increasingly strong control without establishing the full norm identification.
 
 * The source identifies one- and two-insertion states with a positive Hilbert space.
-* [Descendant convergence](descendant-convergence.md) now justifies every finite source-position derivative in the original grouped OPE ball. Ward identities extend this to all coordinate derivatives through five insertion positions. General higher-point spectator derivatives are still separate.
+* [Descendant convergence](descendant-convergence.md) justifies every finite source-position derivative in the original grouped OPE ball. The new [low-point complex normality theorem](low-point-normality.md) gives local \(\ell^1\)-valued holomorphy in all coordinates through five insertion positions, including a spectator-label-independent domain. General higher-point spectator derivatives remain separate.
+* [Primary iterates](primary-iterate.md) now represent the actual six-point seed as either of two successive absolute sums of Hilbert Gram entries after resumming every fixed primary's descendants. Only the primary-label iterates are asserted; a joint primary sum and the full Hilbert norm identification are still unproved.
 * [Conserved-current flux](current-charge.md) gives a finite local charge action, selecting energy \(\Delta_A+s-1-p\) for a degree-\(p\) conformal Killing tensor, and exact all-point Ward identities. It does not identify every conserved spin-two current with the full translation generator.
 * [Charge adjoints and mixed constraints](charge-algebra.md) give essentially selfadjoint Hermitian zero-grade charges and a positive mixed commutator matrix on scalar-primary spaces with \(0<h\leq d\). These are constraints on finite local charge images, not arbitrary separated words.
 * [The separated-spectrum theorem](separated-spectrum-cft.md) proves the full all-point conclusion if each fixed primary pair's accessible distinct OPE energies have a positive minimum gap. The gap may depend on the pair; this additional condition is not an axiom of the fixed problem.
@@ -71,6 +72,8 @@ A concrete sufficient statement is
 on an open family of actual two-field configurations. The [pair-domain proof](pair-domain.md) shows exactly how this gives a local positive kernel after additional source contraction. This remains a target, not an assumption or a necessary reformulation of the original proposition.
 
 The new alternative is a uniform distribution estimate on the imaginary radial-time continuation of \(\langle q,W\rangle\), with its bound proportional to the one-field Hilbert norm \(\|q\|\). These scalar functions use four-point data. [The radial-phase proof](radial-phase-criterion.md) makes smooth finite OPE weights converge in Hilbert norm after extra contraction. It tolerates near-degenerate cancellations which make every sharp cutoff norm unbounded. Establishing that uniform estimate from all-channel consistency is an open task.
+
+The derived primary-iterate representation supplies a second alternative: bounded Hilbert norms of complete-primary partial sums of each actual triple. Its entries use genuine fixed-family vectors and four-point norms. Unlike an assumed repeated OPE, the descendant reorganization is proved using five-point complex normality and the family frame. The remaining bound is solely on the infinite primary sum.
 
 Equivalently, every completed Hilbert probe \(q\) must give a tempered locally finite source-energy distribution. The Baire lemma upgrades that all-probe assertion to the uniform bound, but finite-energy probes alone do not satisfy its complete-space hypothesis. Every finite collection of full conformal families is now controlled at one common sufficient damping margin. The missing uniformity is in the infinite primary sum.
 

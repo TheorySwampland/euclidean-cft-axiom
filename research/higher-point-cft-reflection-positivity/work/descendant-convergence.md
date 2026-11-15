@@ -4,6 +4,8 @@ Status: a proof of the source-descendant extension of the single-pair OPE, and a
 
 The useful conclusion is stronger than the initial Baire-plus-extra-contraction argument: for fixed ordinary spectator insertions and a fixed OPE center, every finite derivative in either of the two fused source positions converges absolutely throughout the original open OPE ball. Convergence and its differentiated version are locally uniform in the source positions. A finite-level Ward argument then handles all coordinate derivatives in correlators with at most five insertion positions. For an unrestricted number of spectators, spectator differentiation remains a separate issue.
 
+The subsequent [complex normality theorem](low-point-normality.md) strengthens this result: it makes the sequence of grouped terms locally holomorphic with values in \(\ell^1\) in all coordinates through five points. Its proof analytically exponentiates the finite level-shift Ward action derived here. The unrestricted spectator cross-ratio directions remain outside that result.
+
 ## Statement
 
 Fix two primary components \(\mathcal O_i,\mathcal O_j\), an OPE center \(z\), and finitely many ordinary primary/component spectators outside \(B(z,R)\). Write the literal grouped expansion as
