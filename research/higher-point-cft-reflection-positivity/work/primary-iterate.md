@@ -176,6 +176,8 @@ Lower-word states may be included by their established Hilbert vectors. Analytic
 
 The estimate concerns the actual source vectors and requires neither a trace bound nor a sum of absolute family norms. It is not claimed to be necessary, or to follow automatically from a bound for a different cutoff order. The original total-energy cutoff and the complete-primary cutoff can retain different cancellations under an unbounded field.
 
+The subsequent [finite-level transfer formula](finite-level-transfer.md) gives an explicit stronger sufficient condition for absolute Hilbert convergence, retaining the weights \(\|P_ku\|\) of the actual source. Its remaining four-point quantities involve only normalized levels \(0,\ldots,2(d-1)\) of each primary. Their weighted sum is not yet bounded by crossing.
+
 There is one useful algebraic distinction: the complete-family projection
 \(\Pi_L=\sum_{\Delta_k\leq L}P_k\) commutes with \(P_\mu,K_\mu,D,M_{\mu\nu}\) on the one-field algebraic domain. Thus \(S_L=e^{-aD}\psi(e)e^{-\beta D}\Pi_Lu\), with the finite-family interpretation already proved, retains entire conformal modules. A total-energy cutoff cuts those modules. This does not make \(\Pi_L\) commute with the inserted field \(\psi\), and it gives no norm estimate by itself.
 

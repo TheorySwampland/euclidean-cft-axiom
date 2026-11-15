@@ -2,6 +2,8 @@
 
 Status: complete unconditional extension of [the scalar-family estimate](scalar-family-transfer.md) to arbitrary primary spin, obtained on 2026-11-15; not independently reviewed. A Casimir argument gives a polynomial descendant-frame bound, and the identity-field OPE supplies a primary-independent complex radius. One outgoing radial margin therefore works for every fixed family, while the bound constants still depend on the primary and the four-point data. The infinite-primary uniformity problem and the original all-point proposition remain unresolved.
 
+The later [finite-level refinement](finite-level-transfer.md) gives a uniform higher-level frame by retaining normalized levels \(0,\ldots,2(d-1)\) as finite input data. It replaces the primary-dependent inverse-frame constant below by an explicit finite-level four-point quantity and gives an actual-source weighted sufficient criterion. The argument here remains the simpler route to fixed-family boundedness.
+
 ## Statement
 
 Fix a primary multiplet \(A\) with dimension \(\Delta\), finite irreducible rotation type \(R\), and positive conformal descendant module \(\mathcal H_A\) after null quotient. Let \(P_A\) project onto that complete module. There is \(a_d<\infty\), depending only on the spacetime dimension and the fixed unit-radius coordinate convention, such that for any fixed field component \(\psi(e)\), any \(b>0\), and \(a>a_d\),

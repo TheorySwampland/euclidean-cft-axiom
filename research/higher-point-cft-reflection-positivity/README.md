@@ -1,6 +1,6 @@
 # Higher-point CFT reflection positivity
 
-Status: active exploration, updated 2026-11-15. The fixed CFT proposition is **unresolved**: no proof under its exact assumptions and no admissible counterexample have been obtained. The thirteenth batch proved locally holomorphic \(\ell^1\) OPE convergence through five points and used it to derive exact descendant-resummed primary iterates for six-point functions on a contracted seed. The remaining sum over primary families is not controlled in Hilbert norm. Mathematical results below are research derivations, not independently reviewed results.
+Status: active exploration, updated 2026-11-15. The fixed CFT proposition is **unresolved**: no proof under its exact assumptions and no admissible counterexample have been obtained. The fourteenth batch reduced each complete-family transfer bound to four-point data from the first \(2d-1\) normalized descendant levels, with uniform higher-level frame and summation factors. It gives an explicit actual-source weighted primary criterion, whose convergence remains unproved. Mathematical results below are research derivations, not independently reviewed results.
 
 ## Entry
 
@@ -10,6 +10,7 @@ The [compatibility map](work/compatibility-map.md) is the compact guide to which
 
 ## Result
 
+* [Uniform finite-level reduction](work/finite-level-transfer.md): the vector tensor-product rule and level-one positivity give \(\sum_\mu P_\mu K_\mu\geq n[n-2(d-1)]\) at level \(n\). A frame based on level \(2(d-1)\) controls every higher level without a primary-dependent inverse-frame factor. The complete transfer norm is bounded by a finite-level four-point quantity \(B_A\); an explicit sufficient sum retains the actual pair weights \(\|P_ku\|\).
 * [Low-point complex normality](work/low-point-normality.md): source polynomial bounds and finite level-shift Ward evolution make the grouped OPE an \(\ell^1\)-valued holomorphic map in all coordinates through five insertion positions. The local complex domain can be chosen independently of spectator field labels, while its norm bound cannot. This justifies compact smearing and bounded analytic functionals on those OPEs.
 * [Descendant-resummed primary iterate](work/primary-iterate.md): on a sufficiently contracted six-point seed, every fixed primary contribution is a genuine Hilbert vector, and both successive absolutely convergent primary sums reproduce the actual correlator. Descendant resummation within each primary is derived. A bound on the actual complete-primary partial sums would imply six-point positivity; no such bound or simultaneous primary convergence is proved.
 * [Primary-sum boundary](work/primary-sum-boundary.md): a locally finite countable generalized-free hierarchy with multiplicity \(\lceil e^{n^2}\rceil\) at dimension \(n\) satisfies the weak axioms and full positivity, yet has no finite thermal trace. A fixed doubly damped field is bounded but not Hilbert–Schmidt. Consequently, summing the separate family Hilbert–Schmidt bounds is an unnecessarily strong target.
@@ -59,6 +60,8 @@ The [compatibility map](work/compatibility-map.md) is the compact guide to which
 Use the **full CFT consistency relations** to decide whether the completion mechanism can occur. The actual-pair estimate now excludes high-source contamination of every fixed outgoing energy sector, including descendants and spin. A remaining failure of the canonical reduced-word norm must escape to unbounded output energy.
 
 The full-family estimate now controls all output descendant levels of every primary below any fixed dimension cutoff, including spin. The same sufficient outgoing margin works for every cutoff. Its Casimir-frame proof and identity-OPE complexification need no spectral gap or density bound. The unresolved step is controlling the constants, or another suitable summed norm, as the primary cutoff tends to infinity.
+
+The new finite-level formula removes a separate representation-dependent inverse-frame constant from that task. It bounds the whole family using \(B_A(R;\psi,b)\), a four-point quantity on normalized levels \(0,\ldots,2(d-1)\). The number of levels is fixed, although their dimensions may grow with the primary. The sufficient actual-source condition is equation (15) of [finite-level-transfer.md](work/finite-level-transfer.md); crossing has not yet bounded its weighted primary sum.
 
 The six-point representation can now be organized entirely by complete source primary families. Five-point complex normality justifies applying a fixed damped descendant functional to the opposite OPE, yielding exact primary iterates with actual Hilbert Gram entries. A concrete alternative target is \(\sup_L\|\sum_{\Delta_k\leq L}V_k(W)\|<\infty\) for the actual triple, where every \(V_k\) already includes its descendants. These primary cutoffs preserve entire conformal modules. They must not be silently identified with a different cutoff order.
 
