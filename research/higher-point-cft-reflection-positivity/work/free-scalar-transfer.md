@@ -259,6 +259,8 @@ This equivalence does not settle positivity on \(\mathcal K\). Nor is a new inde
 
 ## Scope and general obstruction
 
+The subsequent [generalized-free factorization theorem](gaussian-factorization.md) extends the oscillator and all-point reduction to a long scalar with exact generalized-free self-four-point data. It uses the full mixed transition rule and the two cylinder frequency classes; residual-pair OPE induction replaces the harmonic Liouville argument.
+
 This proves the previously missing interval-growth estimate for an insertion at the scalar unitarity bound. It also implies the primary-cutoff criterion for every triple containing such an insertion. The separate polyharmonic replacement argument proves the larger family of arbitrary words with at most two other fields.
 
 The essential feature is the finite singularity of \(\varphi\varphi\): after subtracting its identity Green kernel, the four-point function is harmonic across the diagonal, so radial mode extraction has only the central jump (10). A generic scalar has no harmonic null equation. Its self-OPE can contain infinitely many noninteger homogeneities and does not supply this oscillator commutator or the number-energy inequality. Extending the mechanism to those fields remains open.

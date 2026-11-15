@@ -4,7 +4,7 @@ Status: a restricted rigidity theorem under the exact weak axioms, obtained on 2
 
 The subsequent [spinning extension](spinning-gaussian-extension.md) proves the corresponding result for an adjoint-closed bosonic tensor multiplet whose complete tensor four-point kernel is Gaussian. Its additional work controls the conformal-frame boost and matrix spectral measure.
 
-The later [mixed spectral restriction](gaussian-spectral-restriction.md) derives the full scalar radial transition rule \(E-h=\pm(\delta+\ell+2n)\) on arbitrary incoming modules. In particular, every mixed pair \(\psi\times A\) has separated accessible energy classes, although a full residual-algebra factorization is still separate.
+The later [mixed spectral restriction](gaussian-spectral-restriction.md) derives the full scalar radial transition rule \(E-h=\pm(\delta+\ell+2n)\) on arbitrary incoming modules. Every mixed pair \(\psi\times A\) has separated accessible energy classes. The subsequent [factorization theorem](gaussian-factorization.md) then proves the full oscillator and all-point residual decomposition inside the original hierarchy.
 
 ## Statement and input
 

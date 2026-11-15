@@ -1,6 +1,6 @@
 # Continuation from the Gaussian transition rule
 
-Working derivation, 2026-11-15. The established input is [the full angular selection rule](../work/gaussian-spectral-restriction.md), not merely its scalar-to-scalar case. The steps below have been worked out as a proposed proof route but have not yet been promoted to the result index. The unrestricted reflection-positivity problem remains open.
+Working derivation, 2026-11-15, retained as the original continuation outline. The argument is now completed in [the generalized-free factorization theorem](../work/gaussian-factorization.md), including the global commutator, domains of the mixed mode identity, residual pair closure, and all-point factorization. Prospective language below records its earlier form. The unrestricted reflection-positivity problem remains open.
 
 ## Global cylinder commutator
 

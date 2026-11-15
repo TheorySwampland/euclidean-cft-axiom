@@ -272,8 +272,8 @@ Every primary multiplicity space is finite, so diagonalization exhausts its char
 
 This does not set the current field itself to zero. A generalized-free conserved vector can exist while all its local sphere charges vanish. The argument uses \(d\geq3\) in the spatial decay (16), and makes no assertion about two-dimensional current algebras.
 
-## Remaining mode question
+## Mode continuation
 
-Equation (14b) gives the full generalized-free radial creation/annihilation spectrum on arbitrary incoming modules. A remaining step is to extract the global cylinder mode commutator from the known common-chart commutator and this two-class time spectrum. It would then permit the finite-energy oscillator decomposition used at the harmonic endpoint. That global commutator, the Fock-factor decomposition on arbitrary incoming primary modules, and an all-point residual-algebra factorization have not been proved in this note.
+Equation (14b) gives the full generalized-free radial creation/annihilation spectrum on arbitrary incoming modules. The subsequent [factorization theorem](gaussian-factorization.md) completes this continuation: the two frequency classes extend the common-chart commutator to the whole cylinder, mode extraction gives oscillator CCR, and the joint mode-vacuum fields supply an all-point factorization. The resulting positivity reduction leaves their original residual correlators as the unresolved part.
 
 The established restrictions already involve arbitrary external field labels. They show that the successful Gaussian field bound constrains mixed OPE data more sharply than a polynomial estimate alone, but do not control the general non-Gaussian triple needed for the original six-point milestone.
