@@ -4,6 +4,8 @@ Status: complete abstract construction from this exploration, 2026-11-15; not in
 
 The construction was developed jointly with the root research agent. It strengthens [the radial semigroup counterexample](semigroup-seed.md), whose ground-state coordinate synthesis fails, and [the fixed-source construction](fusion-order-fixed-source.md), which does not itself have an open source-parameter family.
 
+The subsequent [operator-extension construction](pair-operator-extension.md) preserves this complete open family while realizing the reduced vectors with one real symmetric field and one selfadjoint extension containing every radial Hilbert source. The remaining defect is exactly a Green form with the damped output probe. Thus common Hermiticity and source-domain selfadjointness do not repair this abstract implication either; the actual conformal and crossing requirements are still absent.
+
 ## Statement
 
 There exist a real Hilbert space, subsequently complexified,

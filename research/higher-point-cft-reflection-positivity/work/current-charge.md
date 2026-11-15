@@ -2,6 +2,8 @@
 
 Status: the locked weak axioms imply an exact finite local sphere-flux action and all-point charge Ward identities for conserved symmetric traceless currents. This closes the integration gap identified in [the crossing-ray construction](crossing-realization.md). It does not close the charge action on the selected heavy scalar or classify completions of the ray. Complete Gaussian realizations of its dimension-four version exist for every \(0\leq\lambda\leq1\); the analysis below does not decide whether \(\lambda>1\) has a complete weak-CFT realization. Recorded 2026-11-15; not independently reviewed.
 
+The subsequent [charge-algebra note](charge-algebra.md) derives exact radial adjoints, essential self-adjointness of Hermitian zero-grade charges, and mixed-current inequalities on scalar-primary spaces with \(0<h\leq d\). The separate [pair-cover theorem](pair-cover-positivity.md) enforces positive \(H\)-only words through length four in any full completion of the integer-spectrum ray.
+
 The [fixed proposition](../input/108-higher-point-cft-reflection-positivity.md) and [input guide](../input/README.md) govern this argument. The inputs beyond the literal source axioms are previously derived consequences, namely [all-point null decoupling](cft-specific-route.md) and [source-local uniform single-pair convergence](descendant-convergence.md). No positivity of higher words, local stress tensor, uniqueness of a spin-two current, or simultaneous cluster expansion is assumed.
 
 ## Flux theorem

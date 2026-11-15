@@ -4,6 +4,8 @@ Status: complete conditional derivation, 2026-11-15; not independently audited. 
 
 This is a restricted affirmative theorem. The extra spectral condition is absent from the fixed proposition, whose general case remains unresolved.
 
+A subsequent [pair-cover consequence](pair-cover-positivity.md) uses the same analytic machinery without imposing separation on every pair. It proves mixed positivity for all words of length at most two, triples containing a separated pair, and quadruples covered by two separated pairs. Output-field OPEs outside those distinguished pairs remain unrestricted.
+
 ## Statement
 
 Fix a system in the class of the fixed proposition. For a pair of primary multiplets \(p,q\), let \(\Lambda_{pq}\) be the set of distinct energies

@@ -1,6 +1,6 @@
 # Compatibility map
 
-Status: synthesis of the exploration through the seventh batch, 2026-11-15. The fixed CFT proposition remains unresolved. This map distinguishes constructed counterexamples to auxiliary implications from candidates satisfying the actual CFT axioms.
+Status: synthesis of the exploration through the eighth batch, 2026-11-15. The fixed CFT proposition remains unresolved. This map distinguishes constructed counterexamples to auxiliary implications from candidates satisfying the actual CFT axioms.
 
 ## Counterexample scope
 
@@ -10,6 +10,7 @@ Status: synthesis of the exploration through the seventh batch, 2026-11-15. The 
 | [Fixed-spectrum extension](fixed-spectrum-approximation.md) | The negative scalar seed exists on every prescribed locally finite spectrum containing infinitely many distinct fractional-class integer tails | Coefficients are freely chosen, without canonical conformal descendant linkage or crossing |
 | [Radial semigroup seed](semigroup-seed.md) | Adds a positive discrete-spectrum semigroup and all positive radial separations | It fails the source expansion against its own lowest-energy one-field probe, as proved in [spectral-residue.md](spectral-residue.md) |
 | [Both fusion orders](fusion-order-lemma.md) | Finite coordinate synthesis, both indicated fusion orders, a holomorphic Hilbert-valued coefficient vector, finite inner sums, and absolute outer sums still coexist with a negative kernel | The finite-band coefficients are not actual primary/descendant intertwiners and have no crossing-consistent full hierarchy |
+| [Common selfadjoint extension](pair-operator-extension.md) | Adds one symmetric field matrix, genuine radial Hilbert sources, and one selfadjoint extension containing every source holomorphically; the same negative open kernel survives as a Green form | The damped output probes violate that extension's boundary condition; conformal intertwiners and the other Euclidean channels remain absent |
 | [Meromorphic completion](meromorphic-completion.md) | A local completion has exact \(SL(2)\) generators and all positive radial times, with extra representation sectors | It is not a signed correlator hierarchy; global configuration coverage and canonical absolute OPE convergence are not supplied |
 | [Ward-only coefficients](conformal-intertwiner.md) | Positive conformal modules and common cyclic scalar three-point constants allow arbitrarily large heavy diagonal entries | Four-point crossing has not been solved |
 | [Ordered \(SL(2)\) crossing family](mixed-crossing-example.md) | Exact positive one-dimensional blocks and the ordered four-point crossing equation allow arbitrary amplitude | No complete hierarchy or higher-dimensional conformal-block/permutation completion |
@@ -27,7 +28,9 @@ The current positive results give increasingly strong control without establishi
 * The source identifies one- and two-insertion states with a positive Hilbert space.
 * [Descendant convergence](descendant-convergence.md) now justifies every finite source-position derivative in the original grouped OPE ball. Ward identities extend this to all coordinate derivatives through five insertion positions. General higher-point spectator derivatives are still separate.
 * [Conserved-current flux](current-charge.md) gives a finite local charge action, selecting energy \(\Delta_A+s-1-p\) for a degree-\(p\) conformal Killing tensor, and exact all-point Ward identities. It does not identify every conserved spin-two current with the full translation generator.
+* [Charge adjoints and mixed constraints](charge-algebra.md) give essentially selfadjoint Hermitian zero-grade charges and a positive mixed commutator matrix on scalar-primary spaces with \(0<h\leq d\). These are constraints on finite local charge images, not arbitrary separated words.
 * [The separated-spectrum theorem](separated-spectrum-cft.md) proves the full all-point conclusion if each fixed primary pair's accessible distinct OPE energies have a positive minimum gap. The gap may depend on the pair; this additional condition is not an axiom of the fixed problem.
+* [Pair-cover positivity](pair-cover-positivity.md) needs separation only for the selected source pairs: arbitrary words of length at most two, triples containing such a pair, and quadruples covered by two such pairs form one positive mixed family. It forces positive \(H\)-only words through length four in any full completion of the integer-spectrum crossing ray.
 * [Exact probe completeness](spectral-residue.md) says that an ordinary finite word with every one-field primary/descendant coefficient zero has all spectator pairings zero. A finite word with finite spectral support is the corresponding finite local-field state and has positive norm.
 * [Low-point null decoupling](cft-specific-route.md) now includes arbitrary descendant constituents and isolated null derivative jets in words of length at most two. It still does not imply continuity on norm-small nonzero sequences.
 * [The actual-pair estimate](pair-domain.md) controls the complete source tail at each fixed outgoing energy cutoff, including descendants and spin. It prevents high incoming blocks from creating a nonzero contribution at fixed outgoing energy.
@@ -36,6 +39,8 @@ The current positive results give increasingly strong control without establishi
 * [Analytic propagation](analytic-route.md) extends a positive open kernel to the whole connected test domain. It cannot create the initial positive region.
 
 The abstract construction with both fusion orders has a small Hilbert coefficient vector but a negative prescribed kernel. Thus proving square summability of the coefficients alone would still leave a logical step: the source cutoff limit must equal the Hilbert pairing of those coefficients. Canonical boundedness or an appropriately justified replacement approximation would establish that identification.
+
+The selfadjoint-extension refinement now expresses this difference as a Green form between a source and a damped output probe. It is possible for every source to belong to one selfadjoint extension while the probes fail its boundary condition. Source-domain membership alone is therefore insufficient even when it holds holomorphically on the full open parameter family.
 
 ## Current missing statement
 
@@ -65,3 +70,7 @@ On the infinite-class side, [the compact analytic extraction obstruction](fracti
 The [spectator-channel construction](spectator-regularity.md) similarly prevents deriving full spectator convergence from source descendant structure and total conformal differential equations alone. Its uncontrolled functions depend on spectator-only cross ratios. Additional pair-channel identities must constrain them. Baire supplies distributional derivatives on a dense open region, but not pointwise absolute differentiated sums.
 
 Further generic matrix conditions should be tested against the strongest construction above before being treated as a new route. The unresolved information is the common conformal intertwiner and all-channel OPE consistency for an actual hierarchy, especially when both source and output energies grow.
+
+For the crossing-ray completion route, the new positive family excludes a negative \(H\)-only six- or eight-point Gram test in an admissible completion. The finite charge constraints concern additional mixed scalar/current data, which the selected self-correlator does not fix. The free matrix-current example in [the charge-algebra note](charge-algebra.md) also excludes assuming a commutative associative product on the entire spin-two primary sector.
+
+More generally, a negative test through three insertions per word must include a triple with no separated pair: all three pair channels of that triple must have infinitely many accessible fractional classes. This is stronger than merely requiring one nonseparated pair somewhere in the theory.
