@@ -1,6 +1,6 @@
 # CFT consistency route
 
-Status: two all-point decoupling lemmas established; higher-point positivity remains unproved. Recorded 2026-11-15. This route uses the complete correlation hierarchy and exact spectator OPE consistency, rather than a generic matrix summation argument. It does not add an axiom to [the fixed proposition](../input/108-higher-point-cft-reflection-positivity.md).
+Status: all-point decoupling established for null finite combinations of words with at most two insertions, including arbitrary descendants; higher-point positivity remains unproved. Recorded 2026-11-15, with the descendant extension added in the sixth batch. This route uses the complete correlation hierarchy and exact spectator OPE consistency, rather than a generic matrix summation argument. It does not add an axiom to [the fixed proposition](../input/108-higher-point-cft-reflection-positivity.md).
 
 ## Starting point
 
@@ -208,6 +208,32 @@ Moving an extra conjugate pair far from an already positive lower-point cluster,
 
 Thus the most useful CFT-specific result obtained here is exact all-point propagation of null relations. A successful continuation of this route should turn that exact statement into quantitative continuity on the completed low-point Hilbert space, using crossing or additional analytic structure already implied by the stated axioms. Merely assuming such continuity would strengthen the problem.
 
-## Scope limitation
+## Descendant null word
 
-An arbitrary null finite derivative jet of a two-insertion state at one fixed configuration need not define a differential identity on an open set. Its all-point decoupling is not proved by the local differential-identity lemma. The exact-null word lemma deliberately covers ordinary primary/component point words, while the second lemma covers local differential identities valid on an open configuration domain. Neither statement assumes a general interchange of differentiated infinite OPE sums.
+The [source-descendant convergence theorem](descendant-convergence.md) removes the earlier restriction to ordinary point words in the exact-null lemma. An isolated null derivative jet need not define a differential identity on an open configuration region; instead, expand the null word itself at one common center.
+
+**Lemma.** Let \(\Psi\) be any finite linear combination of point words of length at most two in the negative half-space, allowing arbitrary finite descendant orders, tensor components, and the empty word. If its established low-point norm satisfies \(B(\Psi,\Psi)=0\), then its pairing with every finite separated positive-half-space spectator word vanishes. The spectators may have arbitrary length and arbitrary descendants.
+
+First, the source's positive Hilbert space for ordinary words of length at most two also contains their finite position derivatives. Approximate each derivative by finite differences. Real analyticity of the low-point Gram kernel shows that these vectors are Cauchy in the established Hilbert norm, and their limiting pairings are the corresponding derivatives of the correlator. Thus descendant words have the stated low-point norm and the same one-field Hilbert-space realization. This uses positivity only for the ordinary low-point kernel and its finite differences.
+
+Apply one conformal map taking the negative half-space to the unit ball and the positive half-space to its exterior, as in [radial separation](radial-separation.md). It conjugates the reflection and preserves the low-point form with the prescribed tensor conventions. A descendant transforms into a finite sum of descendants at its transformed position. Choose the common radial center away from the finite set of source positions, using the conformal map's freedom if necessary.
+
+For any fixed ordinary exterior spectator word \(Q\), apply the single-pair OPE on the source side of each two-insertion summand of \(\Psi\). The source-descendant theorem proves absolute convergence of the resulting scalar expansion. A one-insertion summand is handled by adjoining the identity as its second source at the center; the empty word contributes the identity state directly. A finite sum of these expansions still converges absolutely with the original primary-and-level grouping:
+
+\[
+\langle Q\,\Psi\rangle
+=\sum_{k,n}\langle Q\,\Phi_{k,n}(0)\rangle.
+\tag{1}
+\]
+
+Each \(\Phi_{k,n}\) is a finite local descendant combination in the output primary module at level \(n\). Its coefficients in the non-null orthonormal radial basis are exactly \(\langle A,\Psi\rangle\) for basis vectors \(A\) in that module and level. This follows either from the low-point Hilbert-space OPE identification, differentiated through its one-field probes, or by inserting the corresponding one-field primary/descendant probe in (1). Such probe identities involve at most three positions and are covered by the descendant convergence result.
+
+Since \(\Psi\) has zero low-point norm, Cauchy–Schwarz in the established positive Hilbert space gives \(\langle A,\Psi\rangle=0\) for every \(A\). Therefore every finite output \(\Phi_{k,n}\) is zero in the one-field null quotient. The all-point local null identities proved above imply
+
+\[
+\langle Q\,\Phi_{k,n}(0)\rangle=0
+\]
+
+for each group separately. Equation (1) is consequently zero. This establishes a zero identity for every ordinary exterior spectator tuple, as a function of all its positions. Differentiating that already established analytic identity includes arbitrary descendant spectators. Transforming back proves the lemma.
+
+The proof neither differentiates an exterior infinite OPE against an isolated null jet nor assumes convergence of a repeated OPE. It uses one absolutely convergent source expansion, finite output null identities, and the known low-point Hilbert space. The remaining limitation is topological: exact zero-norm words decouple, while no bound has been proved for a longer spectator's pairing with a sequence of nonzero low-point words whose norms tend to zero.

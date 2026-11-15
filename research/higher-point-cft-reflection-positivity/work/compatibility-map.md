@@ -1,6 +1,6 @@
 # Compatibility map
 
-Status: synthesis of the exploration through the fifth batch, 2026-11-15. The fixed CFT proposition remains unresolved. This map distinguishes constructed counterexamples to auxiliary implications from candidates satisfying the actual CFT axioms.
+Status: synthesis of the exploration through the sixth batch, 2026-11-15. The fixed CFT proposition remains unresolved. This map distinguishes constructed counterexamples to auxiliary implications from candidates satisfying the actual CFT axioms.
 
 ## Counterexample scope
 
@@ -12,6 +12,7 @@ Status: synthesis of the exploration through the fifth batch, 2026-11-15. The fi
 | [Meromorphic completion](meromorphic-completion.md) | A local completion has exact \(SL(2)\) generators and all positive radial times, with extra representation sectors | It is not a signed correlator hierarchy; global configuration coverage and canonical absolute OPE convergence are not supplied |
 | [Ward-only coefficients](conformal-intertwiner.md) | Positive conformal modules and common cyclic scalar three-point constants allow arbitrarily large heavy diagonal entries | Four-point crossing has not been solved |
 | [Ordered \(SL(2)\) crossing family](mixed-crossing-example.md) | Exact positive one-dimensional blocks and the ordered four-point crossing equation allow arbitrary amplitude | No complete hierarchy or higher-dimensional conformal-block/permutation completion |
+| [Four-dimensional crossing ray](crossing-realization.md) | All identical-field permutations and positive full four-dimensional conformal blocks allow arbitrary amplitude, including heavy external dimensions | The selected diagonal correlators have not been completed to mixed crossing with one common light field or to an all-point hierarchy |
 | [Continued singlet model](continued-singlet.md) | Formal noninteger-\(N\) singlet Wick correlations have explicit conformal local fields | An explicit singlet primary already has negative two-point norm, violating the input |
 | [Noise/contact model](noise-cft-model.md) | The specified kernels have explicit covariance and cumulant formulas | The documented families fail scaling, finiteness or the ordinary discrete-power OPE; the higher-contact exclusion states its composite-closure hypothesis |
 
@@ -22,7 +23,10 @@ None of these rows is a counterexample to the fixed proposition. In particular t
 The current positive results give increasingly strong control without establishing the full norm identification.
 
 * The source identifies one- and two-insertion states with a positive Hilbert space.
+* [Descendant convergence](descendant-convergence.md) now justifies every finite source-position derivative in the original grouped OPE ball. Ward identities extend this to all coordinate derivatives through five insertion positions. General higher-point spectator derivatives are still separate.
+* [The separated-spectrum theorem](separated-spectrum-cft.md) proves the full all-point conclusion if each fixed primary pair's accessible distinct OPE energies have a positive minimum gap. The gap may depend on the pair; this additional condition is not an axiom of the fixed problem.
 * [Exact probe completeness](spectral-residue.md) says that an ordinary finite word with every one-field primary/descendant coefficient zero has all spectator pairings zero. A finite word with finite spectral support is the corresponding finite local-field state and has positive norm.
+* [Low-point null decoupling](cft-specific-route.md) now includes arbitrary descendant constituents and isolated null derivative jets in words of length at most two. It still does not imply continuity on norm-small nonzero sequences.
 * [The actual-pair estimate](pair-domain.md) controls the complete source tail at each fixed outgoing energy cutoff, including descendants and spin. It prevents high incoming blocks from creating a nonzero contribution at fixed outgoing energy.
 * [The scalar-primary bound](conformal-intertwiner.md) gives exponential high-primary suppression for fixed light probes, including a dyadic-shell bound.
 * [The source-specific growth criterion](pair-domain.md) needs exponential control only along the actual pair's canonical partial-shell directions. It is weaker than an operator bound on all incoming vectors and would yield a genuine open three-word positive kernel.
@@ -49,6 +53,8 @@ A concrete sufficient statement is
 
 on an open family of actual two-field configurations. The [pair-domain proof](pair-domain.md) shows exactly how this gives a local positive kernel after additional source contraction. This remains a target, not an assumption or a necessary reformulation of the original proposition.
 
-An alternative proof could identify the higher-point spectral pairing directly. [The Mellin-residue analysis](spectral-residue.md) isolates the required source-sum interchange and the unproved endpoint/remainder control. Its descendant-source qualification must be respected: pointwise primary-pair OPE convergence cannot automatically be differentiated term by term.
+An alternative proof could identify the higher-point spectral pairing directly. [The Mellin-residue analysis](spectral-residue.md) isolates the required source-sum interchange and the unproved endpoint/remainder control. Its individual source-descendant expansion is now justified by the new theorem; the infinite interchange is not. Arbitrary higher-point spectator differentiation also remains outside the unconditional result.
+
+The conditional all-point theorem gives a concrete necessary feature of any counterexample: arbitrarily close distinct accessible energies must occur within at least one fixed external primary pair. Because an accessible positive-dimensional primary supplies its full integer descendant tower, this requires infinitely many output-primary dimensions modulo integers for that pair. Small gaps occurring only across unrelated pairs cannot cause a failure under that theorem. This is a restriction on possible counterexamples, not a claim that the original axioms supply the missing separation.
 
 Further generic matrix conditions should be tested against the strongest construction above before being treated as a new route. The unresolved information is the common conformal intertwiner and all-channel OPE consistency for an actual hierarchy, especially when both source and output energies grow.

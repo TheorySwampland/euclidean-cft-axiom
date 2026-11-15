@@ -150,7 +150,7 @@ K(s,r;t)=\sum_i s^{\lambda_i}h_i(r;t)
 
 is an absolutely convergent outer source sum with the appropriate Hermiticity. The second line of (10) is the expansion of the reduced two-insertion word against the original three-insertion word. It is a different fusion identity from the first line, not a formal consequence of the Hilbert-space spectral theorem applied to a finite source truncation.
 
-There is a source-mapping qualification. A grouped \(v_i\) usually contains a descendant at the first fusion center. The literal primary-pair OPE axiom does not automatically allow its scalar expansion against an arbitrary longer spectator by termwise differentiation. Accordingly, the full form of (10) must either be proved with that descendant extension, or first restricted to reduced ordinary-primary pairs. This note does not silently assert the stronger differentiated-OPE convergence. As abstract hypotheses, (4), (10), and (11) are unambiguous.
+The source-mapping qualification was subsequently resolved for this row identity by [the descendant convergence theorem](descendant-convergence.md). A grouped \(v_i\) contains only finitely many source derivatives, and that theorem proves its absolute single-pair expansion throughout the original OPE ball against arbitrary fixed ordinary spectators. The five-point Ward corollary also controls the descendant spectator operations in the reduced two-word/three-word pairing. Thus the indicated individual fusion orders are justified in this setting. This does not interchange either infinite sum with the other; [the strengthened abstract counterexample](fusion-order-lemma.md) shows why that remaining limit step matters.
 
 At \(s=r\), the column sums of the resulting \((i,A)\) array satisfy
 
@@ -181,7 +181,7 @@ F_{B,V}(q)
 \tag{13}
 \]
 
-with the prescribed finite grouping and absolute scalar convergence on a permissible radial interval. This assertion uses only one fusion. If \(V\) contains a descendant source insertion, the same qualification as for (10) applies.
+with the prescribed finite grouping and absolute scalar convergence on a permissible radial interval. This assertion uses only one fusion. If \(V\) contains finitely many source derivatives, the later [source-descendant theorem](descendant-convergence.md) supplies this convergence; no unrestricted higher-point spectator differentiation is being asserted.
 
 The truncated Mellin transform has the convention
 
