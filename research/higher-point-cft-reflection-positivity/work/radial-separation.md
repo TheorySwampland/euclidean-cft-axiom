@@ -72,6 +72,8 @@ The source-index limits do not preserve the intermediate spectral content. In th
 
 This construction does not implement conformal primary/descendant intertwining, common three-point constants, or crossing. The full conformal group and the all-channel identities remain available to a CFT proof. A compact positive radial semigroup alone cannot replace them.
 
+The later [one-field probe calculation](spectral-residue.md) gives a specific earlier failure: the semigroup example's source series diverges against its own ground-energy eigenvector. However, simply adding that coefficient identity and the indicated reverse fusion identity is still insufficient abstractly; [fusion-order-lemma.md](fusion-order-lemma.md) supplies a negative example satisfying both, with a Hilbert-valued coordinate limit. Those scalar identities do not control the common cutoff boundary.
+
 ## Precise remaining target
 
 For an actual word \(W\), its pairings with finite-energy one-insertion states define coefficients \(c_A(W)\). Conformal covariance gives

@@ -4,6 +4,8 @@ Status: complete abstract construction from this exploration, 2026-11-15; not in
 
 The construction extends [the general seed counterexample](general-seed.md). Its new ingredient is a positive compact-resolvent semigroup that preserves an unbounded formal harmonic vector. Finite plateau padding makes all source-index sums absolutely convergent despite the semigroup's infinite matrix rows.
 
+Subsequent CFT test: [spectral-residue.md](spectral-residue.md) proves that this particular construction fails the original source expansion against the lowest-energy one-field probe. Thus its abstract semigroup properties do not supply even that canonical CFT coefficient identity. The newer [fusion-order construction](fusion-order-lemma.md) fixes this abstract defect, but still lacks conformal intertwiners and a crossing-consistent hierarchy.
+
 ## Result
 
 There are a Hilbert space \(\mathcal H\cong\ell^2\), a nonnegative self-adjoint \(D\) with simple discrete spectrum \(\{1,2,\ldots\}\), vectors \(v_i\in\mathcal H\), and strictly increasing locally finite positive source exponents \(\lambda_i\), such that
