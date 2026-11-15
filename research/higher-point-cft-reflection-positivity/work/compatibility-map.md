@@ -1,18 +1,20 @@
 # Compatibility map
 
-Status: synthesis of the exploration through the sixth batch, 2026-11-15. The fixed CFT proposition remains unresolved. This map distinguishes constructed counterexamples to auxiliary implications from candidates satisfying the actual CFT axioms.
+Status: synthesis of the exploration through the seventh batch, 2026-11-15. The fixed CFT proposition remains unresolved. This map distinguishes constructed counterexamples to auxiliary implications from candidates satisfying the actual CFT axioms.
 
 ## Counterexample scope
 
 | Construction | Established property | Missing or failed CFT requirement |
 | --- | --- | --- |
 | [General scalar seed](general-seed.md) | Positive finite coefficient matrices, locally finite exponents, equal absolute iterated sums and an analytic negative kernel | No common conformal field algebra or all-channel hierarchy |
+| [Fixed-spectrum extension](fixed-spectrum-approximation.md) | The negative scalar seed exists on every prescribed locally finite spectrum containing infinitely many distinct fractional-class integer tails | Coefficients are freely chosen, without canonical conformal descendant linkage or crossing |
 | [Radial semigroup seed](semigroup-seed.md) | Adds a positive discrete-spectrum semigroup and all positive radial separations | It fails the source expansion against its own lowest-energy one-field probe, as proved in [spectral-residue.md](spectral-residue.md) |
 | [Both fusion orders](fusion-order-lemma.md) | Finite coordinate synthesis, both indicated fusion orders, a holomorphic Hilbert-valued coefficient vector, finite inner sums, and absolute outer sums still coexist with a negative kernel | The finite-band coefficients are not actual primary/descendant intertwiners and have no crossing-consistent full hierarchy |
 | [Meromorphic completion](meromorphic-completion.md) | A local completion has exact \(SL(2)\) generators and all positive radial times, with extra representation sectors | It is not a signed correlator hierarchy; global configuration coverage and canonical absolute OPE convergence are not supplied |
 | [Ward-only coefficients](conformal-intertwiner.md) | Positive conformal modules and common cyclic scalar three-point constants allow arbitrarily large heavy diagonal entries | Four-point crossing has not been solved |
 | [Ordered \(SL(2)\) crossing family](mixed-crossing-example.md) | Exact positive one-dimensional blocks and the ordered four-point crossing equation allow arbitrary amplitude | No complete hierarchy or higher-dimensional conformal-block/permutation completion |
-| [Four-dimensional crossing ray](crossing-realization.md) | All identical-field permutations and positive full four-dimensional conformal blocks allow arbitrary amplitude, including heavy external dimensions | The selected diagonal correlators have not been completed to mixed crossing with one common light field or to an all-point hierarchy |
+| [Four-dimensional crossing ray](crossing-realization.md) | All identical-field permutations and positive full four-dimensional conformal blocks allow arbitrary amplitude; the dimension-four interval \(0\leq\lambda\leq1\) has [complete positive realizations](current-charge.md) | No general completion for \(\lambda>1\) or arbitrarily coupled common heavy tower has been supplied |
+| [Spectator cross-ratio construction](spectator-regularity.md) | Genuine source descendant coefficients, positive individual output modules, analytic summed function, and absolute undifferentiated OPE coexist with divergent spectator derivatives | Only one local channel is supplied; other pair OPEs, crossing, and a complete hierarchy are absent |
 | [Continued singlet model](continued-singlet.md) | Formal noninteger-\(N\) singlet Wick correlations have explicit conformal local fields | An explicit singlet primary already has negative two-point norm, violating the input |
 | [Noise/contact model](noise-cft-model.md) | The specified kernels have explicit covariance and cumulant formulas | The documented families fail scaling, finiteness or the ordinary discrete-power OPE; the higher-contact exclusion states its composite-closure hypothesis |
 
@@ -24,6 +26,7 @@ The current positive results give increasingly strong control without establishi
 
 * The source identifies one- and two-insertion states with a positive Hilbert space.
 * [Descendant convergence](descendant-convergence.md) now justifies every finite source-position derivative in the original grouped OPE ball. Ward identities extend this to all coordinate derivatives through five insertion positions. General higher-point spectator derivatives are still separate.
+* [Conserved-current flux](current-charge.md) gives a finite local charge action, selecting energy \(\Delta_A+s-1-p\) for a degree-\(p\) conformal Killing tensor, and exact all-point Ward identities. It does not identify every conserved spin-two current with the full translation generator.
 * [The separated-spectrum theorem](separated-spectrum-cft.md) proves the full all-point conclusion if each fixed primary pair's accessible distinct OPE energies have a positive minimum gap. The gap may depend on the pair; this additional condition is not an axiom of the fixed problem.
 * [Exact probe completeness](spectral-residue.md) says that an ordinary finite word with every one-field primary/descendant coefficient zero has all spectator pairings zero. A finite word with finite spectral support is the corresponding finite local-field state and has positive norm.
 * [Low-point null decoupling](cft-specific-route.md) now includes arbitrary descendant constituents and isolated null derivative jets in words of length at most two. It still does not imply continuity on norm-small nonzero sequences.
@@ -56,5 +59,9 @@ on an open family of actual two-field configurations. The [pair-domain proof](pa
 An alternative proof could identify the higher-point spectral pairing directly. [The Mellin-residue analysis](spectral-residue.md) isolates the required source-sum interchange and the unproved endpoint/remainder control. Its individual source-descendant expansion is now justified by the new theorem; the infinite interchange is not. Arbitrary higher-point spectator differentiation also remains outside the unconditional result.
 
 The conditional all-point theorem gives a concrete necessary feature of any counterexample: arbitrarily close distinct accessible energies must occur within at least one fixed external primary pair. Because an accessible positive-dimensional primary supplies its full integer descendant tower, this requires infinitely many output-primary dimensions modulo integers for that pair. Small gaps occurring only across unrelated pairs cannot cause a failure under that theorem. This is a restriction on possible counterexamples, not a claim that the original axioms supply the missing separation.
+
+On the infinite-class side, [the compact analytic extraction obstruction](fractional-spectrum.md) and [the relative interpolation theorem](fixed-spectrum-approximation.md) now give a complete scalar boundary: every such fixed spectrum supports the negative abstract seed. Slower appearance of fractional classes or a different arrangement of their gaps does not repair that scalar implication. The original CFT coefficient restrictions remain absent from these constructions.
+
+The [spectator-channel construction](spectator-regularity.md) similarly prevents deriving full spectator convergence from source descendant structure and total conformal differential equations alone. Its uncontrolled functions depend on spectator-only cross ratios. Additional pair-channel identities must constrain them. Baire supplies distributional derivatives on a dense open region, but not pointwise absolute differentiated sums.
 
 Further generic matrix conditions should be tested against the strongest construction above before being treated as a new route. The unresolved information is the common conformal intertwiner and all-channel OPE consistency for an actual hierarchy, especially when both source and output energies grow.

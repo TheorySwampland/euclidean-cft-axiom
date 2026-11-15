@@ -2,6 +2,8 @@
 
 Status: complete mathematical construction from this exploration, 2026-11-15; not independently reviewed. It refutes the abstract seed lemma proposed in [the OPE kernel reduction](ope-kernel-reduction.md). It is **not** a counterexample to the fixed CFT proposition: no conformal correlator hierarchy or OPE coefficient system has been constructed from it.
 
+The subsequent [fixed-spectrum interpolation theorem](fixed-spectrum-approximation.md) permits the construction on every prescribed locally finite spectrum containing infinitely many integer tails with distinct fractional parts. The freedom to choose specially spaced exponents is therefore unnecessary within that spectral class; the missing CFT coefficient and hierarchy constraints remain essential.
+
 ## Result
 
 There exist a strictly increasing, locally finite sequence of positive real numbers \((\lambda_i)\), a real symmetric matrix \(A=(A_{ij})\), and a real symmetric kernel \(K\) on \(\mathbb R_{>0}^2\), with all of the following properties.
