@@ -4,7 +4,7 @@ Status: an exact finite-output estimate and a sharper source-dependent sufficien
 
 The input is the literal axiom package fixed by the [input guide](../input/README.md), particularly the established one- and two-insertion Hilbert space from Section 3 of the locked source. The result below improves the fixed-outgoing-primary restriction in [the intertwiner note](conformal-intertwiner.md): on an actual separated geometric seed it includes the complete source descendant expansion, arbitrary source spin, and every finite outgoing descendant sector. It still does not control output energy escaping with the source cutoff.
 
-A subsequent [scalar-family estimate](scalar-family-transfer.md) controls the entire output descendant tower of any fixed scalar primary after sufficiently large outgoing damping. It proves a Hilbert–Schmidt transfer restriction by an explicit coherent frame and four-point Hilbert analyticity. This strengthens the finite-output estimate below within that scope, but supplies neither a bound uniform over primary labels nor a full spinning-family result.
+The subsequent [full-family estimate](family-transfer.md) controls the entire output descendant tower of any fixed primary multiplet, including spin and shortening. A Casimir frame bound and identity-OPE complexification give a common sufficient outgoing margin. It strengthens the finite-output estimate below to a fixed cutoff on primary dimensions while retaining every descendant, but supplies no bound uniform as that primary cutoff tends to infinity.
 
 ## Canonical source
 

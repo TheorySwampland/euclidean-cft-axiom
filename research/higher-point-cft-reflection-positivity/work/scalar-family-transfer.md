@@ -2,6 +2,8 @@
 
 Status: complete unconditional estimate for one fixed scalar conformal family, derived on 2026-11-15; not independently reviewed. It controls all descendant levels of that family after sufficiently large input and output radial margins. It does not give a bound uniform over primary labels, and it does not settle the fixed all-point positivity proposition.
 
+The subsequent [general family-transfer theorem](family-transfer.md) extends the result to arbitrary primary spin and shortening by a Casimir argument. It also derives a common sufficient outgoing margin from the identity OPE. The explicit scalar-frame eigenvalues below remain a sharper representation-specific calculation.
+
 The proof uses only the positive one- and two-insertion Hilbert space, scalar conformal representation theory, and the real analyticity of four-point functions. In particular, it does not posit a Hilbert vector for a three-insertion word.
 
 ## Statement
@@ -223,6 +225,6 @@ Its components equal the original one-field probe coefficients by the single-pai
 
 and (3) makes the canonical source tails converge in this entire output module uniformly in \(t\). Thus the Hilbert-tempered phase condition of [the radial-phase criterion](radial-phase-criterion.md) holds after projection onto any fixed finite collection of scalar primary modules, provided the outgoing radial margin is chosen sufficiently large for that collection.
 
-This improves the earlier finite-output-energy estimate: infinitely many descendants are now controlled at once. It does not prove the phase condition on the full output Hilbert space. The constants and required outgoing margins may depend on the primary, infinitely many primary families remain, and a corresponding full-family estimate for spinning primaries has not been supplied here.
+This improves the earlier finite-output-energy estimate: infinitely many descendants are now controlled at once. The proof in this note does not prove the phase condition on the full output Hilbert space. The later general theorem removes the spin restriction and makes the sufficient margin primary independent; the uncontrolled infinite primary sum remains.
 
 The result therefore does not remove the central uniformity problem. It does rule out attributing the unresolved scalar-family estimate merely to the number of descendant levels of one fixed scalar primary. Any completion mechanism must remain compatible with (3) and (20), in addition to the earlier fixed-energy estimates and the exact conformal descendant intertwiners.
