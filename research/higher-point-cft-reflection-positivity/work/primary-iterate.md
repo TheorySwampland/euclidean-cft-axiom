@@ -178,6 +178,8 @@ The estimate concerns the actual source vectors and requires neither a trace bou
 
 The subsequent [finite-level transfer formula](finite-level-transfer.md) gives an explicit stronger sufficient condition for absolute Hilbert convergence, retaining the weights \(\|P_ku\|\) of the actual source. Its remaining four-point quantities involve only normalized levels \(0,\ldots,2(d-1)\) of each primary. Their weighted sum is not yet bounded by crossing.
 
+The later [real-configuration estimate](real-transfer-quantity.md) expresses that sufficient condition entirely through finite-level four-point values at one fixed real geometry, after an arbitrarily small exponential dimension loss. It does not bound the remaining primary sum.
+
 There is one useful algebraic distinction: the complete-family projection
 \(\Pi_L=\sum_{\Delta_k\leq L}P_k\) commutes with \(P_\mu,K_\mu,D,M_{\mu\nu}\) on the one-field algebraic domain. Thus \(S_L=e^{-aD}\psi(e)e^{-\beta D}\Pi_Lu\), with the finite-family interpretation already proved, retains entire conformal modules. A total-energy cutoff cuts those modules. This does not make \(\Pi_L\) commute with the inserted field \(\psi\), and it gives no norm estimate by itself.
 

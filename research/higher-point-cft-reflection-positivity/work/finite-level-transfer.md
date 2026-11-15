@@ -2,6 +2,8 @@
 
 Status: an unconditional refinement of [the family-transfer theorem](family-transfer.md), obtained on 2026-11-15; not independently reviewed. A dimension-only number of normalized low descendant levels controls each entire primary family. This removes the representation-dependent inverse-frame constant from the higher-level estimate. The remaining four-point quantity may still grow with the primary label, so no infinite-primary bound or six-point positivity theorem is claimed.
 
+The subsequent [real-configuration refinement](real-transfer-quantity.md) bounds the complex quantity \(B_A\), defined below, by a finite sum of four-point values at one fixed real configuration, with an arbitrarily small exponential loss in primary dimension. Its uniform damped-generator proof also provides a direct common complex neighborhood when the outgoing margin is fixed.
+
 ## A uniform lowering estimate
 
 Let \(A\) have scaling dimension \(\Delta\), and let its irreducible rotation highest weight be
