@@ -240,7 +240,7 @@ The constants \(C_H\) in (3) and (11) may grow without any established control a
 
 The spectral variables must also be distinguished. Here the controlled sum runs over outgoing energies after \(\psi\) acts on a finite input. The triple-source criterion phases the incoming pair expansion before a further field acts. Replacing one sum by the other would assume the missing field-domain or incoming-growth statement.
 
-Likewise, (20) is local in the pair configuration and is a quadratic-form statement. A global Lorentzian conformal transport of this identity, or a compatible product domain supporting global mode commutators, has not been proved. Transforming a finite-energy vector by a general conformal group element can introduce infinitely many descendants; an infinitesimal Ward identity alone does not justify that domain passage.
+Equation (20) is a quadratic-form statement. The subsequent [conformal orbit-domain theorem](conformal-orbit-domain.md) resolves its infinite-descendant input issue: individual smeared-field closures are globally covariant, and smooth energy cutoffs converge in their graph norms on conformal transforms of finite-energy vectors. This transports (20) to conformal images of its local pair neighborhood. Coverage of every winding sector and a compatible domain for actual mode products remain separate questions.
 
 The result does not invoke the spinning version of KQR's global four-point continuation theorem, which the locked source postpones. It constructs only the radial-cylinder boundary values with finite local probes at zero and infinity. This scope supplies a concrete intermediate step for the Gaussian rigidity route while leaving the unrestricted incoming-primary and higher-point problems open.
 
