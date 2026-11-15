@@ -1,6 +1,6 @@
 # Compatibility map
 
-Status: synthesis of the exploration through the seventeenth batch, 2026-11-15. The fixed CFT proposition remains unresolved. This map distinguishes constructed counterexamples to auxiliary implications from candidates satisfying the actual CFT axioms.
+Status: synthesis of the exploration through the eighteenth batch, 2026-11-15. The fixed CFT proposition remains unresolved. This map distinguishes constructed counterexamples to auxiliary implications from candidates satisfying the actual CFT axioms.
 
 ## Counterexample scope
 
@@ -18,6 +18,7 @@ Status: synthesis of the exploration through the seventeenth batch, 2026-11-15. 
 | [Spectator cross-ratio construction](spectator-regularity.md) | Genuine source descendant coefficients, positive individual output modules, analytic summed function, and absolute undifferentiated OPE coexist with divergent spectator derivatives | Only one local channel is supplied; other pair OPEs, crossing, and a complete hierarchy are absent |
 | [Continued singlet model](continued-singlet.md) | Formal noninteger-\(N\) singlet Wick correlations have explicit conformal local fields | An explicit singlet primary already has negative two-point norm, violating the input |
 | [Noise/contact model](noise-cft-model.md) | The specified kernels have explicit covariance and cumulant formulas | The documented families fail scaling, finiteness or the ordinary discrete-power OPE; the higher-contact exclusion states its composite-closure hypothesis |
+| [Independent sphere model](sphere-model.md) | Conformally covariant character correlators from a signed Poisson sphere process; exact planar restriction and overlap cusp | Nontrivial visible jumps give a separated four-point \(|y|^3\) cusp in every \(d\); Gaussian characters force a dimension-one vector below the \(d\geq3\) unitarity bound. A nonnegative scalar-profile shot-noise repair has divergent high-point cospherical correlators |
 
 None of these rows is a counterexample to the fixed proposition. In particular the strongest abstract construction is evidence that certain implications fail, not evidence that the CFT class contains a negative system.
 
