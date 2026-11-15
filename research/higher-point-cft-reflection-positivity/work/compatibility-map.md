@@ -1,6 +1,6 @@
 # Compatibility map
 
-Status: synthesis of the exploration through the twentieth batch, 2026-11-15. The fixed CFT proposition remains unresolved. This map distinguishes constructed counterexamples to auxiliary implications from candidates satisfying the actual CFT axioms.
+Status: synthesis of the exploration through the twenty-first batch, 2026-11-15. The fixed CFT proposition remains unresolved. This map distinguishes constructed counterexamples to auxiliary implications from candidates satisfying the actual CFT axioms.
 
 ## Counterexample scope
 
@@ -20,6 +20,7 @@ Status: synthesis of the exploration through the twentieth batch, 2026-11-15. Th
 | [Continued singlet model](continued-singlet.md) | Formal noninteger-\(N\) singlet Wick correlations have explicit conformal local fields | An explicit singlet primary already has negative two-point norm, violating the input |
 | [Noise/contact model](noise-cft-model.md) | The specified kernels have explicit covariance and cumulant formulas | The documented families fail scaling, finiteness or the ordinary discrete-power OPE; the higher-contact exclusion states its composite-closure hypothesis |
 | [Independent sphere model](sphere-model.md) | Conformally covariant character correlators from a signed Poisson sphere process; exact planar restriction and overlap cusp | Nontrivial visible jumps give a separated four-point \(|y|^3\) cusp in every \(d\); Gaussian characters force a dimension-one vector below the \(d\geq3\) unitarity bound. A nonnegative scalar-profile shot-noise repair has divergent high-point cospherical correlators |
+| [Regular covariant higher kernel](gaussian-four-point-route.md) | A nonzero permutation-symmetric scalar kernel is real analytic through every single pair collision and has the prescribed conformal weights | No common OPE data, positive block decomposition, or hierarchy; it only disproves a proposed inference from pair regularity and covariance to vanishing |
 
 None of these rows is a counterexample to the fixed proposition. In particular the strongest abstract construction is evidence that certain implications fail, not evidence that the CFT class contains a negative system.
 
@@ -46,6 +47,7 @@ The current positive results give increasingly strong control without establishi
 * [The real-configuration refinement](real-transfer-quantity.md) replaces the complex supremum in that finite-level data by a finite sum \(Q_A\) of real four-point values, with an arbitrarily small exponential primary-dimension loss. Uniform positive-energy generator estimates give the needed bounded damped complex translation. The joint growth of \(Q_A\) and the actual source weights is still uncontrolled.
 * [The primary-band estimate](primary-band-transfer.md) makes the same reduction in operator norm for every complete primary-dimension interval. Its constants are independent of multiplicity, and its finite four-point quantity is a largest eigenvalue rather than a trace. The source multiplicity submodule may be retained. A complete positive model shows that absolute individual-family summability is not forced in an arbitrary primary basis, even when the actual source weights are kept and all output vectors are orthogonal.
 * [The Gaussian tensor estimate](gaussian-tensor-bound.md) gives a polynomial field bound for any finite-energy Wick tensor, including infinite one-particle rank and infinitely many active species. It needs a positive one-particle energy gap but no ambient spectral-density bound. Proper OPE-closed Wick subtheories inherit the bound and positive hierarchy; their finite one-particle support is not asserted or needed.
+* [Exact Gaussian four-point data](gaussian-four-point-route.md) imply that the identity-subtracted self-pair product is jointly analytic through coincidence with any fixed spectator word. The proof identifies polynomial energy coefficients in the positive pair space and then uses only the literal OPE and complexification. It does not identify the full hierarchy with a Wick realization or establish a global commutator on the one-field domain.
 * [The scalar-primary bound](conformal-intertwiner.md) gives exponential high-primary suppression for fixed light probes, including a dyadic-shell bound.
 * [The source-specific growth criterion](pair-domain.md) needs exponential control only along the actual pair's canonical partial-shell directions. It is weaker than an operator bound on all incoming vectors and would yield a genuine open three-word positive kernel.
 * [The radial-phase criterion](radial-phase-criterion.md) weakens the sharp-cutoff target further: uniform Hilbert-valued temperedness of the four-point probe coefficients gives strongly convergent smooth finite cutoffs after extra contraction. It is an unproved sufficient condition, not an added axiom.
@@ -61,6 +63,8 @@ The [joint tensor-product multiplication obstruction](pair-operator-extension.md
 The same negative model cannot have Hilbert-valued tempered radial-phase coefficients on even one vertical line when its defect is nonzero. The smoothing theorem would otherwise identify its scalar kernel with the positive Hilbert pairing. This pinpoints a growth property absent from that countermechanism without proving that actual CFT data have it.
 
 ## Current missing statement
+
+For a scalar with an exact generalized-free four-point function, local pair regularity is now proved even in higher-point correlators. The remaining specialized route must turn its local identity monodromy into a global operator statement with controlled domains, or find a different constraint on the mixed higher couplings. A full Wightman reconstruction and its positivity assumptions cannot be imported into this weak Euclidean problem. The existing Wick-tensor bounds apply only after a suitable common field realization is established.
 
 Static common-field consistency no longer remains an untested escape from the abstract obstruction: [the canonical algebra model](canonical-algebra-model.md) satisfies it at every insertion number and still has a shared rank-one negative component. Its canonical expansions are actual Hilbert basis expansions of pair products, and all scalar sums are absolutely convergent. The missing ingredient in that model is a locally finite conformal grading, not another static associativity identity.
 

@@ -4,6 +4,8 @@ Status: an unconditional field-specific operator bound under the exact weak axio
 
 The [polyharmonic positivity argument](polyharmonic-positivity.md) separately proves an all-point mixed-word consequence. The present purpose is to exhibit a concrete mechanism that controls the finite-level operator quantities from [the primary-band reduction](primary-band-transfer.md).
 
+For a long scalar with an exact generalized-free four-point function, [pair-collision regularity](gaussian-four-point-route.md) survives with arbitrary spectators. The harmonic mode argument below does not yet extend to that case; its global commutator and operator bound remain unproved.
+
 ## Sector and finite domain
 
 Use the finite positive dimension-zero central decomposition already established in [the local consistency note](cft-specific-route.md). Work first in one sector where \(\varphi\) is nonzero and normalize

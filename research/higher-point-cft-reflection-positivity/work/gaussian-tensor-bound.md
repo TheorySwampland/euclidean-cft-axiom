@@ -196,6 +196,8 @@ This closes the earlier finite-support loophole for a proper generated Wick suba
 
 ## Consequence for the research route
 
+The subsequent [Gaussian four-point note](gaussian-four-point-route.md) addresses a weaker premise: one scalar has the Gaussian self-four-point function, but a common Wick realization is not given. That premise proves pair-collision regularity with arbitrary spectators. It does not yet justify using the present Fock-space estimate on the full one-field Hilbert space.
+
 The primary-interval quantities for a fixed field in this class have a polynomial upper bound obtained from (3), since their finite seed energies are at most \(m+1+2(d-1)\). Neither a thermal trace nor a bound on the ambient number of primary families enters the proof.
 
 An attempted lift of the static negative common algebra cannot therefore obtain the missing growth merely by distributing a fixed field over infinitely many positive Gaussian species or by passing to a proper OPE-closed Wick subtheory. The surviving construction would have to change the field realization or its common interacting OPE data, not just increase Gaussian multiplicities.
