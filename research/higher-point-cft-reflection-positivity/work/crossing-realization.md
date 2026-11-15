@@ -186,7 +186,7 @@ Consequently its contribution to \(c_{nm}\) is \(f_nq_m-q_nf_m\). Sum this expre
 
 The table gives (8)–(9) by finite polynomial arithmetic. In particular, the parity-even \(n-m\) terms cancel exactly. The accompanying [symbolic derivation](../temp/crossing-ray.py) reproduces the rational-function identities and the two coefficient polynomials. It checks identities, not a finite truncation of the positivity claim. The verified command, run from the repository root, was `uv run --with sympy python research/higher-point-cft-reflection-positivity/temp/crossing-ray.py`; from this research unit, use `uv run --with sympy python temp/crossing-ray.py`.
 
-The series converge absolutely on compact subsets of the ordinary Euclidean OPE domain. One way to see this is to apply only the finitely many Casimir derivatives in (12) to (10), which is normally convergent in the radial coordinate 
+The series converge absolutely on compact subsets of the ordinary Euclidean OPE domain. One way to see this is to apply only the finitely many Casimir derivatives in (12) to (10), which is normally convergent in the radial coordinate
 
 \[
 \rho(z)=\frac{z}{(1+\sqrt{1-z})^2},\qquad |\rho(z)|<1.
@@ -212,7 +212,7 @@ F_{h,\lambda}=G_h+\lambda R_{h-4},\qquad h\geq5,
 \tag{17}
 \]
 
-has full identical-scalar crossing and \(C_{HH\psi}^2=2\lambda\) for a selected dimension-two block. Choosing 
+has full identical-scalar crossing and \(C_{HH\psi}^2=2\lambda\) for a selected dimension-two block. Choosing
 
 \[
 h_j\longrightarrow\infty,\qquad \lambda_j=\tfrac12e^{2h_j^2}
