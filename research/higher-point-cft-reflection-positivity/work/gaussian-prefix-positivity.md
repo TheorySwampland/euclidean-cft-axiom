@@ -1,6 +1,6 @@
 # Positivity from a finite Gaussian prefix
 
-Status: a restricted consequence of the exact weak axioms, obtained on 2026-11-15; not independently reviewed. Gaussian elementary correlators through order \(2m\) force the entire local Gaussian Wick-jet space through particle degree \(m\), not only the scalar powers. Its pair OPE is Gaussian whenever the input degrees sum to at most \(m\). The separated-pair replacement theorem then gives positivity for two specified groups of insertions, including every pure elementary word of length at most \(2m\). The general CFT positivity proposition and Gaussian rigidity from a four-point function remain unresolved.
+Status: a restricted consequence of the exact weak axioms, obtained on 2026-11-15; not independently reviewed. Gaussian elementary correlators through order \(2m\) force the entire local Gaussian Wick-jet space through particle degree \(m\), not only the scalar powers. Its pair OPE is Gaussian whenever the input degrees sum to at most \(m\). The separated-pair replacement theorem then gives positivity for two specified groups of insertions, including every pure elementary word of length at most \(2m\). The general CFT positivity proposition remains unresolved. The subsequent [Gaussian rigidity theorem](gaussian-rigidity.md) extends an exact generalized-free self-four-point function to the full scalar hierarchy, so the finite-prefix construction here then applies at every degree.
 
 ## Hypothesis and result
 
@@ -124,10 +124,12 @@ The replacement theorem propagates the resulting local positive kernel to arbitr
 
 For pure elementary words, each insertion has degree one. Any word of length at most \(2m\) can be partitioned into two groups of size at most \(m\). One arbitrary field can instead be kept as a singleton while the other group contains at most \(m\) elementary insertions. This proves the stated special cases.
 
-## Information about a first non-Gaussian term
+## Earlier finite-prefix restriction
+
+This section records what the finite-prefix argument alone established. The later [rigidity theorem](gaussian-rigidity.md) excludes the proposed first deviation below whenever \(n\geq3\), because its hypothesis then includes the exact generalized-free four-point function. A deviation already at the four-point function, \(n=2\), is outside that hypothesis.
 
 Suppose the elementary hierarchy is Gaussian through order \(2n-2\), with a possible first deviation at order \(2n\). Set \(m=n-1\). The conclusion gives pure-\(\phi\) word positivity through length \(2n-2\), involving correlators through order \(4n-4\), and mixed positivity for \(A\phi^{n-1}\) with arbitrary local \(A\).
 
-The original Gaussian hypothesis prescribed only correlators through \(2n-2\); the positivity conclusion therefore constrains genuinely unspecified higher data. It does not force the first deviation to vanish. For the exact contact ansatz, [the balanced-collision logarithm](wick-prefix-closure.md) supplies that additional contradiction. A general regular higher kernel need not have the same logarithm.
+The original Gaussian hypothesis prescribed only correlators through \(2n-2\); the finite-prefix positivity conclusion constrained unspecified higher data without itself forcing the first deviation to vanish. For the exact contact ansatz, [the balanced-collision logarithm](wick-prefix-closure.md) supplied that additional contradiction. The later domain and spectral argument gives the general scalar-only rigidity result without requiring that logarithm.
 
-At \(m=2\), the pure elementary word bound is the previously established length-four consequence of a separated self-pair. The extension here identifies all derivative-composite outputs and allows the same reduction up to length \(2m\) when a longer Gaussian prefix is available. No claim is made that the elementary four-point condition alone supplies that longer prefix.
+At \(m=2\), the finite-prefix proof's pure elementary word bound is the previously established length-four consequence of a separated self-pair. Its further contribution is identification of the derivative-composite outputs and their pair closure through the chosen degree budget. Rigidity now supplies the Gaussian prefix at every degree from the exact self-four-point condition.

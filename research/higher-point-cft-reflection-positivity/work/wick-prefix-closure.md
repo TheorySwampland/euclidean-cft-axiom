@@ -1,6 +1,6 @@
 # Wick powers forced by a finite Gaussian prefix
 
-Status: a consequence of the exact weak axioms, obtained on 2026-11-15; not independently reviewed. Gaussian elementary correlators through order \(2m\) force finite local scalar-primary combinations \(W_j\), \(0\leq j\leq m\), with the usual recursive Wick point-splitting rule inside every correlator. The proof extends [the Gaussian pair-regularity argument](gaussian-four-point-route.md) to unequal composite and elementary sources. Applied to [the signed contact ansatz](noise-cft-model.md), it removes the previously additional composite-closure hypothesis and excludes a first nonzero contact cumulant at every finite even order. It does not prove Gaussian rigidity from the elementary four-point function alone or settle the general positivity proposition.
+Status: a consequence of the exact weak axioms, obtained on 2026-11-15; not independently reviewed. Gaussian elementary correlators through order \(2m\) force finite local scalar-primary combinations \(W_j\), \(0\leq j\leq m\), with the usual recursive Wick point-splitting rule inside every correlator. The proof extends [the Gaussian pair-regularity argument](gaussian-four-point-route.md) to unequal composite and elementary sources. Applied to [the signed contact ansatz](noise-cft-model.md), it removes the previously additional composite-closure hypothesis and excludes a first nonzero contact cumulant at every finite even order. The argument here is finite-prefix closure. The subsequent [Gaussian rigidity theorem](gaussian-rigidity.md) proves the all-order extension from the self-four-point function; the general positivity proposition remains open.
 
 ## Finite-prefix hypothesis
 
@@ -180,7 +180,7 @@ Thus every first nonzero even contact cumulant is excluded without an additional
 
 ## Scope of the advance
 
-This closes a previously recorded gap in the model exclusion, rather than proving that a Gaussian four-point function alone fixes all higher correlators. For a general first non-Gaussian elementary term, the forced fields constrain its finite point-splitting limits, but no logarithm like (14) need occur. The special exact contact hierarchy supplies that contradiction.
+This closes a previously recorded gap in the contact-model exclusion by a specific balanced-collision logarithm. The later Gaussian rigidity theorem excludes a general first scalar-only non-Gaussian term after an exact generalized-free four-point function by a different argument, using operator domains and spectral uniqueness. The logarithm proof here remains an independent direct exclusion of the stated contact ansatz.
 
 The finite-prefix theorem itself uses only positive one- and two-word kernels, exact Gaussian data at the stated finite orders, ordinary conformal Ward identities, spectral local finiteness, and the original all-point single-pair OPE. It assumes neither higher-word positivity nor a common Fock realization of the full hierarchy.
 
