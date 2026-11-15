@@ -1,6 +1,6 @@
 # Conformal noise model obstruction
 
-Status: research derivation, 2026-11-15; not independently reviewed. The ordinary finite-moment Lévy convolution and nonderivative AdS contact-cumulant routes examined here do **not** yield a counterexample to the fixed CFT proposition. Three concrete obstructions occur before the desired higher-point positivity test: flat-space dilation covariance fails, the naive hyperbolic noise two-point integral diverges at separated points, and even a repaired exact contact hierarchy fails the ordinary discrete single-pair OPE at four points.
+Status: research derivation, 2026-11-15; not independently reviewed. The ordinary finite-moment Lévy convolution and nonderivative AdS contact-cumulant routes examined here do **not** yield a counterexample to the fixed CFT proposition. Flat-space dilation covariance fails, the naive hyperbolic noise two-point integral diverges at separated points, and a repaired exact contact hierarchy fails the ordinary discrete single-pair OPE. The subsequent [finite Gaussian-prefix theorem](wick-prefix-closure.md) removes the former extra composite-closure hypothesis: a first nonzero contact cumulant at any even order produces the contradiction in a mixed four-point function of forced local fields.
 
 ## Source and hypothesis boundary
 
@@ -209,7 +209,7 @@ Subtracting the explicit leading power in (12) adds or changes only one coeffici
 
 For finite-moment non-Gaussian positive Lévy noise, \(c_4=\int s^4\nu(ds)>0\). Thus its fourth cumulant cannot be tuned away while retaining a nonzero Poisson part. Arbitrary signed formal cumulants with \(c_4=0\) are outside the positive Lévy noise model. The next section excludes their natural Wick-composite closure under an explicit additional construction hypothesis.
 
-## Signed contact hierarchy with composite closure
+## First signed contact cumulant
 
 Suppose the centered even hierarchy (6)–(7) has
 
@@ -221,7 +221,7 @@ c_4=\cdots=c_{2n-2}=0,
 \tag{16}
 \]
 
-The coefficients may be signed; no probability measure is assumed. All elementary moments of order less than \(2n\) are exactly Gaussian. In this section impose the **honest Wick-composite closure hypothesis**: the field space contains the monic fields
+The coefficients may be signed; no probability measure is assumed. All elementary moments of order less than \(2n\) are exactly Gaussian. Suppose a complete weak-CFT realization exists. The [finite Gaussian-prefix theorem](wick-prefix-closure.md), with \(m=n-1\), then forces its original local-field space to contain the monic fields
 
 \[
 W_j(x)=:\!\phi(x)^j\!:\,,\qquad 0\leq j\leq n-1,
@@ -229,7 +229,7 @@ W_j(x)=:\!\phi(x)^j\!:\,,\qquad 0\leq j\leq n-1,
 \tag{17}
 \]
 
-and their mixed correlators are the point-split coincident limits obtained by subtracting Gaussian contractions within each composite. Thus these are actual local fields with that correlation rule, not merely labels attached to elementary correlators. In particular their two-point functions are
+and forces their mixed correlators to obey the recursive point-split rule obtained by subtracting Gaussian contractions within each composite. Thus these are actual finite local-field combinations with that correlation rule, not merely labels attached to elementary correlators. In particular their two-point functions are
 
 \[
 \langle W_j(x)W_j(y)\rangle=j!\,C(x,y)^j
@@ -237,7 +237,7 @@ and their mixed correlators are the point-split coincident limits obtained by su
 \tag{18}
 \]
 
-The monic Wick fields transform as scalars of dimension \(j\Delta\). Their local covariance is positive in the usual generalized free range, but positivity is not needed for the contradiction below. The presence of (17) and its point-splitting rule is a construction hypothesis here; it is not being inferred merely from elementary Gaussian moments.
+The monic Wick fields are scalar primaries of dimension \(j\Delta\). The new derivation of their existence uses the positive pair Gram kernel, its polynomial fixed-energy coefficients, and the literal all-point OPE. Once these fields and their point-splitting rule are established, positivity is not needed for the logarithmic contradiction below. This section originally treated (17) as an extra construction hypothesis; that hypothesis has now been discharged for the stated exact hierarchy.
 
 Put \(k=n-1\). The mixed four-point function has exactly \(2n\) elementary constituents before subtraction, and hence
 
@@ -276,9 +276,9 @@ Specifically the radial powers cancel, while the angular factor is \(\omega_z^{2
 
 If the left side of (19) satisfied the source OPE for the pair \(W_k(0),\phi(re)\), it would be an absolutely convergent sum of pure powers with exponent set \(\{\Delta_p+\ell-n\Delta\}\), locally finite and bounded below. The Gaussian mixed four-point function has its usual ordinary convergent Wick OPE. Subtracting the latter preserves absolute convergence and local finiteness: the union of the two exponent sets is still locally finite. The resulting function would thus obey the elementary asymptotic property (15). Equation (20) contradicts that property because \(c_{2n}\ne0\).
 
-Consequently moving the first nonzero contact cumulant to arbitrarily high even order does not evade the obstruction **within honest Wick-composite closure**. For example, when \(c_4=0\), \(c_6\ne0\), the four-point function of \(W_2,\phi,W_2,\phi\) contains \(D_{2\Delta,\Delta,2\Delta,\Delta}\), whose leading collision coefficient is \(\pi^{d/2}\Gamma(3\Delta-d/2)/\Gamma(3\Delta)\). It cannot have the required ordinary discrete OPE when \(6\Delta>d\).
+Consequently moving the first nonzero contact cumulant to arbitrarily high even order does not evade the obstruction. No separate Wick-composite closure assumption is needed. For example, when \(c_4=0\), \(c_6\ne0\), the forced four-point function of \(W_2,\phi,W_2,\phi\) contains \(D_{2\Delta,\Delta,2\Delta,\Delta}\), whose leading collision coefficient is \(\pi^{d/2}\Gamma(3\Delta-d/2)/\Gamma(3\Delta)\). It cannot have the required ordinary discrete OPE when \(6\Delta>d\).
 
-There is a possible stronger argument that would force this closure from the exact weak axioms: recursively isolate the regular term in \(W_{j-1}(x)\phi(x+re)-(j-1)C(r)W_{j-2}(x)\). Its low four-point function is Gaussian for \(j<n\), suggesting that positivity and uniqueness of its conformal-block expansion identify a nonzero finite scalar-primary combination of dimension \(j\Delta\). That induction requires an explicit proof of the relevant block identification and fixed-spectator limit, and is **not established here**. The proven extension remains conditional on (17), rather than a claim that every possible primary realization of the signed elementary hierarchy has already been excluded.
+The previously missing induction is proved in [wick-prefix-closure.md](wick-prefix-closure.md). At step \(j<n\), the mixed pair Gram kernel uses only \(2j\) elementary constituents and is Gaussian. Subtracting \((j-1)C(r)W_{j-2}\) leaves homogeneous polynomial energy coefficients. Polynomial complexification and the cross theorem give the regular limit against arbitrary spectators; its constant coefficient is a finite primary of dimension \(j\Delta\) and norm squared \(j!\). Thus changing the proposed primary realization does not evade this exclusion. The result remains restricted to the exact contact cumulants (6)–(7), without a renormalized or resummed replacement.
 
 ## Perturbative boundary
 
