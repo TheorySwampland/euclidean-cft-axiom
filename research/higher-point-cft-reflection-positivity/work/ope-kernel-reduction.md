@@ -1,6 +1,6 @@
 # OPE kernel reduction
 
-Status: exploratory reduction, 2026-11-15. This note isolates a sufficient analytic lemma; it does not prove that lemma or the fixed proposition.
+Status: historical reduction, updated 2026-11-15. The scalar consequences of the OPE below remain useful, but the proposed general positivity lemma is **false**, by [the subsequent construction](general-seed.md). No CFT counterexample follows from that construction.
 
 ## Target
 
@@ -61,26 +61,26 @@ and the reverse expansion. The inner sum converges absolutely for each fixed \(i
 
 The kernel is jointly real analytic at every positive \(s,t\) in this rectangle by the original correlator regularity. [All-point hermiticity](counterexample-route.md) follows by the same pair-OPE induction and analytic uniqueness, so Hermiticity is also available without positivity. The kernel need not be analytic at the excluded collision boundary \(s=0\) or \(t=0\). The formal states above are a notation for these scalar statements, not Hilbert-space vectors.
 
-## Sufficient analytic lemma
+## Refuted analytic lemma
 
-A useful candidate lemma is the following finite-label version.
+The first exploration batch proposed the following finite-label implication.
 
 > Let \(A_{bi,aj}\) have positive semidefinite finite principal submatrices and let the nonnegative real exponents \(E_i\) be locally finite. Suppose the two iterated generalized power expansions displayed above converge absolutely at each stage on a full positive rectangle and give a jointly real-analytic Hermitian kernel. Then this matrix-valued kernel is positive semidefinite, or at least has a nonempty open region on which it is a positive kernel.
 
 The scalar version alone is insufficient for the original mixed-word requirement unless it is proved in a way that extends to finitely many labels. Positive values \(K(t,t)\geq0\) alone are also insufficient: the conclusion must concern all finite Gram matrices with independently chosen \(t\)'s and labels.
 
-[The operator route](operator-route.md) records why an isolated iterated-sum argument fails. The new content in this candidate lemma is the open rectangle of OPE convergence together with analyticity. [The Dirichlet route](dirichlet-seed.md) investigates whether this additional content is enough.
+[The subsequent counterexample](general-seed.md) refutes this implication even in the scalar case, with strictly positive finite coefficient matrices, finite-support rows, and locally uniform absolute outer convergence on a full complex product. Thus the extra open rectangle and analyticity are insufficient. [The restricted Dirichlet results](dirichlet-seed.md) remain valid under their additional spectral assumptions.
 
 ## From a seed to the full test domain
 
 [The analytic route](analytic-route.md) proves a propagation statement for real-analytic kernels. To apply it to CFT, the seed must be positive jointly across the relevant finite collection of field tuples, rather than separately in each tuple sector. A convenient common parameter manifold is the product of their ordered negative-time configuration domains; the resulting kernel is matrix valued. Equivalently, add finite-dimensional coefficient variables to obtain a scalar kernel. These domains are connected, and all mixed correlators are analytic because the reflected and unreflected sides are separated.
 
-An open seed in the **full configuration variables**, with arbitrary finite labels, would therefore extend to the entire ordered configuration domain. Establishing a seed only on a single curve of contractions does not by itself supply that hypothesis. One can instead seek the candidate lemma uniformly as the fixed centers, displacement directions and spectators vary, or prove a matrix-valued continuation statement along a suitable parameter family. This point remains part of the reduction to finish.
+An open seed in the **full configuration variables**, with arbitrary finite labels, would therefore extend to the entire ordered configuration domain. Establishing a seed only on a single curve of contractions does not by itself supply that hypothesis. The refuted scalar lemma cannot provide such a seed; an affirmative proof must use further CFT relationships among the coefficients or configurations.
 
 Shorter words can be included by padding with identity insertions at distinct negative-time points, after which all word lengths equal \(N\). Identity insertions do not change their correlators. After primary point-word positivity is obtained, descendants follow by finite differences of insertion coordinates and continuity of the appropriate derivatives. Finally, compactly supported smearing follows by finite Riemann sums and continuity on the separated compact support. These operations preserve arbitrary finite mixed sums; no limit in word length is taken.
 
 ## Remaining gap
 
-The candidate generalized-power-series lemma has not been proved. In particular, neither ordinary Hartogs analyticity nor boundedness of individual correlators can simply be substituted for it: the axioms initially give extensions in one complex contraction variable while the other is real, and give no uniform bound over exchanged primaries. The collision boundary and arbitrary noninteger spectrum must be treated explicitly.
+The remaining question is whether the full conformal and OPE consistency conditions exclude the counterexample mechanism. The matrix construction supplies neither conformal covariance nor crossing for a complete hierarchy. It therefore invalidates this generic proof route without deciding the fixed proposition.
 
 The subsequent examples in [the analytic route](analytic-route.md) and [the tube route](tube-route.md) show that even a positive real kernel satisfying these abstract hypotheses may lack every ungrouped double-absolute convergence region and every product of far-right logarithmic half-planes. Those stronger conclusions must not replace the requested positivity conclusion.

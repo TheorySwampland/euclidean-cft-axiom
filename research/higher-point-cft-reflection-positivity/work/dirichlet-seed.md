@@ -2,6 +2,8 @@
 
 Status: partial mathematical result, 2026-11-15. The general CFT spectrum remains unresolved. Two restricted seed theorems below cover a lattice spectrum and a uniformly separated spectrum. This note uses the exact problem in [the fixed proposition](../input/108-higher-point-cft-reflection-positivity.md); no stronger OPE axiom is being adopted.
 
+Subsequent result: [the general seed note](general-seed.md) constructs a counterexample to the unrestricted abstract implication, even with locally normal iterated convergence on a full complex product. Thus the general CFT theorem must use information beyond this abstraction. The restricted results below are unaffected.
+
 ## Abstract question
 
 Let \(A=(A_{ij})_{i,j\geq0}\) be a Hermitian matrix whose finite principal submatrices are positive semidefinite, and let \(\lambda_i\geq0\) be locally finite real exponents. Suppose
@@ -73,7 +75,7 @@ Geometrically, the natural relative extremal function for the positive ray in th
 
 This observation is a guide, not a needed input to the proved lattice case. The envelope permits a finite amount of independent imaginary displacement at fixed real parts; it does not provide two entire vertical lines simultaneously. Standard coefficient extraction for arbitrary Dirichlet spectra uses long imaginary averages, and arbitrarily small energy gaps can worsen the required averaging scale. Discreteness in the source means local finiteness only; it supplies no uniform lower bound on spectral gaps and no lattice structure.
 
-The remaining candidate lemma is therefore a genuinely generalized-series statement: can positive semidefiniteness of \(A\), together with the full open-rectangle iterated convergence, force a positive kernel even when no joint absolute coefficient sum exists? The present note neither proves nor disproves this statement.
+The remaining candidate lemma was a genuinely generalized-series statement: can positive semidefiniteness of \(A\), together with the full open-rectangle iterated convergence, force a positive kernel even when no joint absolute coefficient sum exists? The subsequent [counterexample](general-seed.md) answers this abstract question negatively.
 
 ## A result for uniformly separated exponents
 

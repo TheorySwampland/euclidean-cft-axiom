@@ -2,6 +2,8 @@
 
 Date: 2026-11-15. Status: substantive obstruction and reduction; no proof or counterexample to the fixed proposition.
 
+Subsequent result: the generic open-domain scalar lemma proposed near the end of this initial note is false by [general-seed.md](general-seed.md). [The Schur continuation](schur-route.md) explains how the same construction defeats the associated evaluation-norm bound. The CFT-specific operator-domain question remains open.
+
 ## Source and scope
 
 The governing input is [the fixed proposition](../input/108-higher-point-cft-reflection-positivity.md). The baseline used here is Section 3.1–3.2 of [Kravchuk–Qiao–Rychkov v2](../input/arxiv-2104.02090v2/source/paper2.tex), especially the source labels `OPEhilbert`, `HCFTinner`, and the discussion following them. Its Appendix B (`OShigher`) identifies the failure of independently truncated repeated OPEs to be conjugate approximants. The arguments below preserve that distinction; no multipoint Hilbert space is assumed.

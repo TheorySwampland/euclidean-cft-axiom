@@ -1,6 +1,6 @@
 # Dirichlet obstruction route
 
-Status: exploratory restriction, 2026-11-15. No counterexample to the candidate lemma in [OPE kernel reduction](ope-kernel-reduction.md) has been found. The arguments below rule out several broad matrix constructions. They do not establish the lemma for arbitrary positive semidefinite matrices.
+Status: restrictions from the initial exploration, updated 2026-11-15. The general candidate lemma is now refuted by [a block pullback construction](general-seed.md). The restrictions below remain valid: that construction leaves the excluded graph class by an unbounded map which sends vanishing exponential sequences to sequences with nonzero limits.
 
 ## Setting
 

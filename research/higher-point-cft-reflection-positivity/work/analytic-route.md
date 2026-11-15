@@ -137,6 +137,6 @@ Nevertheless, the original ungrouped vector terms have norms \(e^{n^2}r^n\), whi
 
 This example shows that even full-product absolute iterated convergence plus analytic dependence and finite coefficient positivity does not imply the stronger simultaneous absolute convergence condition. Near-degenerate energy cancellations can preserve positive definiteness while invalidating the most direct convergence target. The literal CFT grouping and conformal representation constraints may impose additional structure, but discreteness alone does not impose a uniform energy gap.
 
-## Next step
+## Subsequent outcome
 
-The remaining focused analytic question is whether a positive-semidefinite coefficient matrix, a discrete nonnegative generalized exponent set, absolute iterated convergence on a full product interval, and a jointly real-analytic summed kernel force a nonempty region of positive definiteness. A proof would combine with the propagation lemma and insertion-number induction. An abstract counterexample to that focused statement would identify precisely which further CFT structure must be used, but would not itself be a counterexample to the fixed proposition.
+The focused scalar question was answered negatively in [the general-seed construction](general-seed.md). Positive finite coefficient matrices, a locally finite positive spectrum, and even locally uniform absolute iterated convergence on a full complex product do not force a positive kernel. The propagation lemma proved above is unaffected: the constructed kernel has no open positive-kernel seed. The CFT research must now use additional consistency relationships to produce a seed or realize an admissible counterexample.

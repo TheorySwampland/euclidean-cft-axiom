@@ -1,6 +1,6 @@
 # Tube route
 
-Date: 2026-11-15. Status: a proved bound and an explicit obstruction to a proposed complex-extension strategy. The fixed CFT proposition and the generalized-series positivity lemma remain unresolved.
+Date: 2026-11-15. Status: a proved bound and an explicit obstruction to a proposed complex-extension strategy. The fixed CFT proposition remains unresolved. The general scalar positivity lemma was subsequently refuted in [general-seed.md](general-seed.md), even with full-product holomorphy.
 
 ## Question
 
