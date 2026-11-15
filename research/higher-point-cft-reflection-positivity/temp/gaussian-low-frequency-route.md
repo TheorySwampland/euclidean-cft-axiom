@@ -1,8 +1,8 @@
 # Low-frequency continuation target
 
-Working memo, 2026-11-15. The established input is [the Minkowski frequency-gap bound](../work/minkowski-frequency-bound.md). The steps below are a proposed continuation, not yet a proved theorem or an update to the general problem status.
+Working memo, 2026-11-15. The first section has now been completed in [the Gaussian smeared-field theorem](../work/gaussian-smeared-bound.md), including the zero-frequency identification and an invariant smooth-translation-energy domain. The radial point estimate below remains a proposed continuation, not yet a proved theorem or an update to the general problem status.
 
-## Candidate unfiltered estimate
+## Completed unfiltered estimate
 
 For an exact Gaussian self-four-point scalar, write \(H=H_M\). A frequency band \(\epsilon\leq|\omega|\leq4\epsilon\), split into its two signs, has
 
@@ -29,7 +29,7 @@ The important remaining identification is \(A(f)u=\Phi(f)u\) for original finite
 
 For each fixed nonzero frequency band, the field estimate makes a matrix element continuous in the vacuum one-particle \(L^2\) norm. Riesz representation and the absolutely continuous energy marginal of \(\mu_\delta\) should make its translated matrix element tend to zero by Riemann–Lebesgue. The dyadic bounds are summable uniformly in the translation parameter, so the full \(A(f_t)\) matrix element also tends to zero. The original \(\Phi(f_t)\) matrix element between finite radial-energy probes tends to zero by equation (21) of the Minkowski note. Their polynomial difference must then vanish.
 
-If all of these passages are justified, this proves a linear Minkowski-energy bound for the unfiltered field. The case \(\delta=1/2\), possible here only at the three-dimensional free-scalar bound, is already covered by [the harmonic argument](../work/free-scalar-transfer.md). Check the vacuum measure and its energy marginal explicitly before treating the low-frequency step as complete.
+These passages are now justified in the linked theorem. The case \(\delta=1/2\), possible here only at the three-dimensional free-scalar bound, has a different answer: the same Minkowski-energy graph bound fails for generic smearings, as an explicit coherent-state sequence shows. Its radial point bound is covered separately by [the harmonic argument](../work/free-scalar-transfer.md).
 
 ## Candidate radial point estimate
 
@@ -64,4 +64,4 @@ The kernel normalization, angular representation bound, test-space estimates, an
 
 If the radial point estimate is proved, it should yield positivity for an open family obtained by adding any number of \(\psi\) insertions outside an established two-word state, followed by analytic propagation. The identification with the actual higher correlators still needs the previously recorded bounded-replacement argument, not just existence of positive operator products.
 
-Gaussian rigidity could then be approached using the global Minkowski commutator on a field-invariant smooth-energy domain. That would make a Wightman generalized-free argument noncircular for the \(\psi\)-generated sector. Neither that domain nor the required hierarchy identification is established in this memo.
+Gaussian rigidity could then be approached using the global Minkowski commutator on the now established field-invariant smooth-energy domain. That would make a Wightman generalized-free argument noncircular for the \(\psi\)-generated sector. The required hierarchy identification is still separate.
