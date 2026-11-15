@@ -4,6 +4,8 @@ Status: a complete sufficient criterion for the six-point milestone, derived on 
 
 The result permits smooth finite spectral cutoffs instead of the sharp canonical cutoffs in [the multichannel norm criterion](multichannel-route.md). This distinction matters: the smooth cutoff criterion applies to an explicit positive example whose sharp cutoff norms diverge at every radius.
 
+The later [cylinder-boundary estimate](cylinder-boundary.md) gives Hilbert-valued time distributions for a field acting on each fixed finite-energy input space. Its constants depend on that input cutoff, and its spectral sum concerns outgoing energy. It does not establish the uniform incoming-pair phase condition below.
+
 ## Bounded replacement
 
 Let \(W=A(x_1)B(x_2)C(x_3)\) be an ordinary triple. Contract a chosen source pair about an allowed center, and remove its known external scaling factor. With \(r=e^{-x}\), write its exact-energy-grouped expansion as

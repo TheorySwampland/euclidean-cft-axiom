@@ -4,6 +4,8 @@ Status: a quantitative four-point consequence is derived below; the [fixed highe
 
 The argument uses the actual primary three-point functions, their descendant coefficients, and the crossed single-pair OPE. It does not revisit the refuted abstract positivity lemma and does not assume a stress tensor, an energy bound, a partition function, or higher-point positivity.
 
+The later [cylinder-boundary extension](cylinder-boundary.md) proves the same outgoing polynomial bound on every fixed finite-energy input space, including arbitrary spin and descendants. It uses the subsequently established four-point spectator differentiation theorem. It also constructs Hilbert-valued cylinder time distributions on that finite-input domain; the constants remain uncontrolled as the input cutoff grows.
+
 ## Input
 
 The source is [Kravchuk–Qiao–Rychkov v2](../input/arxiv-2104.02090v2/source/paper2.tex), Section 2.3 and the four-point Hilbert-space theorem in Sections 3.1–3.2, especially the source labels `OPEgeneral`, `doublyinf`, `OPEhilbert`, and `HCFTinner`.
