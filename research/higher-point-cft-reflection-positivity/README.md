@@ -1,6 +1,6 @@
 # Higher-point CFT reflection positivity
 
-Status: active exploration, updated 2026-11-15. The fixed CFT proposition is **unresolved**: no proof under its exact assumptions and no admissible counterexample have been obtained. The second batch refuted the abstract positivity lemma proposed in the first batch. Mathematical results below are research derivations, not independently reviewed results.
+Status: active exploration, updated 2026-11-15. The fixed CFT proposition is **unresolved**: no proof under its exact assumptions and no admissible counterexample have been obtained. The third batch derived a quantitative four-point transition bound and extended the abstract counterexample to include a positive discrete-spectrum radial semigroup. Mathematical results below are research derivations, not independently reviewed results.
 
 ## Entry
 
@@ -8,6 +8,10 @@ Read [ENTRY.md](ENTRY.md) in full when resuming. [The fixed proposition](input/1
 
 ## Result
 
+* [Conformal transition bound](work/conformal-bound.md): crossing and the short-distance OPE determine the polynomial cumulative high-output-energy transition weight for every fixed finite scalar-primary input space. The estimate is not uniform when the incoming energy cutoff increases.
+* [Radial semigroup counterexample](work/semigroup-seed.md): even a positive semigroup with locally finite discrete spectrum, together with both absolute scalar OPE-shaped sums at every positive separation, can retain a negative summed kernel. [The geometric reduction](work/radial-separation.md) explains the CFT meaning and the missing intermediate-channel spectral identification.
+* [Multichannel norm criterion](work/multichannel-route.md): bounded low-point Hilbert norms of single-pair three-word truncations suffice for mixed six-point positivity by weak convergence. Local scalar convergence against every geometric low-point probe does not itself prove that bound.
+* [Model exclusion](work/hierarchy-model.md): honest random-variance Wick closure is positive under its local two-point conditions; fixed-dimensional Gaussian constructions cannot access the required shrinking-gap OPE mechanism. No interacting conformal realization has been constructed.
 * [Abstract counterexample](work/general-seed.md): a locally finite positive spectrum and positive finite coefficient matrices admit two equal, absolutely and locally uniformly convergent iterated sums on a full complex product, while the summed kernel has a strictly negative diagonal. The coefficient matrix can even have every finite principal submatrix positive definite. This refutes the generic seed lemma, **not** the CFT proposition.
 * [Realization boundary](work/nonlocal-counterexample.md): the mechanism has a symmetric operator realization, but no conformal covariance, crossing-consistent common OPE data, or complete CFT hierarchy has yet been supplied.
 * [Analytic kernel propagation](work/analytic-route.md): a jointly real-analytic kernel positive on one nonempty open region is positive throughout a connected configuration domain. The derivation covers mixed field tuples and word lengths. The missing input is an open local positive kernel for higher-point words.
@@ -23,11 +27,13 @@ Read [ENTRY.md](ENTRY.md) in full when resuming. [The fixed proposition](input/1
 
 ## Next step
 
-Use the **full CFT consistency relations** to decide whether the mechanism in the abstract counterexample can occur. Its high-energy finite blocks approximate a low-energy analytic function in every fixed scalar pairing, while an unbounded map retains a nonzero boundary value at infinite block number. Absolute single-pair convergence and analyticity alone do not prevent this.
+Use the **full CFT consistency relations** to decide whether the completion mechanism can occur. Its high-energy finite blocks approximate a low-energy analytic function in every fixed scalar pairing, while an unbounded map retains a nonzero boundary value at infinite block number. Even the positive discrete radial semigroup does not prevent an apparent intermediate zero-energy contribution absent from the true Hilbert coefficients.
 
-An affirmative route should derive quantitative control on approximate null sequences from crossing, conformal representation structure, or identities involving different pair choices. Exact null decoupling alone cannot suffice, since a small positive diagonal perturbation removes every finite coefficient null vector while retaining the abstract negative value. A negative route must realize compatible two- and three-point data and a complete conformal hierarchy, not merely the negative matrix kernel.
+The sharpest affirmative target is now the incoming-energy dependence of the four-point transition estimate in [conformal-bound.md](work/conformal-bound.md), equations (12)–(14). An exponential onset or shell-operator bound would give a local norm bound for triple words. Existing derivations control each fixed incoming field but do not control this dependence; mixed crossing and the full descendant/intertwiner relations must supply any improvement.
 
-Do not resume the refuted generic seed lemma as an open problem. Its restricted lattice and uniformly separated cases, the analytic propagation theorem, and the earlier convergence obstructions remain useful. The [scoped literature note](work/summability-literature.md) explains why an existing Dirichlet-kernel theorem assumes stronger double convergence.
+For a negative route, ordinary Gaussian, polynomial-moment and position-independent auxiliary models are excluded. A candidate must use genuinely infinite interacting OPE operations and supply compatible three-point tensors, all four-point crossing equations, and a complete analytic hierarchy. The birth–death semigroup construction supplies none of these conformal identities; invariance under its heat flow is not invariance under the full conformal group.
+
+Do not resume either refuted generic seed lemma, with or without the positive radial semigroup, as an open problem. The restricted lattice and uniformly separated cases, the analytic propagation theorem, and the CFT null-consistency statements remain useful. The [scoped literature note](work/summability-literature.md) explains why an existing Dirichlet-kernel theorem assumes stronger double convergence.
 
 ## Verification boundary
 
