@@ -1,6 +1,6 @@
 # Compatibility map
 
-Status: synthesis of the exploration through the twenty-third batch, 2026-11-15. The fixed CFT proposition remains unresolved. This map distinguishes constructed counterexamples to auxiliary implications from candidates satisfying the actual CFT axioms.
+Status: synthesis of the exploration through the twenty-fourth batch, 2026-11-15. The fixed CFT proposition remains unresolved. This map distinguishes constructed counterexamples to auxiliary implications from candidates satisfying the actual CFT axioms.
 
 ## Counterexample scope
 
@@ -49,6 +49,7 @@ The current positive results give increasingly strong control without establishi
 * [The Gaussian tensor estimate](gaussian-tensor-bound.md) gives a polynomial field bound for any finite-energy Wick tensor, including infinite one-particle rank and infinitely many active species. It needs a positive one-particle energy gap but no ambient spectral-density bound. Proper OPE-closed Wick subtheories inherit the bound and positive hierarchy; their finite one-particle support is not asserted or needed.
 * [Exact Gaussian four-point data](gaussian-four-point-route.md) imply that the identity-subtracted self-pair product is jointly analytic through coincidence with any fixed spectator word. The proof identifies polynomial energy coefficients in the positive pair space and then uses only the literal OPE and complexification. It does not identify the full hierarchy with a Wick realization or establish a global commutator on the one-field domain.
 * [Finite Gaussian-prefix closure](wick-prefix-closure.md) extends that argument to unequal composite/elementary pairs. Gaussian elementary correlators through \(2m\) force scalar-primary Wick powers through degree \(m\), with finite OPE-coefficient definitions and all-point regular point-splitting identities. This proves the previously additional composite-closure premise in the exact signed contact-model exclusion, but not a general Gaussian-rigidity theorem.
+* [Gaussian-prefix positivity](gaussian-prefix-positivity.md) constructs the full derivative-composite space through degree \(m\), and proves actual pair closure for degree sum at most \(m\) by exhaustion of the positive pair norm. It yields mixed positivity for words with a partition into at most two groups, each a single arbitrary field or embedded Gaussian fields of summed degree at most \(m\). In particular, a Gaussian prefix through \(2m\) implies pure elementary word positivity through length \(2m\), constraining correlators through \(4m\) without fixing them to their Gaussian values.
 * [The finite-rank defect theorem](finite-rank-conformal-defect.md) is conditional on square-summable word probes and a positive semidefinite, finite-rank kernel \(\langle q_{W'},q_W\rangle-B(W',W)\). It derives analyticity and the conformal Ward action of the residual feature space, then proves that its connected conformal representation is trivial. The residual is an extra vacuum component, not a positive-energy state. Simultaneous clustering onto the registered zero-energy fields would exclude it, but that clustering is not established under the weak axioms.
 * [The scalar-primary bound](conformal-intertwiner.md) gives exponential high-primary suppression for fixed light probes, including a dyadic-shell bound.
 * [The source-specific growth criterion](pair-domain.md) needs exponential control only along the actual pair's canonical partial-shell directions. It is weaker than an operator bound on all incoming vectors and would yield a genuine open three-word positive kernel.
@@ -65,6 +66,8 @@ The [joint tensor-product multiplication obstruction](pair-operator-extension.md
 The same negative model cannot have Hilbert-valued tempered radial-phase coefficients on even one vertical line when its defect is nonzero. The smoothing theorem would otherwise identify its scalar kernel with the positive Hilbert pairing. This pinpoints a growth property absent from that countermechanism without proving that actual CFT data have it.
 
 ## Current missing statement
+
+A finite Gaussian prefix now propagates farther as a positivity constraint: its forced derivative-composite fields have separated pair spectra within the degree budget, so two groups can each be reduced to one local field. This constrains a first non-Gaussian term and its higher completion. The argument stops when a reduction would require a pair whose degree sum exceeds the Gaussian prefix budget; it does not establish that the prefix extends to the next elementary order.
 
 The exact even contact-cumulant ansatz no longer has a freedom to avoid its bad mixed four-point function by choosing different local composite fields. The Gaussian prefix forces those fields. General non-Gaussian higher terms remain outside this logarithmic exclusion, so the prefix theorem is a constraint on that route rather than a resolution of the universal proposition.
 

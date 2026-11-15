@@ -63,7 +63,7 @@ In the comparison Fock model, let \(v=|\phi\rangle\), and let \(w_k\) be the mon
 \[
 |\phi(z)W_{j-1}(0)\rangle
 =(j-1)|z|^{-2\Delta}w_{j-2}
-a^\dagger(e^{z\cdot P}v)w_{j-1}.
++a^\dagger(e^{z\cdot P}v)w_{j-1}.
 \tag{6}
 \]
 
@@ -136,7 +136,7 @@ Put \(k=n-1\). The actual mixed four-point function is consequently
 \begin{aligned}
 &\langle W_k(x_1)\phi(x_2)W_k(x_3)\phi(x_4)\rangle\\
 &\qquad=G^{\rm G}_{W_k\phi W_k\phi}(x_1,x_2,x_3,x_4)
-c_{2n}D_{k\Delta,\Delta,k\Delta,\Delta}(x_1,x_2,x_3,x_4).
++c_{2n}D_{k\Delta,\Delta,k\Delta,\Delta}(x_1,x_2,x_3,x_4).
 \end{aligned}
 \tag{12}
 \]
@@ -183,3 +183,5 @@ Thus every first nonzero even contact cumulant is excluded without an additional
 This closes a previously recorded gap in the model exclusion, rather than proving that a Gaussian four-point function alone fixes all higher correlators. For a general first non-Gaussian elementary term, the forced fields constrain its finite point-splitting limits, but no logarithm like (14) need occur. The special exact contact hierarchy supplies that contradiction.
 
 The finite-prefix theorem itself uses only positive one- and two-word kernels, exact Gaussian data at the stated finite orders, ordinary conformal Ward identities, spectral local finiteness, and the original all-point single-pair OPE. It assumes neither higher-word positivity nor a common Fock realization of the full hierarchy.
+
+The subsequent [derivative-composite extension](gaussian-prefix-positivity.md) constructs every local Wick jet through degree \(m\) and proves its actual pair closure when the input degrees sum to at most \(m\). Repeated separated-pair replacement then gives pure elementary word positivity through length \(2m\), together with the specified mixed family. This extends the positivity consequence without asserting a longer Gaussian prefix.

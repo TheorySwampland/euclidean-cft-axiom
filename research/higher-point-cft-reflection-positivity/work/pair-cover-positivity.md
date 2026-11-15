@@ -4,6 +4,8 @@ Status: complete restricted consequence of the weak axioms and the previously pr
 
 The subsequent [polyharmonic consequence](polyharmonic-positivity.md) identifies a class whose pairs with every field are separated. It applies this replacement step at arbitrary word length to obtain mixed positivity for words with at most two insertions outside that class.
 
+The later [Gaussian-prefix consequence](gaussian-prefix-positivity.md) supplies a different repeatable reduction: Gaussian elementary data through \(2m\) force derivative-composite pair closure up to degree sum \(m\). It extends the two-group argument to pure elementary words through length \(2m\) and a specified mixed family, without assuming the higher elementary functions are Gaussian.
+
 ## Statement
 
 Call a pair of primary multiplets \(p,q\) separated if its accessible energies \(\Delta_k+n\), after finite exact-energy aggregation, have a positive minimum separation. The bound can depend on the pair. Equivalently, its accessible primary dimensions have finitely many fractional parts, by [the integer-tower argument](separated-spectrum-cft.md). Let \(\mathcal G\) be any collection of such pairs.
