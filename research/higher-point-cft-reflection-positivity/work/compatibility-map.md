@@ -1,6 +1,6 @@
 # Compatibility map
 
-Status: synthesis of the exploration through the sixteenth batch, 2026-11-15. The fixed CFT proposition remains unresolved. This map distinguishes constructed counterexamples to auxiliary implications from candidates satisfying the actual CFT axioms.
+Status: synthesis of the exploration through the seventeenth batch, 2026-11-15. The fixed CFT proposition remains unresolved. This map distinguishes constructed counterexamples to auxiliary implications from candidates satisfying the actual CFT axioms.
 
 ## Counterexample scope
 
@@ -34,6 +34,8 @@ The current positive results give increasingly strong control without establishi
 * [Charge adjoints and mixed constraints](charge-algebra.md) give essentially selfadjoint Hermitian zero-grade charges and a positive mixed commutator matrix on scalar-primary spaces with \(0<h\leq d\). These are constraints on finite local charge images, not arbitrary separated words.
 * [The separated-spectrum theorem](separated-spectrum-cft.md) proves the full all-point conclusion if each fixed primary pair's accessible distinct OPE energies have a positive minimum gap. The gap may depend on the pair; this additional condition is not an axiom of the fixed problem.
 * [Pair-cover positivity](pair-cover-positivity.md) needs separation only for the selected source pairs: arbitrary words of length at most two, triples containing such a pair, and quadruples covered by two such pairs form one positive mixed family. It forces positive \(H\)-only words through length four in any full completion of the integer-spectrum crossing ray.
+* [Polyharmonic positivity](polyharmonic-positivity.md) derives the selected-pair separation from a local null equation \(\Box^pF=0\): every \(F\times A\) primary dimension lies in \(\Delta_F+\Delta_A+\mathbb Z\). It proves mixed positivity for arbitrary finite words with at most two insertions outside a chosen polyharmonic collection. For scalars at the unitarity bound, harmonic removability also gives the scalar-only Wick hierarchy in each positive central sector.
+* [The free-scalar operator bound](free-scalar-transfer.md) obtains oscillator relations from the four-point identity-pole jump, on the original one-field finite-energy domain. Positive energy then yields a Fock mode decomposition and the polynomial estimate \(\|e^{-bD}\varphi(e)P_{\le E}\|\leq C_b(1+E)^{(d-1)/2}\). Harmonic removability and finite regular OPE extraction give a corresponding correlator factorization. Full positivity reduces to the original correlators restricted to mode-vacuum fields; it is not proved for that remaining part, and no new primary-basis OPE admissibility is asserted.
 * [Exact probe completeness](spectral-residue.md) says that an ordinary finite word with every one-field primary/descendant coefficient zero has all spectator pairings zero. A finite word with finite spectral support is the corresponding finite local-field state and has positive norm.
 * [Low-point null decoupling](cft-specific-route.md) now includes arbitrary descendant constituents and isolated null derivative jets in words of length at most two. It still does not imply continuity on norm-small nonzero sequences.
 * [The actual-pair estimate](pair-domain.md) controls the complete source tail at each fixed outgoing energy cutoff, including descendants and spin. It prevents high incoming blocks from creating a nonzero contribution at fixed outgoing energy.
@@ -56,6 +58,8 @@ The [joint tensor-product multiplication obstruction](pair-operator-extension.md
 The same negative model cannot have Hilbert-valued tempered radial-phase coefficients on even one vertical line when its defect is nonzero. The smoothing theorem would otherwise identify its scalar kernel with the positive Hilbert pairing. This pinpoints a growth property absent from that countermechanism without proving that actual CFT data have it.
 
 ## Current missing statement
+
+For a scalar at the unitarity bound, the interval-growth statement is now established and its free oscillator factor does not cause the positivity gap. The remaining question concerns general non-polyharmonic fields. Their self-OPE has no corresponding finite harmonic jump, so the oscillator argument does not extend merely from conservation or positive two-point modules.
 
 For a fixed actual pair state \(u=v_{ab}\), a fixed field \(\psi\), and an outgoing radial margin \(a>0\), define
 

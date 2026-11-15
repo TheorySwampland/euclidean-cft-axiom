@@ -2,6 +2,8 @@
 
 Status: complete restricted consequence of the weak axioms and the previously proved separated-spectrum seed, 2026-11-15; not independently reviewed. This strengthens the available field-specific positivity results without assuming a spectral condition on every pair. The unrestricted all-point proposition remains unresolved.
 
+The subsequent [polyharmonic consequence](polyharmonic-positivity.md) identifies a class whose pairs with every field are separated. It applies this replacement step at arbitrary word length to obtain mixed positivity for words with at most two insertions outside that class.
+
 ## Statement
 
 Call a pair of primary multiplets \(p,q\) separated if its accessible energies \(\Delta_k+n\), after finite exact-energy aggregation, have a positive minimum separation. The bound can depend on the pair. Equivalently, its accessible primary dimensions have finitely many fractional parts, by [the integer-tower argument](separated-spectrum-cft.md). Let \(\mathcal G\) be any collection of such pairs.

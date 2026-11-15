@@ -1,6 +1,6 @@
 # Higher-point CFT reflection positivity
 
-Status: active exploration, updated 2026-11-15. The fixed CFT proposition is **unresolved**: no proof under its exact assumptions and no admissible counterexample have been obtained. The sixteenth batch gave a multiplicity-independent operator-norm transfer bound for complete primary-dimension intervals, using finite-level real four-point data. A fully positive comparison model shows that absolute individual-family summability can fail at every damping margin, even for mutually orthogonal contributions. The needed interval or actual-source norm bound remains unproved. Mathematical results below are research derivations, not independently reviewed results.
+Status: active exploration, updated 2026-11-15. The fixed CFT proposition is **unresolved**: no proof under its exact assumptions and no admissible counterexample have been obtained. The seventeenth batch proved mixed positivity for arbitrary words with at most two non-polyharmonic insertions. For a scalar at the unitarity bound, a four-point harmonic jump gives oscillator relations and a polynomial bound on every primary interval. The corresponding growth estimate for generic fields remains unproved. Mathematical results below are research derivations, not independently reviewed results.
 
 ## Entry
 
@@ -10,6 +10,8 @@ The [compatibility map](work/compatibility-map.md) is the compact guide to which
 
 ## Result
 
+* [Polyharmonic positivity](work/polyharmonic-positivity.md): a local equation \(\Box^pF=0\) forces every \(F\times A\) primary into one dimension class modulo integers. The separated-pair replacement argument then proves mixed positivity for arbitrary finite words with at most two other insertions, including descendants and smearing. Scalars at the unitarity bound have Gaussian scalar-only correlators, sector by sector.
+* [Free-scalar transfer](work/free-scalar-transfer.md): for \(\Delta_\varphi=(d-2)/2\), the harmonic four-point function has only an identity Green-kernel jump. Its radial coefficients satisfy oscillator commutation relations on the positive finite-energy domain. This gives \(\|e^{-bD}\varphi(e)P_{\le E}\|\leq C_b(1+E)^{(d-1)/2}\), hence polynomial primary-interval norms. Correlators also factor into free Wick composites and the mode-vacuum fields; positivity of those remaining correlators is still unproved.
 * [Primary-band transfer](work/primary-band-transfer.md): the finite-level frame works in operator norm on any finite collection of primary families in a unit dimension interval, with constants independent of multiplicity. It reduces a sufficient damped-field bound to exponential growth of the largest eigenvalue of finite-level four-point Gram matrices. A complete positive generalized-free model has convergent orthogonal primary sums but divergent sums of individual family norms in a rotated multiplicity basis. A source-dependent restriction to its multiplicity submodule is also available.
 * [Real four-point transfer quantity](work/real-transfer-quantity.md): uniform conformal generator estimates give a bounded damped complex translation and control nearby complex pair configurations by one real configuration. The complete-family transfer norm is bounded by \(e^{-(a-\eta)\Delta_A}\sqrt{Q_A}\), where \(\eta>0\) is arbitrary and \(Q_A\) uses only the first \(2d-1\) normalized levels at a real four-point configuration. The weighted primary sum is still an extra sufficient condition.
 * [Uniform finite-level reduction](work/finite-level-transfer.md): the vector tensor-product rule and level-one positivity give \(\sum_\mu P_\mu K_\mu\geq n[n-2(d-1)]\) at level \(n\). A frame based on level \(2(d-1)\) controls every higher level without a primary-dependent inverse-frame factor. The complete transfer norm is bounded by a finite-level four-point quantity \(B_A\); an explicit sufficient sum retains the actual pair weights \(\|P_ku\|\).
@@ -58,6 +60,8 @@ The [compatibility map](work/compatibility-map.md) is the compact guide to which
 * [Negative-route restriction](work/dirichlet-obstruction.md): finite-rank, independent finite-block, and certain graph-Laplacian constructions cannot violate the reduced positivity statement under its summability hypotheses.
 
 ## Next step
+
+The shortened scalar case now supplies a concrete successful mechanism: its harmonic null equation and identity pole turn four-point crossing into oscillator commutators, which control all incoming energies. Its free factor can be removed from the positivity question inside the original hierarchy. The general problem must address fields without this harmonic mode structure; conserved-current Ward identities alone do not give the same commutator.
 
 Use the **full CFT consistency relations** to decide whether the completion mechanism can occur. The actual-pair estimate now excludes high-source contamination of every fixed outgoing energy sector, including descendants and spin. A remaining failure of the canonical reduced-word norm must escape to unbounded output energy.
 
