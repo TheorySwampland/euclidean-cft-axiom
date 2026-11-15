@@ -180,6 +180,8 @@ The subsequent [finite-level transfer formula](finite-level-transfer.md) gives a
 
 The later [real-configuration estimate](real-transfer-quantity.md) expresses that sufficient condition entirely through finite-level four-point values at one fixed real geometry, after an arbitrarily small exponential dimension loss. It does not bound the remaining primary sum.
 
+The [primary-band refinement](primary-band-transfer.md) instead controls a whole primary-dimension interval in operator norm, using a finite-level four-point largest eigenvalue with no multiplicity factor. Its source-weighted criterion bounds the actual cutoffs in (12), including partial intervals. Its complete positive comparison shows why absolute summability of individual family vectors can be too strong even when those vectors are mutually orthogonal.
+
 There is one useful algebraic distinction: the complete-family projection
 \(\Pi_L=\sum_{\Delta_k\leq L}P_k\) commutes with \(P_\mu,K_\mu,D,M_{\mu\nu}\) on the one-field algebraic domain. Thus \(S_L=e^{-aD}\psi(e)e^{-\beta D}\Pi_Lu\), with the finite-family interpretation already proved, retains entire conformal modules. A total-energy cutoff cuts those modules. This does not make \(\Pi_L\) commute with the inserted field \(\psi\), and it gives no norm estimate by itself.
 

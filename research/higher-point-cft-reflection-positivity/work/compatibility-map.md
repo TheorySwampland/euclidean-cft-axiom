@@ -1,6 +1,6 @@
 # Compatibility map
 
-Status: synthesis of the exploration through the fifteenth batch, 2026-11-15. The fixed CFT proposition remains unresolved. This map distinguishes constructed counterexamples to auxiliary implications from candidates satisfying the actual CFT axioms.
+Status: synthesis of the exploration through the sixteenth batch, 2026-11-15. The fixed CFT proposition remains unresolved. This map distinguishes constructed counterexamples to auxiliary implications from candidates satisfying the actual CFT axioms.
 
 ## Counterexample scope
 
@@ -40,6 +40,7 @@ The current positive results give increasingly strong control without establishi
 * [The full-family transfer estimate](family-transfer.md) controls all descendants of any fixed primary, including spin and shortening. A Casimir frame bound and the identity OPE give one sufficient outgoing margin valid for every family. At that margin, output projection onto all primaries below a fixed dimension cutoff has an exponentially small source tail, even though the projection contains infinitely many descendants.
 * [The finite-level refinement](finite-level-transfer.md) makes the higher-level frame uniform in the primary representation by starting from normalized level \(2(d-1)\). All remaining family constants are contained in four-point data from the first \(2d-1\) levels. Their actual-source weighted sum is an explicit sufficient condition, not an established consequence.
 * [The real-configuration refinement](real-transfer-quantity.md) replaces the complex supremum in that finite-level data by a finite sum \(Q_A\) of real four-point values, with an arbitrarily small exponential primary-dimension loss. Uniform positive-energy generator estimates give the needed bounded damped complex translation. The joint growth of \(Q_A\) and the actual source weights is still uncontrolled.
+* [The primary-band estimate](primary-band-transfer.md) makes the same reduction in operator norm for every complete primary-dimension interval. Its constants are independent of multiplicity, and its finite four-point quantity is a largest eigenvalue rather than a trace. The source multiplicity submodule may be retained. A complete positive model shows that absolute individual-family summability is not forced in an arbitrary primary basis, even when the actual source weights are kept and all output vectors are orthogonal.
 * [The scalar-primary bound](conformal-intertwiner.md) gives exponential high-primary suppression for fixed light probes, including a dyadic-shell bound.
 * [The source-specific growth criterion](pair-domain.md) needs exponential control only along the actual pair's canonical partial-shell directions. It is weaker than an operator bound on all incoming vectors and would yield a genuine open three-word positive kernel.
 * [The radial-phase criterion](radial-phase-criterion.md) weakens the sharp-cutoff target further: uniform Hilbert-valued temperedness of the four-point probe coefficients gives strongly convergent smooth finite cutoffs after extra contraction. It is an unproved sufficient condition, not an added axiom.
@@ -80,6 +81,8 @@ The derived primary-iterate representation supplies a second alternative: bounde
 Equation (15) of [the finite-level note](finite-level-transfer.md) is a concrete, stronger sufficient bound for that primary sum. It retains \(\|P_ku\|\) for the actual pair and uses only a fixed number of normalized levels in each remaining four-point quantity. It may lose cancellations and is not claimed necessary; the infinite-primary estimate remains open.
 
 Equation (18) of [the real-configuration note](real-transfer-quantity.md) expresses this target using only four-point values at a fixed real configuration. Its derivation uses no thermal trace and no simultaneous OPE. The remaining issue is primary growth and actual-source summation, rather than a separate analytic-supremum estimate.
+
+The stronger and basis-independent refinement is [the primary-band operator estimate](primary-band-transfer.md): use the largest eigenvalue \(q_m\) of the low-level four-point Gram matrix for primaries in \([m,m+1)\), optionally restricted to the source multiplicity submodule. Exponential growth of these quantities, or their weighted summability against \(\|P_{S_m}u\|\), is sufficient and still unproved. Its positive comparison warns that the preceding absolute-family criteria can diverge at all margins solely from distributing a source over a large degenerate primary basis.
 
 Equivalently, every completed Hilbert probe \(q\) must give a tempered locally finite source-energy distribution. The Baire lemma upgrades that all-probe assertion to the uniform bound, but finite-energy probes alone do not satisfy its complete-space hypothesis. Every finite collection of full conformal families is now controlled at one common sufficient damping margin. The missing uniformity is in the infinite primary sum.
 

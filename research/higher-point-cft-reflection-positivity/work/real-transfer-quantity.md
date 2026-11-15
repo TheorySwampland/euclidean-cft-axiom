@@ -4,6 +4,8 @@ Status: an unconditional refinement of [the finite-level transfer reduction](fin
 
 The argument also gives a direct, representation-uniform complex neighborhood for translated two-field Hilbert vectors. Its radius depends on the outgoing radial margin. It uses the positive one-field conformal modules and established four-point positivity, without a spectral-density hypothesis or a bounded point field on the whole Hilbert space.
 
+The subsequent [primary-band refinement](primary-band-transfer.md) applies this argument in operator norm to a whole finite primary collection, avoiding a trace or multiplicity factor. Its positive comparison model shows that the absolute individual-family criterion below can fail at every margin in an arbitrary primary basis, even when the actual Hilbert sum converges orthogonally. The criterion remains sufficient; the interval norm is the preferable basis-independent target.
+
 ## Statement
 
 Let \(\Psi=(\psi_1,\ldots,\psi_r)\) be a fixed finite primary rotation multiplet, with the adjoint multiplet included if needed. Put \(N=2(d-1)\), and, for a primary family \(A\), let
