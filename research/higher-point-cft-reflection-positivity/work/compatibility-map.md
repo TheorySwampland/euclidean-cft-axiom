@@ -1,6 +1,6 @@
 # Compatibility map
 
-Status: synthesis of the exploration through the twenty-fifth batch, 2026-11-15. The fixed CFT proposition remains unresolved. This map distinguishes constructed counterexamples to auxiliary implications from candidates satisfying the actual CFT axioms.
+Status: synthesis of the exploration through the twenty-sixth batch, 2026-11-15. The fixed CFT proposition remains unresolved. This map distinguishes constructed counterexamples to auxiliary implications from candidates satisfying the actual CFT axioms.
 
 ## Counterexample scope
 
@@ -25,6 +25,8 @@ Status: synthesis of the exploration through the twenty-fifth batch, 2026-11-15.
 None of these rows is a counterexample to the fixed proposition. In particular the strongest abstract construction is evidence that certain implications fail, not evidence that the CFT class contains a negative system.
 
 There is now an [admissible positive comparison hierarchy](primary-sum-boundary.md) with locally finite but superexponentially large species multiplicity. It has no finite thermal trace, and a fixed damped field is bounded but not Hilbert–Schmidt. This disproves automatic trace/summed-family-Hilbert–Schmidt requirements, while satisfying the original positivity conclusion.
+
+The [static-addition comparison](local-commutator-balance.md) is different: it has a positive locally finite conformal state representation, Gaussian vacuum self-correlators, and a global c-number field commutator, but an arbitrarily large energy-preserving addition makes every doubly damped field unbounded. Its field matrix fails the explicit primary-to-descendant relation. It is not a conformally covariant field or an admissible CFT hierarchy.
 
 ## Exact CFT information retained
 
@@ -51,6 +53,7 @@ The current positive results give increasingly strong control without establishi
 * [Finite Gaussian-prefix closure](wick-prefix-closure.md) extends that argument to unequal composite/elementary pairs. Gaussian elementary correlators through \(2m\) force scalar-primary Wick powers through degree \(m\), with finite OPE-coefficient definitions and all-point regular point-splitting identities. This proves the previously additional composite-closure premise in the exact signed contact-model exclusion, but not a general Gaussian-rigidity theorem.
 * [Gaussian-prefix positivity](gaussian-prefix-positivity.md) constructs the full derivative-composite space through degree \(m\), and proves actual pair closure for degree sum at most \(m\) by exhaustion of the positive pair norm. It yields mixed positivity for words with a partition into at most two groups, each a single arbitrary field or embedded Gaussian fields of summed degree at most \(m\). In particular, a Gaussian prefix through \(2m\) implies pure elementary word positivity through length \(2m\), constraining correlators through \(4m\) without fixing them to their Gaussian values.
 * [Cylinder boundary values](cylinder-boundary.md) extend the fixed-input outgoing transition bound to arbitrary spinning primary/descendant states below any fixed energy cutoff. They yield Hilbert-valued time distributions and two-field weak products. With exact Gaussian self-four-point data, the regular pair remainder makes the local commutator a c-number quadratic-form distribution on a common neighborhood. Uniform control as the input cutoff grows, global conformal transport, and field-product domains are not supplied.
+* [The local commutator balance](local-commutator-balance.md) gives exact weighted upward/downward transition identities in that Gaussian case. The first scalar descendant bounds a diagonal primary coupling by lowering weight. A finite-cutoff flux identity follows by canceling internal transitions, but its right side contains the cutoff dimension and is not the desired operator-norm estimate.
 * [The finite-rank defect theorem](finite-rank-conformal-defect.md) is conditional on square-summable word probes and a positive semidefinite, finite-rank kernel \(\langle q_{W'},q_W\rangle-B(W',W)\). It derives analyticity and the conformal Ward action of the residual feature space, then proves that its connected conformal representation is trivial. The residual is an extra vacuum component, not a positive-energy state. Simultaneous clustering onto the registered zero-energy fields would exclude it, but that clustering is not established under the weak axioms.
 * [The scalar-primary bound](conformal-intertwiner.md) gives exponential high-primary suppression for fixed light probes, including a dyadic-shell bound.
 * [The source-specific growth criterion](pair-domain.md) needs exponential control only along the actual pair's canonical partial-shell directions. It is weaker than an operator bound on all incoming vectors and would yield a genuine open three-word positive kernel.
@@ -67,6 +70,8 @@ The [joint tensor-product multiplication obstruction](pair-operator-extension.md
 The same negative model cannot have Hilbert-valued tempered radial-phase coefficients on even one vertical line when its defect is nonzero. The smoothing theorem would otherwise identify its scalar kernel with the positive Hilbert pairing. This pinpoints a growth property absent from that countermechanism without proving that actual CFT data have it.
 
 ## Current missing statement
+
+The local commutator now has an energy-weighted consequence that can be combined with canonical descendant coefficients. This constrains large diagonal couplings through lowering transitions, but does not bound those transitions or equally energetic matrix entries uniformly. The finite-cutoff trace identity loses multiplicity control. The comparison with an added static operator shows exactly why primary covariance cannot be omitted when trying to close this step.
 
 The local Gaussian commutator now exists as a quadratic-form distribution with all finite-energy probes, rather than only as a scalar analytic germ. The unresolved passage is to global pair configurations or to an operator domain admitting the needed mode products. The new polynomial estimate controls outgoing energy for fixed inputs; it neither bounds growing incoming-primary intervals nor establishes the triple-source Hilbert-tempered phase criterion.
 

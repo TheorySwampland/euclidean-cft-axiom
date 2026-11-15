@@ -232,6 +232,8 @@ Thus these are actual conformal descendant amplitudes, rather than freely assign
 
 The Gamma-function factor tends to one as \(h\to\infty\). Any fixed finite value of this contribution disappears after division by \(\Lambda^{2\delta}\) in (5), however large that value is. Equation (11) is not a claim that arbitrarily large couplings solve all crossing equations. It shows that the leading outgoing-energy asymptotic and this exact descendant subsector alone do not give a uniform heavy diagonal bound. The remaining descendant directions and the other crossing relations still matter.
 
+With the additional exact Gaussian self-four-point hypothesis for \(\psi\), the later [local commutator balance](local-commutator-balance.md) combines the first descendant in (10) with an exact energy-weighted sum rule. Its equation (12) bounds \(|f_{H\psi H}|^2/h\) by a fixed scalar plus weighted lowering transitions. This is a new constraint, but those lowering terms are not yet bounded uniformly in \(h\).
+
 ## Cutoff dependence
 
 For a finite scalar-primary input space \(E_\Lambda\) of dimensions at most \(\Lambda\), let
