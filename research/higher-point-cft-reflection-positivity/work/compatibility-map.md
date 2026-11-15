@@ -1,6 +1,6 @@
 # Compatibility map
 
-Status: synthesis of the exploration through the eighth batch, 2026-11-15. The fixed CFT proposition remains unresolved. This map distinguishes constructed counterexamples to auxiliary implications from candidates satisfying the actual CFT axioms.
+Status: synthesis of the exploration through the ninth batch, 2026-11-15. The fixed CFT proposition remains unresolved. This map distinguishes constructed counterexamples to auxiliary implications from candidates satisfying the actual CFT axioms.
 
 ## Counterexample scope
 
@@ -36,11 +36,15 @@ The current positive results give increasingly strong control without establishi
 * [The actual-pair estimate](pair-domain.md) controls the complete source tail at each fixed outgoing energy cutoff, including descendants and spin. It prevents high incoming blocks from creating a nonzero contribution at fixed outgoing energy.
 * [The scalar-primary bound](conformal-intertwiner.md) gives exponential high-primary suppression for fixed light probes, including a dyadic-shell bound.
 * [The source-specific growth criterion](pair-domain.md) needs exponential control only along the actual pair's canonical partial-shell directions. It is weaker than an operator bound on all incoming vectors and would yield a genuine open three-word positive kernel.
+* [The radial-phase criterion](radial-phase-criterion.md) weakens the sharp-cutoff target further: uniform Hilbert-valued temperedness of the four-point probe coefficients gives strongly convergent smooth finite cutoffs after extra contraction. It is an unproved sufficient condition, not an added axiom.
+* [Three-channel recontraction](triple-channel-boundary.md) gives exact finite-cutoff formulas using shared CFT data. The cyclic associator relation controls differences of tails or boundary defects, not a common nonzero component.
 * [Analytic propagation](analytic-route.md) extends a positive open kernel to the whole connected test domain. It cannot create the initial positive region.
 
 The abstract construction with both fusion orders has a small Hilbert coefficient vector but a negative prescribed kernel. Thus proving square summability of the coefficients alone would still leave a logical step: the source cutoff limit must equal the Hilbert pairing of those coefficients. Canonical boundedness or an appropriately justified replacement approximation would establish that identification.
 
 The selfadjoint-extension refinement now expresses this difference as a Green form between a source and a damped output probe. It is possible for every source to belong to one selfadjoint extension while the probes fail its boundary condition. Source-domain membership alone is therefore insufficient even when it holds holomorphically on the full open parameter family.
+
+The same negative model cannot have Hilbert-valued tempered radial-phase coefficients on even one vertical line when its defect is nonzero. The smoothing theorem would otherwise identify its scalar kernel with the positive Hilbert pairing. This pinpoints a growth property absent from that countermechanism without proving that actual CFT data have it.
 
 ## Current missing statement
 
@@ -60,6 +64,8 @@ A concrete sufficient statement is
 \]
 
 on an open family of actual two-field configurations. The [pair-domain proof](pair-domain.md) shows exactly how this gives a local positive kernel after additional source contraction. This remains a target, not an assumption or a necessary reformulation of the original proposition.
+
+The new alternative is a uniform distribution estimate on the imaginary radial-time continuation of \(\langle q,W\rangle\), with its bound proportional to the one-field Hilbert norm \(\|q\|\). These scalar functions use four-point data. [The radial-phase proof](radial-phase-criterion.md) makes smooth finite OPE weights converge in Hilbert norm after extra contraction. It tolerates near-degenerate cancellations which make every sharp cutoff norm unbounded. Establishing that uniform estimate from all-channel consistency is an open task.
 
 An alternative proof could identify the higher-point spectral pairing directly. [The Mellin-residue analysis](spectral-residue.md) isolates the required source-sum interchange and the unproved endpoint/remainder control. Its individual source-descendant expansion is now justified by the new theorem; the infinite interchange is not. Arbitrary higher-point spectator differentiation also remains outside the unconditional result.
 

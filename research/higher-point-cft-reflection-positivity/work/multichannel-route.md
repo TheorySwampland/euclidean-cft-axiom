@@ -2,6 +2,8 @@
 
 Status: an exact sufficient four-point estimate and an obstruction to upgrading scalar convergence by coherent-state geometry alone. Recorded 2026-11-15. No proof of the three-insertion milestone or counterexample to [the fixed proposition](../input/108-higher-point-cft-reflection-positivity.md) is obtained.
 
+Subsequent developments: [the radial-phase criterion](radial-phase-criterion.md) replaces bounded sharp cutoffs by smooth finite weights and derives their norm convergence from a uniform Hilbert-valued tempered-distribution condition. [The three-channel analysis](triple-channel-boundary.md) gives exact recontraction and cutoff-associator identities, while showing that the cyclic relation controls differences rather than a possible common defect.
+
 The input is the full hierarchy with arbitrary permitted OPE centers, permutation symmetry, conformal covariance, and the source's grouped absolute single-pair convergence. The proposed estimate below is a target to derive from that input, not an additional axiom silently imposed on the problem.
 
 ## A sufficient estimate using only four-point data
