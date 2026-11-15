@@ -1,6 +1,6 @@
 # Compatibility map
 
-Status: synthesis of the exploration through the eighteenth batch, 2026-11-15. The fixed CFT proposition remains unresolved. This map distinguishes constructed counterexamples to auxiliary implications from candidates satisfying the actual CFT axioms.
+Status: synthesis of the exploration through the nineteenth batch, 2026-11-15. The fixed CFT proposition remains unresolved. This map distinguishes constructed counterexamples to auxiliary implications from candidates satisfying the actual CFT axioms.
 
 ## Counterexample scope
 
@@ -11,6 +11,7 @@ Status: synthesis of the exploration through the eighteenth batch, 2026-11-15. T
 | [Radial semigroup seed](semigroup-seed.md) | Adds a positive discrete-spectrum semigroup and all positive radial separations | It fails the source expansion against its own lowest-energy one-field probe, as proved in [spectral-residue.md](spectral-residue.md) |
 | [Both fusion orders](fusion-order-lemma.md) | Finite coordinate synthesis, both indicated fusion orders, a holomorphic Hilbert-valued coefficient vector, finite inner sums, and absolute outer sums still coexist with a negative kernel | The finite-band coefficients are not actual primary/descendant intertwiners and have no crossing-consistent full hierarchy |
 | [Common selfadjoint extension](pair-operator-extension.md) | Adds one symmetric field matrix, genuine radial Hilbert sources, and one selfadjoint extension containing every source holomorphically; the same negative open kernel survives as a Green form | The damped output probes violate that extension's boundary condition; conformal intertwiners and the other Euclidean channels remain absent |
+| [Canonical common algebra](canonical-algebra-model.md) | One associative ambient product and canonical symmetric three-point tensor; positive pair Hilbert space, every four-point crossing identity, absolute pair expansions against all finite words, and square-summable word probes, yet a negative triple | The formal constant-correlator realization has infinitely many dimension-zero fields and violates spectral local finiteness; no locally finite conformal lift is supplied |
 | [Meromorphic completion](meromorphic-completion.md) | A local completion has exact \(SL(2)\) generators and all positive radial times, with extra representation sectors | It is not a signed correlator hierarchy; global configuration coverage and canonical absolute OPE convergence are not supplied |
 | [Ward-only coefficients](conformal-intertwiner.md) | Positive conformal modules and common cyclic scalar three-point constants allow arbitrarily large heavy diagonal entries | Four-point crossing has not been solved |
 | [Ordered \(SL(2)\) crossing family](mixed-crossing-example.md) | Exact positive one-dimensional blocks and the ordered four-point crossing equation allow arbitrary amplitude | No complete hierarchy or higher-dimensional conformal-block/permutation completion |
@@ -59,6 +60,8 @@ The [joint tensor-product multiplication obstruction](pair-operator-extension.md
 The same negative model cannot have Hilbert-valued tempered radial-phase coefficients on even one vertical line when its defect is nonzero. The smoothing theorem would otherwise identify its scalar kernel with the positive Hilbert pairing. This pinpoints a growth property absent from that countermechanism without proving that actual CFT data have it.
 
 ## Current missing statement
+
+Static common-field consistency no longer remains an untested escape from the abstract obstruction: [the canonical algebra model](canonical-algebra-model.md) satisfies it at every insertion number and still has a shared rank-one negative component. Its canonical expansions are actual Hilbert basis expansions of pair products, and all scalar sums are absolutely convergent. The missing ingredient in that model is a locally finite conformal grading, not another static associativity identity.
 
 For a scalar at the unitarity bound, the interval-growth statement is now established and its free oscillator factor does not cause the positivity gap. The remaining question concerns general non-polyharmonic fields. Their self-OPE has no corresponding finite harmonic jump, so the oscillator argument does not extend merely from conservation or positive two-point modules.
 

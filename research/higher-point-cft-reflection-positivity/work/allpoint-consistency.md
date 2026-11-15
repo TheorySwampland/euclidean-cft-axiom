@@ -2,6 +2,8 @@
 
 Status: research derivation, 2026-11-15; not independently reviewed. The fixed CFT proposition remains unresolved. This note examines whether the universal quantifier over finite insertion counts can itself eliminate the completion defect. It gives a precise obstruction to elementary amplification arguments, a weakly convergent associative model, and a CFT identity-channel observation. Neither model is an admissible CFT counterexample.
 
+The subsequent [canonical common-algebra construction](canonical-algebra-model.md) supplies the property missing from the weak model here: its pair expansions are genuine orthonormal Hilbert expansions, with absolute convergence against every finite word and one common symmetric three-point tensor. Pair words are positive but a triple is negative. Its formal zero-dimensional realization has infinite spectral multiplicity, so the locally finite CFT problem remains open.
+
 ## Source boundary
 
 The target is [the fixed proposition](../input/108-higher-point-cft-reflection-positivity.md), with authority fixed by [the input guide](../input/README.md). Section 2.3 of [the locked source](../input/arxiv-2104.02090v2/source/paper2.tex) requires the same primary and descendant OPE data in every correlator, with absolute convergence after the specified finite grouping. The source does not require bounds uniform in insertion number, a generating function for arbitrary field products, or norm convergence of repeated OPEs.

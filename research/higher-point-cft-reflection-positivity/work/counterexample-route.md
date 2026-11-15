@@ -2,6 +2,8 @@
 
 Status: exploration, 2026-11-15. No admissible counterexample has been constructed. The results below eliminate several simple construction strategies and identify where an infinite-dimensional obstruction would have to enter.
 
+The later [canonical common-algebra model](canonical-algebra-model.md) realizes the abstract discontinuous-completion mechanism with one associative ambient product, all common four-point identities, and absolute canonical pair expansions against every finite word. Its formal zero-dimensional conformal realization has infinite multiplicity, so it does not satisfy the fixed CFT class. This sharpens the infinite-dimensional possibility discussed below without changing the unresolved status.
+
 ## Source boundary
 
 The target is the [fixed proposition](../input/108-higher-point-cft-reflection-positivity.md), with the exact all-point axiom system in [Kravchuk–Qiao–Rychkov, Section 2.3](../input/arxiv-2104.02090v2/source/paper2.tex). The all-point hierarchy, finite spectral multiplicity below every energy, real analyticity, and exact single-pair OPE equality are essential. An abstract nonpositive completion or a modified six-point function alone is insufficient.

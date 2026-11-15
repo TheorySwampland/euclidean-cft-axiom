@@ -4,6 +4,8 @@ Status: exact finite-cutoff identities and an operator-boundary bookkeeping resu
 
 The authority remains [the input guide](../input/README.md). The relevant established ingredients are the low-point Hilbert space, [finite-output pair estimates](pair-domain.md), [source and low-point spectator differentiation](descendant-convergence.md), and the distinction between a maximal operator domain and its boundary condition in [the extension note](pair-operator-extension.md). This note keeps actual CFT geometry separate from a useful position-independent algebraic specialization.
 
+The later [canonical algebra model](canonical-algebra-model.md) realizes a common rank-one negative component in the position-independent specialization, using one associative ambient product and absolute canonical pair expansions at every order. It is stronger than independently cloned channel data, but its zero-dimensional conformal realization has infinite multiplicity and is not an admissible CFT counterexample.
+
 ## Actual channel and cutoff
 
 Let \(W=A(x_A)B(x_B)C(x_C)\) be an ordinary triple in the negative half-space. On an open region where the three chosen pair OPEs are allowed, write
