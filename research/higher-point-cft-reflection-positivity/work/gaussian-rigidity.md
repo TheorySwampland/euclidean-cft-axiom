@@ -2,6 +2,8 @@
 
 Status: a restricted rigidity theorem under the exact weak axioms, obtained on 2026-11-15; not independently reviewed. A real scalar whose self-four-point function is exactly generalized free has the Gaussian scalar-only hierarchy at every insertion number. The proof combines the established commutator and energy bounds with a direct identification of its Minkowski vacuum products and radial Euclidean products. No all-point Wightman reconstruction theorem is assumed. Arbitrary mixed-field reflection positivity remains unresolved.
 
+The subsequent [spinning extension](spinning-gaussian-extension.md) proves the corresponding result for an adjoint-closed bosonic tensor multiplet whose complete tensor four-point kernel is Gaussian. Its additional work controls the conformal-frame boost and matrix spectral measure.
+
 ## Statement and input
 
 Let \(\psi\) be a real scalar primary of dimension \(\delta\geq(d-2)/2>0\), normalized by

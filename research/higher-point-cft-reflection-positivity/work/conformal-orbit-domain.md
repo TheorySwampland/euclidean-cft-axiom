@@ -2,6 +2,8 @@
 
 Status: an individual-field domain result under the exact weak axioms, obtained on 2026-11-15; not independently reviewed. The cylinder distribution of a real scalar primary has a globally covariant closed realization. Every conformal transform of a finite-energy vector belongs to its minimal closed domain, with graph convergence of smooth finite-energy cutoffs. This permits transport of the local Gaussian quadratic-form commutator to conformal images of its known neighborhood. It does not give a common domain invariant under field products, establish every winding sector of the cylinder commutator, or settle higher-point positivity.
 
+The subsequent [finite-component extension](spinning-gaussian-extension.md) verifies this construction for bosonic tensor multiplets: the spin Ward term is a finite analytic matrix, and ambient tensor components supply analytic cylinder test sections. Its general closed-field statement precedes the additional Gaussian four-point assumption used later in that note.
+
 ## Field and completion
 
 Let \(\mathcal H\) be the positive one-field Hilbert space and \(\mathcal D\) its algebraic finite-energy domain. Write

@@ -19,6 +19,8 @@ This equation specifies the matrix entries on finite-energy vectors; it does not
 
 The [Gaussian radial bound](gaussian-radial-bound.md) proves (1) for every real scalar with an exact generalized-free self-four-point function, including the free-scalar endpoint by its separate harmonic proof. Thus \(\mathcal G\) may contain any collection of such scalars. Their mixed four-point functions need not themselves be Gaussian, and no mutual commutator assertion is used here.
 
+The [spinning extension](spinning-gaussian-extension.md) adds all components of bosonic multiplets with a fully Gaussian tensor four-point kernel to this controlled class. The theorem below needs no further change for those finite tensor component spaces.
+
 ## Reflection ball and nested seed
 
 Use the unit reflection sphere. Conformal covariance transports this form to the requested reflection hyperplane, with the prescribed component and conjugation factors. The source's Section 3 already realizes all words of length at most two in \(\mathcal H\), including their mixed Gram products.
