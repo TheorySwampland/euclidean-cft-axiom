@@ -226,6 +226,8 @@ The ray contains conserved currents of every even spin through (8). A full compl
 
 ## Countable Gaussian tensor exclusion
 
+The later [Gaussian tensor estimate](gaussian-tensor-bound.md) removes the finite-support premise from the energy-bound conclusion below. Every finite-energy Wick tensor obeys a polynomial bound independent of species count or tensor rank. Thus the growth exclusion also covers proper OPE-closed Wick subtheories; the separate finite-support theorem for full invariant subtheories remains as stated.
+
 There is a distinct exact result for a broad class of complete crossing-compatible models. Consider a countable tensor product of scalar generalized-free theories in any \(d\geq3\), with one-particle dimensions
 
 \[

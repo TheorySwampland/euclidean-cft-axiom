@@ -1,6 +1,6 @@
 # Compatibility map
 
-Status: synthesis of the exploration through the nineteenth batch, 2026-11-15. The fixed CFT proposition remains unresolved. This map distinguishes constructed counterexamples to auxiliary implications from candidates satisfying the actual CFT axioms.
+Status: synthesis of the exploration through the twentieth batch, 2026-11-15. The fixed CFT proposition remains unresolved. This map distinguishes constructed counterexamples to auxiliary implications from candidates satisfying the actual CFT axioms.
 
 ## Counterexample scope
 
@@ -45,6 +45,7 @@ The current positive results give increasingly strong control without establishi
 * [The finite-level refinement](finite-level-transfer.md) makes the higher-level frame uniform in the primary representation by starting from normalized level \(2(d-1)\). All remaining family constants are contained in four-point data from the first \(2d-1\) levels. Their actual-source weighted sum is an explicit sufficient condition, not an established consequence.
 * [The real-configuration refinement](real-transfer-quantity.md) replaces the complex supremum in that finite-level data by a finite sum \(Q_A\) of real four-point values, with an arbitrarily small exponential primary-dimension loss. Uniform positive-energy generator estimates give the needed bounded damped complex translation. The joint growth of \(Q_A\) and the actual source weights is still uncontrolled.
 * [The primary-band estimate](primary-band-transfer.md) makes the same reduction in operator norm for every complete primary-dimension interval. Its constants are independent of multiplicity, and its finite four-point quantity is a largest eigenvalue rather than a trace. The source multiplicity submodule may be retained. A complete positive model shows that absolute individual-family summability is not forced in an arbitrary primary basis, even when the actual source weights are kept and all output vectors are orthogonal.
+* [The Gaussian tensor estimate](gaussian-tensor-bound.md) gives a polynomial field bound for any finite-energy Wick tensor, including infinite one-particle rank and infinitely many active species. It needs a positive one-particle energy gap but no ambient spectral-density bound. Proper OPE-closed Wick subtheories inherit the bound and positive hierarchy; their finite one-particle support is not asserted or needed.
 * [The scalar-primary bound](conformal-intertwiner.md) gives exponential high-primary suppression for fixed light probes, including a dyadic-shell bound.
 * [The source-specific growth criterion](pair-domain.md) needs exponential control only along the actual pair's canonical partial-shell directions. It is weaker than an operator bound on all incoming vectors and would yield a genuine open three-word positive kernel.
 * [The radial-phase criterion](radial-phase-criterion.md) weakens the sharp-cutoff target further: uniform Hilbert-valued temperedness of the four-point probe coefficients gives strongly convergent smooth finite cutoffs after extra contraction. It is an unproved sufficient condition, not an added axiom.
