@@ -265,4 +265,6 @@ Thus an obstruction on this contracted seed cannot remain within bounded output 
 
 The constant in (19) may diverge as \(L\to\infty\). Summing the separate Hilbert–Schmidt bounds over the spectrum is not justified. A trace-class spectral-density assumption would be extra and is not being introduced.
 
+The subsequent [primary-sum comparison model](primary-sum-boundary.md) makes this distinction exact: an admissible positive hierarchy has a bounded full damped field and uniformly bounded primary-projected operator norms, but infinite summed family Hilbert–Schmidt norm and divergent thermal trace at every positive inverse temperature. The required infinite-family control should therefore retain operator or actual-source structure.
+
 The global phase criterion and the all-point reflection-positivity proposition remain open. The present result identifies a substantial part already forced by the weak axioms: the infinite descendant tower of any fixed conformal family is compatible with the required transfer and phase bounds.

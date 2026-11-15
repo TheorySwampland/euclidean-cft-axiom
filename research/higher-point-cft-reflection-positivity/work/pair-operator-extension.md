@@ -310,3 +310,35 @@ Euclidean permutation symmetry and four-point crossing have not been shown to gi
 The open doubled construction does not satisfy the full hypotheses of the CFT proposition: its source and output modules are abstract, no prescribed primary-descendant intertwiner is realized, and the other Euclidean pair channels are absent. It nevertheless removes two possible automatic repairs of the abstract fusion example: requiring one common Hermitian field matrix, and requiring all actual source vectors to lie in one selfadjoint field domain. The still viable CFT target is a constraint on the boundary condition of the field image, supplied by the actual conformal intertwiner and the complete locality/crossing hierarchy.
 
 Two later results clarify this target. [The three-channel calculation](triple-channel-boundary.md) shows that the cyclic associator identity annihilates channel differences, without setting their common defect to zero. [The radial-phase smoothing theorem](radial-phase-criterion.md) supplies a sufficient alternative to sharp graph convergence: Hilbert-valued temperedness on an imaginary radial-time line gives norm-convergent smooth source sums after extra contraction. The present negative construction must fail that condition wherever its defect is nonzero, despite its local graph holomorphy.
+
+## Joint tensor multiplication is not closable
+
+A different proposed repair would treat the multiplication of two coherent one-field states as a closed map from their Hilbert tensor product to the low-point Hilbert space. That property already fails in ordinary positive CFTs and must not be confused with closability of a fixed damped field.
+
+Let \(A,B\) have positive dimensions and a nonzero two-point pairing; for example take a real generalized free scalar twice. For two distinct points inside the reflection ball, put
+
+\[
+z=|A(x)\rangle\otimes|B(y)\rangle,\qquad
+w=|A(x)B(y)\rangle.
+\]
+
+Suppose a linear multiplication map \(m\), defined on the coherent tensor states at all contracted separated pairs, sends \(z\) to \(w\) and respects dilation covariance. Its source energy is
+\(D_{\rm in}=D_A\otimes1+1\otimes D_B\), bounded below by
+\(\Delta_A+\Delta_B>0\). Therefore
+
+\[
+z_t=e^{-tD_{\rm in}}z\longrightarrow0
+\quad\text{in the tensor-product norm}.
+\]
+
+Dilation covariance gives
+
+\[
+mz_t=e^{-tD}w\longrightarrow P_0w.
+\]
+
+The last limit is strong in the established low-point Hilbert space, by the spectral theorem. Its vacuum component is the nonzero two-point correlator \(\langle A(x)B(y)\rangle\), so \(P_0w\ne0\). This is the defining obstruction to closability.
+
+The argument is conditional only on the proposed multiplication being a well-defined linear map on that coherent span; if finite tensor relations prevented even that definition, they would be an earlier obstruction. Every configuration at finite \(t\) is separated. The singularity appears only as the two points approach their common collision center, where the identity channel compensates the positive input dilation weights.
+
+Thus even a fully positive generalized free theory cannot supply this closed joint tensor-product multiplication. It is an intrinsically stronger and inappropriate domain requirement. The viable fixed-field route instead concerns a specified pair state, a specified damped field, and compatibility of its outgoing image with the correlator's boundary condition.

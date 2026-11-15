@@ -1,6 +1,6 @@
 # Compatibility map
 
-Status: synthesis of the exploration through the eleventh batch, 2026-11-15. The fixed CFT proposition remains unresolved. This map distinguishes constructed counterexamples to auxiliary implications from candidates satisfying the actual CFT axioms.
+Status: synthesis of the exploration through the twelfth batch, 2026-11-15. The fixed CFT proposition remains unresolved. This map distinguishes constructed counterexamples to auxiliary implications from candidates satisfying the actual CFT axioms.
 
 ## Counterexample scope
 
@@ -20,6 +20,8 @@ Status: synthesis of the exploration through the eleventh batch, 2026-11-15. The
 | [Noise/contact model](noise-cft-model.md) | The specified kernels have explicit covariance and cumulant formulas | The documented families fail scaling, finiteness or the ordinary discrete-power OPE; the higher-contact exclusion states its composite-closure hypothesis |
 
 None of these rows is a counterexample to the fixed proposition. In particular the strongest abstract construction is evidence that certain implications fail, not evidence that the CFT class contains a negative system.
+
+There is now an [admissible positive comparison hierarchy](primary-sum-boundary.md) with locally finite but superexponentially large species multiplicity. It has no finite thermal trace, and a fixed damped field is bounded but not Hilbert–Schmidt. This disproves automatic trace/summed-family-Hilbert–Schmidt requirements, while satisfying the original positivity conclusion.
 
 ## Exact CFT information retained
 
@@ -45,6 +47,8 @@ The abstract construction with both fusion orders has a small Hilbert coefficien
 
 The selfadjoint-extension refinement now expresses this difference as a Green form between a source and a damped output probe. It is possible for every source to belong to one selfadjoint extension while the probes fail its boundary condition. Source-domain membership alone is therefore insufficient even when it holds holomorphically on the full open parameter family.
 
+The [joint tensor-product multiplication obstruction](pair-operator-extension.md) is separate: a coherent tensor source contracts to zero under dilation, while its actual pair state has a nonzero vacuum limit. Thus closability of that joint multiplication fails even in a positive theory and cannot be used as an extra automatic requirement.
+
 The same negative model cannot have Hilbert-valued tempered radial-phase coefficients on even one vertical line when its defect is nonzero. The smoothing theorem would otherwise identify its scalar kernel with the positive Hilbert pairing. This pinpoints a growth property absent from that countermechanism without proving that actual CFT data have it.
 
 ## Current missing statement
@@ -69,6 +73,8 @@ on an open family of actual two-field configurations. The [pair-domain proof](pa
 The new alternative is a uniform distribution estimate on the imaginary radial-time continuation of \(\langle q,W\rangle\), with its bound proportional to the one-field Hilbert norm \(\|q\|\). These scalar functions use four-point data. [The radial-phase proof](radial-phase-criterion.md) makes smooth finite OPE weights converge in Hilbert norm after extra contraction. It tolerates near-degenerate cancellations which make every sharp cutoff norm unbounded. Establishing that uniform estimate from all-channel consistency is an open task.
 
 Equivalently, every completed Hilbert probe \(q\) must give a tempered locally finite source-energy distribution. The Baire lemma upgrades that all-probe assertion to the uniform bound, but finite-energy probes alone do not satisfy its complete-space hypothesis. Every finite collection of full conformal families is now controlled at one common sufficient damping margin. The missing uniformity is in the infinite primary sum.
+
+That primary sum should not be bounded by a global trace without further justification. The positive comparison model has divergent summed Hilbert–Schmidt norms but uniformly bounded operator norms of all partial primary projections. Source-specific information can be weaker still, since a fixed pair need not access most of the spectrum.
 
 An alternative proof could identify the higher-point spectral pairing directly. [The Mellin-residue analysis](spectral-residue.md) isolates the required source-sum interchange and the unproved endpoint/remainder control. Its individual source-descendant expansion is now justified by the new theorem; the infinite interchange is not. Arbitrary higher-point spectator differentiation also remains outside the unconditional result.
 
