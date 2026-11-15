@@ -4,6 +4,8 @@ Status: the locked weak axioms imply an exact finite local sphere-flux action an
 
 The subsequent [charge-algebra note](charge-algebra.md) derives exact radial adjoints, essential self-adjointness of Hermitian zero-grade charges, and mixed-current inequalities on scalar-primary spaces with \(0<h\leq d\). The separate [pair-cover theorem](pair-cover-positivity.md) enforces positive \(H\)-only words through length four in any full completion of the integer-spectrum ray.
 
+The later [Gaussian spectral restriction](gaussian-spectral-restriction.md) gives an additional special case: a conserved vector whose full tensor self-four-point function is Gaussian has zero charge on every local field in \(d\geq3\). The proof uses the resulting full-field cone momentum support and a rotation-averaged current profile. It does not apply to a general current with non-Gaussian self-four-point data.
+
 The [fixed proposition](../input/108-higher-point-cft-reflection-positivity.md) and [input guide](../input/README.md) govern this argument. The inputs beyond the literal source axioms are previously derived consequences, namely [all-point null decoupling](cft-specific-route.md) and [source-local uniform single-pair convergence](descendant-convergence.md). No positivity of higher words, local stress tensor, uniqueness of a spin-two current, or simultaneous cluster expansion is assumed.
 
 ## Flux theorem
