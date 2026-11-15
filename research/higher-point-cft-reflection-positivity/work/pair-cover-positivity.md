@@ -4,7 +4,7 @@ Status: complete restricted consequence of the weak axioms and the previously pr
 
 The subsequent [polyharmonic consequence](polyharmonic-positivity.md) identifies a class whose pairs with every field are separated. It applies this replacement step at arbitrary word length to obtain mixed positivity for words with at most two insertions outside that class.
 
-The later [Gaussian-prefix consequence](gaussian-prefix-positivity.md) supplies a different repeatable reduction: Gaussian elementary data through \(2m\) force derivative-composite pair closure up to degree sum \(m\). It extends the two-group argument to pure elementary words through length \(2m\) and a specified mixed family, without assuming the higher elementary functions are Gaussian.
+The later [Gaussian-prefix consequence](gaussian-prefix-positivity.md) supplies a different repeatable reduction: Gaussian elementary data through \(2m\) force derivative-composite pair closure up to degree sum \(m\). It extends the two-group argument to pure elementary words through length \(2m\) and a specified mixed family, without assuming the higher elementary functions are Gaussian. The subsequent [bounded-insertion theorem](bounded-insertion-positivity.md) removes the length bound for scalars with exact generalized-free self-four-point functions: their radial operator estimate permits any number of such insertions together with at most two arbitrary ones.
 
 ## Statement
 

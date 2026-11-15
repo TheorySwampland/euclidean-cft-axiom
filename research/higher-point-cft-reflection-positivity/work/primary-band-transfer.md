@@ -6,7 +6,7 @@ The fixed higher-point proposition remains unresolved. The new positive estimate
 
 The subsequent [free-scalar argument](free-scalar-transfer.md) proves polynomial growth of these quantities when the inserted scalar has dimension \((d-2)/2\). Its harmonic null equation turns the four-point crossing relation into oscillator commutators. No corresponding estimate for a generic insertion is obtained.
 
-The [Gaussian tensor bound](gaussian-tensor-bound.md) supplies another broad proved case: any finite-energy Wick tensor has a polynomial field bound, even with infinite species support and no ambient spectral-density bound. This extends the earlier finite-factor Gaussian estimate but still assumes a Gaussian Wick realization.
+The [Gaussian tensor bound](gaussian-tensor-bound.md) supplies another broad proved case: any finite-energy Wick tensor has a polynomial field bound, even with infinite species support and no ambient spectral-density bound. This extends the earlier finite-factor Gaussian estimate but still assumes a Gaussian Wick realization. The later [Gaussian radial theorem](gaussian-radial-bound.md) instead derives a polynomial interval bound for a real scalar from its exact generalized-free self-four-point data, without assuming a common Wick realization of the full theory.
 
 ## A finite primary collection
 

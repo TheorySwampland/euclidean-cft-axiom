@@ -1,6 +1,6 @@
 # Low-frequency continuation target
 
-Working memo, 2026-11-15. The first section has now been completed in [the Gaussian smeared-field theorem](../work/gaussian-smeared-bound.md), including the zero-frequency identification and an invariant smooth-translation-energy domain. The radial point estimate below remains a proposed continuation, not yet a proved theorem or an update to the general problem status.
+Working memo, 2026-11-15, retained as the original proposal. Both estimate steps are now completed in [the Gaussian smeared-field theorem](../work/gaussian-smeared-bound.md) and [the radial point-field theorem](../work/gaussian-radial-bound.md). The subsequent [bounded-insertion proof](../work/bounded-insertion-positivity.md) establishes the restricted all-length positivity consequence. Prospective language below records the route before those proofs; the linked notes give the current statements and limitations.
 
 ## Completed unfiltered estimate
 
@@ -31,7 +31,7 @@ For each fixed nonzero frequency band, the field estimate makes a matrix element
 
 These passages are now justified in the linked theorem. The case \(\delta=1/2\), possible here only at the three-dimensional free-scalar bound, has a different answer: the same Minkowski-energy graph bound fails for generic smearings, as an explicit coherent-state sequence shows. Its radial point bound is covered separately by [the harmonic argument](../work/free-scalar-transfer.md).
 
-## Candidate radial point estimate
+## Completed radial point estimate
 
 The relation \(\|H_Mu\|\leq C\|(D+1)u\|\) would turn the preceding bound into a radial-energy estimate for compactly supported cylinder tests. Translate and rotate one compact patch to cover the cylinder; time translations and sphere rotations commute with \(D\), so a partition of unity should give a single fixed Schwartz seminorm \(p_N\) with
 
@@ -58,10 +58,10 @@ where \(\eta=1\) on \([-1,\infty)\) and vanishes below \(-2\). The kernel radius
 
 All Schwartz seminorms of \(f_L\) should grow polynomially in \(L\), for fixed \(b>0\): shift to \(v=\omega+L\geq-2\), use exponential decay in \(v\), and use polynomial bounds for the finite spherical kernel and its derivatives. This would prove a polynomial operator bound on \(e^{-bD}\psi(e)P_{[L,L+1)}\), with no multiplicity factor.
 
-The kernel normalization, angular representation bound, test-space estimates, and passage from the interval identity to the closed operator all still need to be written out. Do not replace this proposed route by a claim that the general incoming-energy problem is solved.
+The kernel normalization, angular representation bound, test-space estimates, and passage from the interval identity to the bounded annular operator are now written out in the radial theorem. This solves the incoming-energy problem for the Gaussian-four-point scalar class; the general field problem remains open.
 
 ## Subsequent question
 
-If the radial point estimate is proved, it should yield positivity for an open family obtained by adding any number of \(\psi\) insertions outside an established two-word state, followed by analytic propagation. The identification with the actual higher correlators still needs the previously recorded bounded-replacement argument, not just existence of positive operator products.
+The bounded-insertion theorem now implements this step. It proves positivity for an open family obtained by adding any number of controlled insertions outside an established two-word state, identifies its products with the actual correlators by single-pair OPE induction, and then propagates the result analytically.
 
-Gaussian rigidity could then be approached using the global Minkowski commutator on the now established field-invariant smooth-energy domain. That would make a Wightman generalized-free argument noncircular for the \(\psi\)-generated sector. The required hierarchy identification is still separate.
+Gaussian rigidity could next be approached using the global Minkowski commutator on the field-invariant smooth-energy domain. Frequency-gapped creation and annihilation parts should give Wick vacuum products there, followed by the summable low-frequency limit. The remaining identification is specifically between those Minkowski operator products and the prescribed Euclidean scalar hierarchy; the radial products and their restricted reflection positivity have now been identified.

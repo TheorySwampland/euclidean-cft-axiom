@@ -1,6 +1,6 @@
 # Removing the frequency gap for a Gaussian four-point field
 
-Status: a field-specific energy bound under the exact weak axioms and an exact generalized-free scalar self-four-point function, obtained on 2026-11-15; not independently reviewed. For scaling dimension \(\delta>1/2\), the unfiltered Minkowski Schwartz field has a linear translation-energy bound. A possible zero-frequency remainder is excluded using decay of the actual finite-radial-energy matrix coefficients. The resulting smooth-translation-energy domain is invariant under this field, and its c-number commutator holds there as an operator identity. The radially damped point estimate, identification with the entire prescribed higher hierarchy, and the unrestricted positivity proposition remain separate tasks.
+Status: a field-specific energy bound under the exact weak axioms and an exact generalized-free scalar self-four-point function, obtained on 2026-11-15; not independently reviewed. For scaling dimension \(\delta>1/2\), the unfiltered Minkowski Schwartz field has a linear translation-energy bound. A possible zero-frequency remainder is excluded using decay of the actual finite-radial-energy matrix coefficients. The resulting smooth-translation-energy domain is invariant under this field, and its c-number commutator holds there as an operator identity. The subsequent radial and restricted higher-word consequences are linked below; the unrestricted positivity proposition remains open.
 
 ## Statement
 
@@ -251,6 +251,6 @@ with fixed \(E_*>0\). Each \(h_R\) is a legitimate one-particle vector. For its 
 
 The first expression stays bounded and the second diverges. Hence no bound of the form (1) holds for that smearing at the endpoint. This is an admissible positive free theory, not a counterexample to reflection positivity. Its radial point-field bound is supplied separately by [the harmonic free-scalar argument](free-scalar-transfer.md); radial and Minkowski translation energy cannot be interchanged in this infrared question.
 
-## Remaining point-field step
+## Radial continuation
 
-For \(\delta>1/2\), the unfiltered Minkowski smeared bound and the common smooth-energy product domain are now proved. The next task is to convert the estimate to a radially damped point-field bound in operator norm, retaining the incoming spectral interval rather than summing its basis vectors. The proposed frequency-and-angular reproducing test in [the working memo](../temp/gaussian-low-frequency-route.md) addresses that step. Identifying its positive higher-word construction with the original hierarchy still requires the established OPE replacement argument.
+The subsequent [radial point-field theorem](gaussian-radial-bound.md) completes the frequency-and-angular reproducing-test step: the doubly damped point field is bounded, with a polynomial incoming-interval estimate and no multiplicity factor. The [bounded-insertion theorem](bounded-insertion-positivity.md) then uses the original single-pair OPE to identify positive Hilbert products with every prescribed word containing at most two insertions outside the controlled field class. It does not determine all those correlators to be Gaussian or settle words with three unrestricted insertions.
