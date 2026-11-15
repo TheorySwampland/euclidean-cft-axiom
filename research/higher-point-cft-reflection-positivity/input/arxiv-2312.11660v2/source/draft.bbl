@@ -1,0 +1,470 @@
+\providecommand{\href}[2]{#2}\begingroup\raggedright\begin{thebibliography}{10}
+
+\bibitem{Rattazzi:2008pe}
+R.~Rattazzi, V.~S. Rychkov, E.~Tonni and A.~Vichi, \emph{{Bounding scalar
+  operator dimensions in 4D CFT}},
+  \href{http://dx.doi.org/10.1088/1126-6708/2008/12/031}{\emph{JHEP} {\bf 12}
+  (2008) 031}, [\href{http://arxiv.org/abs/0807.0004}{{\tt 0807.0004}}].
+
+\bibitem{Poland:2018epd}
+D.~Poland, S.~Rychkov and A.~Vichi, \emph{{The Conformal Bootstrap: Theory,
+  Numerical Techniques, and Applications}},
+  \href{http://dx.doi.org/10.1103/RevModPhys.91.015002}{\emph{Rev. Mod. Phys.}
+  {\bf 91} (2019) 015002}, [\href{http://arxiv.org/abs/1805.04405}{{\tt
+  1805.04405}}].
+
+\bibitem{Poland:2011ey}
+D.~Poland, D.~Simmons-Duffin and A.~Vichi, \emph{{Carving Out the Space of 4D
+  CFTs}}, \href{http://dx.doi.org/10.1007/JHEP05(2012)110}{\emph{JHEP} {\bf 05}
+  (2012) 110}, [\href{http://arxiv.org/abs/1109.5176}{{\tt 1109.5176}}].
+
+\bibitem{Kos:2014bka}
+F.~Kos, D.~Poland and D.~Simmons-Duffin, \emph{{Bootstrapping Mixed Correlators
+  in the 3D Ising Model}},
+  \href{http://dx.doi.org/10.1007/JHEP11(2014)109}{\emph{JHEP} {\bf 11} (2014)
+  109}, [\href{http://arxiv.org/abs/1406.4858}{{\tt 1406.4858}}].
+
+\bibitem{ElShowk:2012ht}
+S.~El-Showk, M.~F. Paulos, D.~Poland, S.~Rychkov, D.~Simmons-Duffin and
+  A.~Vichi, \emph{{Solving the 3D Ising Model with the Conformal Bootstrap}},
+  \href{http://dx.doi.org/10.1103/PhysRevD.86.025022}{\emph{Phys. Rev. D} {\bf
+  86} (2012) 025022}, [\href{http://arxiv.org/abs/1203.6064}{{\tt 1203.6064}}].
+
+\bibitem{El-Showk:2014dwa}
+S.~El-Showk, M.~F. Paulos, D.~Poland, S.~Rychkov, D.~Simmons-Duffin and
+  A.~Vichi, \emph{{Solving the 3d Ising Model with the Conformal Bootstrap II.
+  c-Minimization and Precise Critical Exponents}},
+  \href{http://dx.doi.org/10.1007/s10955-014-1042-7}{\emph{J. Stat. Phys.} {\bf
+  157} (2014) 869}, [\href{http://arxiv.org/abs/1403.4545}{{\tt 1403.4545}}].
+
+\bibitem{Kos:2016ysd}
+F.~Kos, D.~Poland, D.~Simmons-Duffin and A.~Vichi, \emph{{Precision Islands in
+  the Ising and $O(N)$ Models}},
+  \href{http://dx.doi.org/10.1007/JHEP08(2016)036}{\emph{JHEP} {\bf 08} (2016)
+  036}, [\href{http://arxiv.org/abs/1603.04436}{{\tt 1603.04436}}].
+
+\bibitem{Poland:2023vpn}
+D.~Poland, V.~Prilepina and P.~Tadi\'c, \emph{{The five-point bootstrap}},
+  \href{http://arxiv.org/abs/2305.08914}{{\tt 2305.08914}}.
+
+\bibitem{Bercini:2020msp}
+C.~Bercini, V.~Gon\c{c}alves and P.~Vieira, \emph{{Light-Cone Bootstrap of
+  Higher Point Functions and Wilson Loop Duality}},
+  \href{http://dx.doi.org/10.1103/PhysRevLett.126.121603}{\emph{Phys. Rev.
+  Lett.} {\bf 126} (2021) 121603}, [\href{http://arxiv.org/abs/2008.10407}{{\tt
+  2008.10407}}].
+
+\bibitem{Antunes:2021kmm}
+A.~Antunes, M.~S. Costa, V.~Goncalves and J.~V. Boas, \emph{{Lightcone
+  bootstrap at higher points}},
+  \href{http://dx.doi.org/10.1007/JHEP03(2022)139}{\emph{JHEP} {\bf 03} (2022)
+  139}, [\href{http://arxiv.org/abs/2111.05453}{{\tt 2111.05453}}].
+
+\bibitem{Kaviraj:2022wbw}
+A.~Kaviraj, J.~A. Mann, L.~Quintavalle and V.~Schomerus, \emph{{Multipoint
+  lightcone bootstrap from differential equations}},
+  \href{http://dx.doi.org/10.1007/JHEP08(2023)011}{\emph{JHEP} {\bf 08} (2023)
+  011}, [\href{http://arxiv.org/abs/2212.10578}{{\tt 2212.10578}}].
+
+\bibitem{Paulos:2016fap}
+M.~F. Paulos, J.~Penedones, J.~Toledo, B.~C. van Rees and P.~Vieira, \emph{{The
+  S-matrix bootstrap. Part I: QFT in AdS}},
+  \href{http://dx.doi.org/10.1007/JHEP11(2017)133}{\emph{JHEP} {\bf 11} (2017)
+  133}, [\href{http://arxiv.org/abs/1607.06109}{{\tt 1607.06109}}].
+
+\bibitem{Hogervorst:2013kva}
+M.~Hogervorst, H.~Osborn and S.~Rychkov, \emph{{Diagonal Limit for Conformal
+  Blocks in $d$ Dimensions}},
+  \href{http://dx.doi.org/10.1007/JHEP08(2013)014}{\emph{JHEP} {\bf 08} (2013)
+  014}, [\href{http://arxiv.org/abs/1305.1321}{{\tt 1305.1321}}].
+
+\bibitem{Rosenhaus:2018zqn}
+V.~Rosenhaus, \emph{{Multipoint Conformal Blocks in the Comb Channel}},
+  \href{http://dx.doi.org/10.1007/JHEP02(2019)142}{\emph{JHEP} {\bf 02} (2019)
+  142}, [\href{http://arxiv.org/abs/1810.03244}{{\tt 1810.03244}}].
+
+\bibitem{Homrich:2019cbt}
+A.~Homrich, J.~a. Penedones, J.~Toledo, B.~C. van Rees and P.~Vieira,
+  \emph{{The S-matrix Bootstrap IV: Multiple Amplitudes}},
+  \href{http://dx.doi.org/10.1007/JHEP11(2019)076}{\emph{JHEP} {\bf 11} (2019)
+  076}, [\href{http://arxiv.org/abs/1905.06905}{{\tt 1905.06905}}].
+
+\bibitem{Goncalves:2019znr}
+V.~Gon\c{c}alves, R.~Pereira and X.~Zhou, \emph{{$20'$ Five-Point Function from
+  $AdS_5\times S^5$ Supergravity}},
+  \href{http://dx.doi.org/10.1007/JHEP10(2019)247}{\emph{JHEP} {\bf 10} (2019)
+  247}, [\href{http://arxiv.org/abs/1906.05305}{{\tt 1906.05305}}].
+
+\bibitem{Parikh:2019dvm}
+S.~Parikh, \emph{{A multipoint conformal block chain in $d$ dimensions}},
+  \href{http://dx.doi.org/10.1007/JHEP05(2020)120}{\emph{JHEP} {\bf 05} (2020)
+  120}, [\href{http://arxiv.org/abs/1911.09190}{{\tt 1911.09190}}].
+
+\bibitem{Fortin:2019zkm}
+J.-F. Fortin, W.~Ma and W.~Skiba, \emph{{Higher-Point Conformal Blocks in the
+  Comb Channel}}, \href{http://dx.doi.org/10.1007/JHEP07(2020)213}{\emph{JHEP}
+  {\bf 07} (2020) 213}, [\href{http://arxiv.org/abs/1911.11046}{{\tt
+  1911.11046}}].
+
+\bibitem{Poland:2021xjs}
+D.~Poland and V.~Prilepina, \emph{{Recursion relations for 5-point conformal
+  blocks}}, \href{http://dx.doi.org/10.1007/JHEP10(2021)160}{\emph{JHEP} {\bf
+  10} (2021) 160}, [\href{http://arxiv.org/abs/2103.12092}{{\tt 2103.12092}}].
+
+\bibitem{Buric:2020dyz}
+I.~Buric, S.~Lacroix, J.~A. Mann, L.~Quintavalle and V.~Schomerus, \emph{{From
+  Gaudin Integrable Models to $d$-dimensional Multipoint Conformal Blocks}},
+  \href{http://dx.doi.org/10.1103/PhysRevLett.126.021602}{\emph{Phys. Rev.
+  Lett.} {\bf 126} (2021) 021602}, [\href{http://arxiv.org/abs/2009.11882}{{\tt
+  2009.11882}}].
+
+\bibitem{Buric:2021ttm}
+I.~Buric, S.~Lacroix, J.~A. Mann, L.~Quintavalle and V.~Schomerus,
+  \emph{{Gaudin models and multipoint conformal blocks. Part II. Comb channel
+  vertices in 3D and 4D}},
+  \href{http://dx.doi.org/10.1007/JHEP11(2021)182}{\emph{JHEP} {\bf 11} (2021)
+  182}, [\href{http://arxiv.org/abs/2108.00023}{{\tt 2108.00023}}].
+
+\bibitem{Buric:2021kgy}
+I.~Buric, S.~Lacroix, J.~A. Mann, L.~Quintavalle and V.~Schomerus,
+  \emph{{Gaudin models and multipoint conformal blocks III: comb channel
+  coordinates and OPE factorisation}},
+  \href{http://dx.doi.org/10.1007/JHEP06(2022)144}{\emph{JHEP} {\bf 06} (2022)
+  144}, [\href{http://arxiv.org/abs/2112.10827}{{\tt 2112.10827}}].
+
+\bibitem{Buric:2021ywo}
+I.~Buric, S.~Lacroix, J.~A. Mann, L.~Quintavalle and V.~Schomerus,
+  \emph{{Gaudin models and multipoint conformal blocks: general theory}},
+  \href{http://dx.doi.org/10.1007/JHEP10(2021)139}{\emph{JHEP} {\bf 10} (2021)
+  139}, [\href{http://arxiv.org/abs/2105.00021}{{\tt 2105.00021}}].
+
+\bibitem{Fortin:2023xqq}
+J.-F. Fortin, W.-J. Ma, S.~Parikh, L.~Quintavalle and W.~Skiba, \emph{{One- and
+  two-dimensional higher-point conformal blocks as free-particle wavefunctions
+  in AdS$_3^{\otimes m}$}},  \href{http://arxiv.org/abs/2310.08632}{{\tt
+  2310.08632}}.
+
+\bibitem{Paulos:2019fkw}
+M.~F. Paulos and B.~Zan, \emph{{A functional approach to the numerical
+  conformal bootstrap}},
+  \href{http://dx.doi.org/10.1007/JHEP09(2020)006}{\emph{JHEP} {\bf 09} (2020)
+  006}, [\href{http://arxiv.org/abs/1904.03193}{{\tt 1904.03193}}].
+
+\bibitem{Ghosh:2023onl}
+K.~Ghosh and Z.~Zheng, \emph{{Numerical Conformal bootstrap with Analytic
+  Functionals and Outer Approximation}},
+  \href{http://arxiv.org/abs/2307.11144}{{\tt 2307.11144}}.
+
+\bibitem{BoettcherGrudsky}
+A.~B\"ottcher and S.~M. Grudsky, \emph{Spectral Properties of Banded Toeplitz
+  Matrices}.
+\newblock Society for Industrial and Applied Mathematics, 2005,
+  \href{http://dx.doi.org/10.1137/1.9780898717853}{10.1137/1.9780898717853}.
+
+\bibitem{Esterlis:2016psv}
+I.~Esterlis, A.~L. Fitzpatrick and D.~Ramirez, \emph{{Closure of the Operator
+  Product Expansion in the Non-Unitary Bootstrap}},
+  \href{http://dx.doi.org/10.1007/JHEP11(2016)030}{\emph{JHEP} {\bf 11} (2016)
+  030}, [\href{http://arxiv.org/abs/1606.07458}{{\tt 1606.07458}}].
+
+\bibitem{Antunes:2021abs}
+A.~Antunes, M.~S. Costa, J.~a. Penedones, A.~Salgarkar and B.~C. van Rees,
+  \emph{{Towards bootstrapping RG flows: sine-Gordon in AdS}},
+  \href{http://dx.doi.org/10.1007/JHEP12(2021)094}{\emph{JHEP} {\bf 12} (2021)
+  094}, [\href{http://arxiv.org/abs/2109.13261}{{\tt 2109.13261}}].
+
+\bibitem{Cordova:2022pbl}
+L.~C\'ordova, Y.~He and M.~F. Paulos, \emph{{From conformal correlators to
+  analytic S-matrices: CFT$_{1}$/QFT$_{2}$}},
+  \href{http://dx.doi.org/10.1007/JHEP08(2022)186}{\emph{JHEP} {\bf 08} (2022)
+  186}, [\href{http://arxiv.org/abs/2203.10840}{{\tt 2203.10840}}].
+
+\bibitem{SDPA}
+M.~Yamashita, K.~Fujisawa, M.~Fukuda, K.~Nakata and M.~Nakata, \emph{A
+  high-performance software package for semidefinite programs: Sdpa 7},
+  {\emph{Research Report B-463, Dept. of Mathematical and Computing Science,
+  Tokyo Institute of Technology, Tokyo, Japan} (2010) }.
+
+\bibitem{SDPA2}
+M.~Yamashita, K.~Fujisawa and M.~Kojima, \emph{Implementation and evaluation of
+  sdpa 6.0 (semidefinite programming algorithm 6.0)}, {\emph{\em Optimization
+  Methods and Software 18} (2003) 491--505}.
+
+\bibitem{SDPA3}
+M.~Nakata, \emph{A numerical evaluation of highly accurate multiple-precision
+  arithmetic version of semidefinite programming solver: Sdpa-gmp, -qd and
+  -dd.}, {\emph{2010 IEEE International Symposium on CACSD} (12, 2002) }.
+
+\bibitem{Simmons-Duffin:2015qma}
+D.~Simmons-Duffin, \emph{{A Semidefinite Program Solver for the Conformal
+  Bootstrap}}, \href{http://dx.doi.org/10.1007/JHEP06(2015)174}{\emph{JHEP}
+  {\bf 06} (2015) 174}, [\href{http://arxiv.org/abs/1502.02033}{{\tt
+  1502.02033}}].
+
+\bibitem{SDPAman}
+K.~Fujisawa, M.~Kojima, K.~Nakata and M.~Yamashita, \emph{Sdpa (semidefinite
+  programming algorithm) user's manual - version 6.00}, {\emph{Math. Comp. Sci.
+  Series B: Oper. Res.} (12, 2002) }.
+
+\bibitem{CoPositiveReview}
+M.~D{\"u}r, \emph{Copositive programming -- a survey},  in \emph{Recent
+  Advances in Optimization and its Applications in Engineering} (M.~Diehl,
+  F.~Glineur, E.~Jarlebring and W.~Michiels, eds.), (Berlin, Heidelberg),
+  pp.~3--20, Springer Berlin Heidelberg, 2010.
+
+\bibitem{Mazac:2016qev}
+D.~Mazac, \emph{{Analytic bounds and emergence of AdS$_{2}$ physics from the
+  conformal bootstrap}},
+  \href{http://dx.doi.org/10.1007/JHEP04(2017)146}{\emph{JHEP} {\bf 04} (2017)
+  146}, [\href{http://arxiv.org/abs/1611.10060}{{\tt 1611.10060}}].
+
+\bibitem{Mazac:2018mdx}
+D.~Mazac and M.~F. Paulos, \emph{{The analytic functional bootstrap. Part I: 1D
+  CFTs and 2D S-matrices}},
+  \href{http://dx.doi.org/10.1007/JHEP02(2019)162}{\emph{JHEP} {\bf 02} (2019)
+  162}, [\href{http://arxiv.org/abs/1803.10233}{{\tt 1803.10233}}].
+
+\bibitem{Ghosh:2021ruh}
+K.~Ghosh, A.~Kaviraj and M.~F. Paulos, \emph{{Charging up the functional
+  bootstrap}}, \href{http://dx.doi.org/10.1007/JHEP10(2021)116}{\emph{JHEP}
+  {\bf 10} (2021) 116}, [\href{http://arxiv.org/abs/2107.00041}{{\tt
+  2107.00041}}].
+
+\bibitem{Ghosh:2023lwe}
+K.~Ghosh, A.~Kaviraj and M.~F. Paulos, \emph{{Polyakov blocks for the 1D CFT
+  mixed correlator bootstrap}},  \href{http://arxiv.org/abs/2307.01257}{{\tt
+  2307.01257}}.
+
+\bibitem{Paulos:2020zxx}
+M.~F. Paulos, \emph{{Dispersion relations and exact bounds on CFT
+  correlators}},  \href{http://arxiv.org/abs/2012.10454}{{\tt 2012.10454}}.
+
+\bibitem{Ferrero:2019luz}
+P.~Ferrero, K.~Ghosh, A.~Sinha and A.~Zahed, \emph{{Crossing symmetry,
+  transcendentality and the Regge behaviour of 1d CFTs}},
+  \href{http://dx.doi.org/10.1007/JHEP07(2020)170}{\emph{JHEP} {\bf 07} (2020)
+  170}, [\href{http://arxiv.org/abs/1911.12388}{{\tt 1911.12388}}].
+
+\bibitem{Caron-Huot:2020adz}
+S.~Caron-Huot, D.~Mazac, L.~Rastelli and D.~Simmons-Duffin, \emph{{Dispersive
+  CFT Sum Rules}}, \href{http://dx.doi.org/10.1007/JHEP05(2021)243}{\emph{JHEP}
+  {\bf 05} (2021) 243}, [\href{http://arxiv.org/abs/2008.04931}{{\tt
+  2008.04931}}].
+
+\bibitem{Adams:2006sv}
+A.~Adams, N.~Arkani-Hamed, S.~Dubovsky, A.~Nicolis and R.~Rattazzi,
+  \emph{{Causality, analyticity and an IR obstruction to UV completion}},
+  \href{http://dx.doi.org/10.1088/1126-6708/2006/10/014}{\emph{JHEP} {\bf 10}
+  (2006) 014}, [\href{http://arxiv.org/abs/hep-th/0602178}{{\tt
+  hep-th/0602178}}].
+
+\bibitem{Hartman:2015lfa}
+T.~Hartman, S.~Jain and S.~Kundu, \emph{{Causality Constraints in Conformal
+  Field Theory}}, \href{http://dx.doi.org/10.1007/JHEP05(2016)099}{\emph{JHEP}
+  {\bf 05} (2016) 099}, [\href{http://arxiv.org/abs/1509.00014}{{\tt
+  1509.00014}}].
+
+\bibitem{Caron-Huot:2021enk}
+S.~Caron-Huot, D.~Mazac, L.~Rastelli and D.~Simmons-Duffin, \emph{{AdS bulk
+  locality from sharp CFT bounds}},
+  \href{http://dx.doi.org/10.1007/JHEP11(2021)164}{\emph{JHEP} {\bf 11} (2021)
+  164}, [\href{http://arxiv.org/abs/2106.10274}{{\tt 2106.10274}}].
+
+\bibitem{Knop:2022viy}
+W.~Knop and D.~Mazac, \emph{{Dispersive sum rules in AdS$_{2}$}},
+  \href{http://dx.doi.org/10.1007/JHEP10(2022)038}{\emph{JHEP} {\bf 10} (2022)
+  038}, [\href{http://arxiv.org/abs/2203.11170}{{\tt 2203.11170}}].
+
+\bibitem{Serra:2023nrn}
+F.~Serra and L.~G. Trombetta, \emph{{Five-point Superluminality Bounds}},
+  \href{http://arxiv.org/abs/2312.06759}{{\tt 2312.06759}}.
+
+\bibitem{Paulos:2021jxx}
+M.~F. Paulos and Z.~Zheng, \emph{{Bounding 3d CFT correlators}},
+  \href{http://dx.doi.org/10.1007/JHEP04(2022)102}{\emph{JHEP} {\bf 04} (2022)
+  102}, [\href{http://arxiv.org/abs/2107.01215}{{\tt 2107.01215}}].
+
+\bibitem{El-Showk:2012vjm}
+S.~El-Showk and M.~F. Paulos, \emph{{Bootstrapping Conformal Field Theories
+  with the Extremal Functional Method}},
+  \href{http://dx.doi.org/10.1103/PhysRevLett.111.241601}{\emph{Phys. Rev.
+  Lett.} {\bf 111} (2013) 241601}, [\href{http://arxiv.org/abs/1211.2810}{{\tt
+  1211.2810}}].
+
+\bibitem{El-Showk:2016mxr}
+S.~El-Showk and M.~F. Paulos, \emph{{Extremal bootstrapping: go with the
+  flow}}, \href{http://dx.doi.org/10.1007/JHEP03(2018)148}{\emph{JHEP} {\bf 03}
+  (2018) 148}, [\href{http://arxiv.org/abs/1605.08087}{{\tt 1605.08087}}].
+
+\bibitem{Drukker:1999zq}
+N.~Drukker, D.~J. Gross and H.~Ooguri, \emph{{Wilson loops and minimal
+  surfaces}}, \href{http://dx.doi.org/10.1103/PhysRevD.60.125006}{\emph{Phys.
+  Rev. D} {\bf 60} (1999) 125006},
+  [\href{http://arxiv.org/abs/hep-th/9904191}{{\tt hep-th/9904191}}].
+
+\bibitem{Erickson:2000af}
+J.~K. Erickson, G.~W. Semenoff and K.~Zarembo, \emph{{Wilson loops in N=4
+  supersymmetric Yang-Mills theory}},
+  \href{http://dx.doi.org/10.1016/S0550-3213(00)00300-X}{\emph{Nucl. Phys. B}
+  {\bf 582} (2000) 155--175}, [\href{http://arxiv.org/abs/hep-th/0003055}{{\tt
+  hep-th/0003055}}].
+
+\bibitem{Drukker:2000rr}
+N.~Drukker and D.~J. Gross, \emph{{An Exact prediction of N=4 SUSYM theory for
+  string theory}}, \href{http://dx.doi.org/10.1063/1.1372177}{\emph{J. Math.
+  Phys.} {\bf 42} (2001) 2896--2914},
+  [\href{http://arxiv.org/abs/hep-th/0010274}{{\tt hep-th/0010274}}].
+
+\bibitem{Liendo:2016ymz}
+P.~Liendo and C.~Meneghelli, \emph{{Bootstrap equations for $ \mathcal{N} $ = 4
+  SYM with defects}},
+  \href{http://dx.doi.org/10.1007/JHEP01(2017)122}{\emph{JHEP} {\bf 01} (2017)
+  122}, [\href{http://arxiv.org/abs/1608.05126}{{\tt 1608.05126}}].
+
+\bibitem{Liendo:2018ukf}
+P.~Liendo, C.~Meneghelli and V.~Mitev, \emph{{Bootstrapping the half-BPS line
+  defect}}, \href{http://dx.doi.org/10.1007/JHEP10(2018)077}{\emph{JHEP} {\bf
+  10} (2018) 077}, [\href{http://arxiv.org/abs/1806.01862}{{\tt 1806.01862}}].
+
+\bibitem{Cavaglia:2021bnz}
+A.~Cavagli\`a, N.~Gromov, J.~Julius and M.~Preti, \emph{{Integrability and
+  conformal bootstrap: One dimensional defect conformal field theory}},
+  \href{http://dx.doi.org/10.1103/PhysRevD.105.L021902}{\emph{Phys. Rev. D}
+  {\bf 105} (2022) L021902}, [\href{http://arxiv.org/abs/2107.08510}{{\tt
+  2107.08510}}].
+
+\bibitem{Giombi:2018qox}
+S.~Giombi and S.~Komatsu, \emph{{Exact Correlators on the Wilson Loop in
+  $\mathcal{N}=4$ SYM: Localization, Defect CFT, and Integrability}},
+  \href{http://dx.doi.org/10.1007/JHEP05(2018)109}{\emph{JHEP} {\bf 05} (2018)
+  109}, [\href{http://arxiv.org/abs/1802.05201}{{\tt 1802.05201}}].
+
+\bibitem{Barrat:2021yvp}
+J.~Barrat, A.~Gimenez-Grau and P.~Liendo, \emph{{Bootstrapping holographic
+  defect correlators in $ \mathcal{N} $ = 4 super Yang-Mills}},
+  \href{http://dx.doi.org/10.1007/JHEP04(2022)093}{\emph{JHEP} {\bf 04} (2022)
+  093}, [\href{http://arxiv.org/abs/2108.13432}{{\tt 2108.13432}}].
+
+\bibitem{Giombi:2023zte}
+S.~Giombi, S.~Komatsu, B.~Offertaler and J.~Shan, \emph{{Boundary
+  reparametrizations and six-point functions on the AdS$_2$ string}},
+  \href{http://arxiv.org/abs/2308.10775}{{\tt 2308.10775}}.
+
+\bibitem{Cavaglia:2022qpg}
+A.~Cavagli\`a, N.~Gromov, J.~Julius and M.~Preti, \emph{{Bootstrability in
+  defect CFT: integrated correlators and sharper bounds}},
+  \href{http://dx.doi.org/10.1007/JHEP05(2022)164}{\emph{JHEP} {\bf 05} (2022)
+  164}, [\href{http://arxiv.org/abs/2203.09556}{{\tt 2203.09556}}].
+
+\bibitem{Ferrero:2021bsb}
+P.~Ferrero and C.~Meneghelli, \emph{{Bootstrapping the half-BPS line defect CFT
+  in N=4 supersymmetric Yang-Mills theory at strong coupling}},
+  \href{http://dx.doi.org/10.1103/PhysRevD.104.L081703}{\emph{Phys. Rev. D}
+  {\bf 104} (2021) L081703}, [\href{http://arxiv.org/abs/2103.10440}{{\tt
+  2103.10440}}].
+
+\bibitem{Barrat:2021tpn}
+J.~Barrat, P.~Liendo, G.~Peveri and J.~Plefka, \emph{{Multipoint correlators on
+  the supersymmetric Wilson line defect CFT}},
+  \href{http://dx.doi.org/10.1007/JHEP08(2022)067}{\emph{JHEP} {\bf 08} (2022)
+  067}, [\href{http://arxiv.org/abs/2112.10780}{{\tt 2112.10780}}].
+
+\bibitem{Barrat:2022eim}
+J.~Barrat, P.~Liendo and G.~Peveri, \emph{{Multipoint correlators on the
+  supersymmetric Wilson line defect CFT. Part II. Unprotected operators}},
+  \href{http://dx.doi.org/10.1007/JHEP08(2023)198}{\emph{JHEP} {\bf 08} (2023)
+  198}, [\href{http://arxiv.org/abs/2210.14916}{{\tt 2210.14916}}].
+
+\bibitem{Paulos:2015jfa}
+M.~F. Paulos, S.~Rychkov, B.~C. van Rees and B.~Zan, \emph{{Conformal
+  Invariance in the Long-Range Ising Model}},
+  \href{http://dx.doi.org/10.1016/j.nuclphysb.2015.10.018}{\emph{Nucl. Phys. B}
+  {\bf 902} (2016) 246--291}, [\href{http://arxiv.org/abs/1509.00008}{{\tt
+  1509.00008}}].
+
+\bibitem{Behan:2017dwr}
+C.~Behan, L.~Rastelli, S.~Rychkov and B.~Zan, \emph{{Long-range critical
+  exponents near the short-range crossover}},
+  \href{http://dx.doi.org/10.1103/PhysRevLett.118.241601}{\emph{Phys. Rev.
+  Lett.} {\bf 118} (2017) 241601}, [\href{http://arxiv.org/abs/1703.03430}{{\tt
+  1703.03430}}].
+
+\bibitem{Behan:2017emf}
+C.~Behan, L.~Rastelli, S.~Rychkov and B.~Zan, \emph{{A scaling theory for the
+  long-range to short-range crossover and an infrared duality}},
+  \href{http://dx.doi.org/10.1088/1751-8121/aa8099}{\emph{J. Phys. A} {\bf 50}
+  (2017) 354002}, [\href{http://arxiv.org/abs/1703.05325}{{\tt 1703.05325}}].
+
+\bibitem{Behan:2018hfx}
+C.~Behan, \emph{{Bootstrapping the long-range Ising model in three
+  dimensions}}, \href{http://dx.doi.org/10.1088/1751-8121/aafd1b}{\emph{J.
+  Phys. A} {\bf 52} (2019) 075401},
+  [\href{http://arxiv.org/abs/1810.07199}{{\tt 1810.07199}}].
+
+\bibitem{Behan:2023ile}
+C.~Behan, E.~Lauria, M.~Nocchi and P.~van Vliet, \emph{{Analytic and numerical
+  bootstrap for the long-range Ising model}},
+  \href{http://arxiv.org/abs/2311.02742}{{\tt 2311.02742}}.
+
+\bibitem{Liendo:2012hy}
+P.~Liendo, L.~Rastelli and B.~C. van Rees, \emph{{The Bootstrap Program for
+  Boundary CFT$_d$}},
+  \href{http://dx.doi.org/10.1007/JHEP07(2013)113}{\emph{JHEP} {\bf 07} (2013)
+  113}, [\href{http://arxiv.org/abs/1210.4258}{{\tt 1210.4258}}].
+
+\bibitem{Billo:2016cpy}
+M.~Bill\'o, V.~Goncalves, E.~Lauria and M.~Meineri, \emph{{Defects in conformal
+  field theory}}, \href{http://dx.doi.org/10.1007/JHEP04(2016)091}{\emph{JHEP}
+  {\bf 04} (2016) 091}, [\href{http://arxiv.org/abs/1601.02883}{{\tt
+  1601.02883}}].
+
+\bibitem{Isachenkov:2018pef}
+M.~Isachenkov, P.~Liendo, Y.~Linke and V.~Schomerus, \emph{{Calogero-Sutherland
+  Approach to Defect Blocks}},
+  \href{http://dx.doi.org/10.1007/JHEP10(2018)204}{\emph{JHEP} {\bf 10} (2018)
+  204}, [\href{http://arxiv.org/abs/1806.09703}{{\tt 1806.09703}}].
+
+\bibitem{Lemos:2017vnx}
+M.~Lemos, P.~Liendo, M.~Meineri and S.~Sarkar, \emph{{Universality at large
+  transverse spin in defect CFT}},
+  \href{http://dx.doi.org/10.1007/JHEP09(2018)091}{\emph{JHEP} {\bf 09} (2018)
+  091}, [\href{http://arxiv.org/abs/1712.08185}{{\tt 1712.08185}}].
+
+\bibitem{Liendo:2019jpu}
+P.~Liendo, Y.~Linke and V.~Schomerus, \emph{{A Lorentzian inversion formula for
+  defect CFT}}, \href{http://dx.doi.org/10.1007/JHEP08(2020)163}{\emph{JHEP}
+  {\bf 08} (2020) 163}, [\href{http://arxiv.org/abs/1903.05222}{{\tt
+  1903.05222}}].
+
+\bibitem{Buric:2020zea}
+I.~Buri\'c and V.~Schomerus, \emph{{Defect Conformal Blocks from Appell
+  Functions}}, \href{http://dx.doi.org/10.1007/JHEP05(2021)007}{\emph{JHEP}
+  {\bf 05} (2021) 007}, [\href{http://arxiv.org/abs/2012.12489}{{\tt
+  2012.12489}}].
+
+\bibitem{Lauria:2020emq}
+E.~Lauria, P.~Liendo, B.~C. Van~Rees and X.~Zhao, \emph{{Line and surface
+  defects for the free scalar field}},
+  \href{http://dx.doi.org/10.1007/JHEP01(2021)060}{\emph{JHEP} {\bf 01} (2021)
+  060}, [\href{http://arxiv.org/abs/2005.02413}{{\tt 2005.02413}}].
+
+\bibitem{Buric:2022ucg}
+I.~Buric and V.~Schomerus, \emph{{Universal spinning Casimir equations and
+  their solutions}},
+  \href{http://dx.doi.org/10.1007/JHEP03(2023)133}{\emph{JHEP} {\bf 03} (2023)
+  133}, [\href{http://arxiv.org/abs/2211.14340}{{\tt 2211.14340}}].
+
+\bibitem{SOSReview}
+A.~A. Ahmadi, G.~Hall, A.~Papachristodoulou, J.~Saunderson and Y.~Zheng,
+  \emph{Improving efficiency and scalability of sum of squares optimization:
+  Recent advances and limitations},  in \emph{2017 IEEE 56th Annual Conference
+  on Decision and Control (CDC)}, pp.~453--462, 2017.
+\newblock \href{http://dx.doi.org/10.1109/CDC.2017.8263706}{DOI}.
+
+\bibitem{Kraus:2020nga}
+P.~Kraus, S.~Megas and A.~Sivaramakrishnan, \emph{{Anomalous dimensions from
+  thermal AdS partition functions}},
+  \href{http://dx.doi.org/10.1007/JHEP10(2020)149}{\emph{JHEP} {\bf 10} (2020)
+  149}, [\href{http://arxiv.org/abs/2004.08635}{{\tt 2004.08635}}].
+
+\end{thebibliography}\endgroup
