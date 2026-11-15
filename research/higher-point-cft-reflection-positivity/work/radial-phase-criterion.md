@@ -261,7 +261,7 @@ The [open fusion counterexample](fusion-order-lemma.md) has a Hilbert-holomorphi
 \[
 K(z,w;\tau)=
 \langle c(z),e^{-\tau D}c(w)\rangle
-g(z)g(w)t(\tau).
++g(z)g(w)t(\tau).
 \tag{20}
 \]
 
@@ -271,3 +271,37 @@ For a fixed \(\tau>0\) with \(t(\tau)\ne0\), the phase family
 Otherwise the smoothing theorem, applied to the finite source vectors \(e^{-\tau D/2}v_i\), would give norm-convergent smoothly filtered source sums at every larger abscissa. The construction's exact finite-row fusion identity and absolute outer convergence would then identify its prescribed kernel with the Hilbert pairing on that open region, contradicting the nonzero last term in (20). The same conclusion holds after the [common selfadjoint-field doubling](pair-operator-extension.md), which preserves the coordinate vector and scalar defect.
 
 Thus local graph holomorphy and Hilbert-valued coordinate synthesis do not secretly supply (7). The new condition tests a global radial-phase growth property which those abstract negative constructions necessarily violate. Whether the complete conformal and mixed-channel identities enforce this property for actual pair sources remains a concrete unresolved question.
+
+## Completion of the probe space
+
+There is an exact weak-to-strong formulation of the missing uniformity. For any \(q\in\mathcal H\), including infinite one-field superpositions, define a locally finite scalar distribution on the source-energy axis by
+
+\[
+\mu_q(g)=\sum_E e^{-\sigma E}\langle q,V_E\rangle g(E),
+\qquad g\in C_c^\infty(\mathbb R).
+\]
+
+The sum is finite, so its definition requires no extension of a CFT correlator to infinite field labels.
+
+**Lemma.** The Hilbert-tempered phase condition is equivalent to the assertion that \(\mu_q\) extends to a tempered distribution for every \(q\in\mathcal H\). Under that assertion, no uniform bound need be stipulated separately: Baire's theorem supplies it.
+
+To prove the nontrivial direction, let \(p_m\) be the increasing Schwartz seminorm appearing in (9), now in the energy variable, and put
+
+\[
+F_{m,k}=\{q\in\mathcal H:
+|\mu_q(g)|\leq k p_m(g)
+\text{ for every }g\in C_c^\infty(\mathbb R)\}.
+\]
+
+Each \(F_{m,k}\) is closed in the Hilbert norm, because each compactly supported test involves a finite vector of coefficients. Individual temperedness for every \(q\) says that the countable union of these sets covers \(\mathcal H\). Baire gives a ball contained in some \(F_{m,k}\). Subtract the estimates for its center and a point in a smaller concentric ball, then rescale. This gives one constant \(C\) such that
+
+\[
+|\mu_q(g)|\leq C\|q\|p_m(g)
+\quad(q\in\mathcal H,\ g\in C_c^\infty).
+\]
+
+The Riesz representation theorem bounds the finite vector \(\sum_Ee^{-\sigma E}g(E)V_E\) by \(Cp_m(g)\). Density of compactly supported smooth functions in Schwartz space extends this vector map continuously to all Schwartz tests. Fourier transformation gives (7)–(8). The converse follows by applying a continuous Hilbert probe to that vector distribution.
+
+For finite-energy \(q\), the scalar distribution \(\mu_q\) is already a finite-variation measure by the original absolute OPE. This alone is insufficient: the algebraic finite-energy span is dense but is not the complete Hilbert space on which the Baire argument operates. Thus failure of the phase criterion entails at least one Hilbert probe with an untempered energy distribution, even though every finite truncation of that probe has a tempered scalar distribution.
+
+The subsequent [fixed scalar-family transfer bound](scalar-family-transfer.md) controls all descendants of any finite collection of scalar primaries after suitable radial margins. The remaining completion problem concerns the entire output Hilbert space; neither a finite set of field labels nor separate bounds for each such set supplies the necessary conclusion.

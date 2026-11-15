@@ -1,8 +1,10 @@
 # Actual pair and field domain
 
-Status: an exact finite-output estimate and a sharper source-dependent sufficient criterion, recorded 2026-11-15; not independently reviewed. The [fixed proposition](../input/108-higher-point-cft-reflection-positivity.md) and its three-insertion milestone remain unresolved. No estimate on arbitrary incoming Hilbert vectors is assumed or obtained.
+Status: an exact finite-output estimate and a sharper source-dependent sufficient criterion, recorded 2026-11-15; not independently reviewed. The [fixed proposition](../input/108-higher-point-cft-reflection-positivity.md) and its three-insertion milestone remain unresolved. No unprojected full-output operator bound is assumed or obtained here.
 
 The input is the literal axiom package fixed by the [input guide](../input/README.md), particularly the established one- and two-insertion Hilbert space from Section 3 of the locked source. The result below improves the fixed-outgoing-primary restriction in [the intertwiner note](conformal-intertwiner.md): on an actual separated geometric seed it includes the complete source descendant expansion, arbitrary source spin, and every finite outgoing descendant sector. It still does not control output energy escaping with the source cutoff.
+
+A subsequent [scalar-family estimate](scalar-family-transfer.md) controls the entire output descendant tower of any fixed scalar primary after sufficiently large outgoing damping. It proves a Hilbert–Schmidt transfer restriction by an explicit coherent frame and four-point Hilbert analyticity. This strengthens the finite-output estimate below within that scope, but supplies neither a bound uniform over primary labels nor a full spinning-family result.
 
 ## Canonical source
 
