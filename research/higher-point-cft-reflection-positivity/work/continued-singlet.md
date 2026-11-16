@@ -4,6 +4,8 @@ The analytically continued \(O(N)\) singlet algebra of generalized free scalars 
 
 This is a model exclusion, not a proof of the general proposition. The determinant calculation and the closure argument below are research derivations, not independently reviewed. The free-scalar determinant obstruction also appears explicitly in [Binder–Rychkov, arXiv:1911.07895v4, Section 7.8, equations (7.82)–(7.86)](https://arxiv.org/html/1911.07895v4#S7.SS8).
 
+The exclusion fixes the full continued equal-weight hierarchy. It does not exclude every completion of its selected four-point function. In the four-dimensional free-bilinear case, [the later block calculation](bilinear-rigidity-route.md) gives the exact selected-family range \(N\geq1\), and weighted ordinary-free fields realize every real value in that range with different higher data. [Generalized-free dilution](bilinear-charge-action.md#generalized-free-dilution) supplies further positive completions.
+
 ## Definition
 
 Fix integer \(d\geq3\) and a scalar generalized-free dimension

@@ -92,6 +92,8 @@ The choice of sign for the antisymmetric \(M\) is immaterial for the scalar proj
 
 ## Scalar lowering theorem
 
+The later [dimension-two specialization](bilinear-charge-action.md) strengthens this analysis at \(d=4,h=2\): the intrinsic rotation action also vanishes, the remaining vector is conserved, and its charge is a skew derivation determined by a commutator on the finite scalar space.
+
 Let \(H\) be a scalar primary of dimension \(h\), with \(0<h\leq d\). For every real conserved spin-two current,
 
 \[
