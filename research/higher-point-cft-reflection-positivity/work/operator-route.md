@@ -6,7 +6,7 @@ Subsequent result: the generic open-domain scalar lemma proposed near the end of
 
 ## Source and scope
 
-The governing input is [the fixed proposition](../input/108-higher-point-cft-reflection-positivity.md). The baseline used here is Section 3.1–3.2 of [Kravchuk–Qiao–Rychkov v2](../input/arxiv-2104.02090v2/source/paper2.tex), especially the source labels `OPEhilbert`, `HCFTinner`, and the discussion following them. Its Appendix B (`OShigher`) identifies the failure of independently truncated repeated OPEs to be conjugate approximants. The arguments below preserve that distinction; no multipoint Hilbert space is assumed.
+The governing input is [the fixed proposition](../input/108-higher-point-cft-reflection-positivity.md). The baseline used here is Section 3.1–3.2 of [Kravchuk–Qiao–Rychkov v2](../input/arxiv-2104.02090v2/README.md), especially the source labels `OPEhilbert`, `HCFTinner`, and the discussion following them. Its Appendix B (`OShigher`) identifies the failure of independently truncated repeated OPEs to be conjugate approximants. The arguments below preserve that distinction; no multipoint Hilbert space is assumed.
 
 ## Available Hilbert space
 

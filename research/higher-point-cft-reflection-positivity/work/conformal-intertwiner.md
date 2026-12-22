@@ -2,7 +2,7 @@
 
 Status: exact two- and three-point consequences, recorded 2026-11-15; not independently reviewed. The fixed CFT proposition remains unresolved. This note strengthens the restrictions on a conformal realization of the [semigroup construction](semigroup-seed.md), and proves that full conformal Ward identities together with cyclic three-point symmetry do not by themselves give the missing uniform incoming-energy estimate. It supplies no crossing-consistent counterexample and no full conformal realization of the negative boundary contribution.
 
-The [fixed proposition](../input/108-higher-point-cft-reflection-positivity.md) and [input guide](../input/README.md) determine the assumptions. The analytic calculations use the scalar three-point function and positive descendant modules from Section 2.3 of [the source](../input/arxiv-2104.02090v2/source/paper2.tex), together with the already derived fixed-input four-point estimate in [the conformal bound](conformal-bound.md). No extra convergence axiom is used in the consequence derived below.
+The [fixed proposition](../input/108-higher-point-cft-reflection-positivity.md) and [input guide](../input/README.md) determine the assumptions. The analytic calculations use the scalar three-point function and positive descendant modules from Section 2.3 of [the source](../input/arxiv-2104.02090v2/README.md), together with the already derived fixed-input four-point estimate in [the conformal bound](conformal-bound.md). No extra convergence axiom is used in the consequence derived below.
 
 ## Full descendant kernel
 

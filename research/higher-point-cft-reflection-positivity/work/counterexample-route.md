@@ -6,7 +6,7 @@ The later [canonical common-algebra model](canonical-algebra-model.md) realizes 
 
 ## Source boundary
 
-The target is the [fixed proposition](../input/108-higher-point-cft-reflection-positivity.md), with the exact all-point axiom system in [Kravchuk–Qiao–Rychkov, Section 2.3](../input/arxiv-2104.02090v2/source/paper2.tex). The all-point hierarchy, finite spectral multiplicity below every energy, real analyticity, and exact single-pair OPE equality are essential. An abstract nonpositive completion or a modified six-point function alone is insufficient.
+The target is the [fixed proposition](../input/108-higher-point-cft-reflection-positivity.md), with the exact all-point axiom system in [Kravchuk–Qiao–Rychkov, Section 2.3](../input/arxiv-2104.02090v2/README.md). The all-point hierarchy, finite spectral multiplicity below every energy, real analyticity, and exact single-pair OPE equality are essential. An abstract nonpositive completion or a modified six-point function alone is insufficient.
 
 ## Uniqueness of the complete hierarchy
 

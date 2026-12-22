@@ -32,7 +32,7 @@ R_0<r_1<R_1<r_2<\cdots<R_{k-1}<r_k<R_k=1.
 \tag{2}
 \]
 
-The selected pair need not contain the origin. These strict inequalities specify a nonempty open set of configurations for every word label. The locked OPE explicitly permits a center distinct from both sources, provided that they are the closest insertions to it; see equation \(\mathrm{OPEgeneral}\) and the ball condition in [the source](../input/arxiv-2104.02090v2/source/paper2.tex).
+The selected pair need not contain the origin. These strict inequalities specify a nonempty open set of configurations for every word label. The locked OPE explicitly permits a center distinct from both sources, provided that they are the closest insertions to it; see equation \(\mathrm{OPEgeneral}\) and the ball condition in [the source](../input/arxiv-2104.02090v2/README.md).
 
 Let \(u_0\) be the ordinary pair state normalized to the sphere of radius \(R_0\). Its canonical OPE about zero has finite total-energy truncations
 

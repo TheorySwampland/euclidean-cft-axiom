@@ -4,7 +4,7 @@ Status: the exponential incoming-energy bound remains unproved. This note gives 
 
 ## Scope
 
-The input is exactly Section 2.3 of the [locked Kravchuk–Qiao–Rychkov source](../input/arxiv-2104.02090v2/source/paper2.tex), with its primary, descendant, adjoint, and single-pair OPE conventions. The available Hilbert space contains the one-insertion conformal modules and the established two-insertion vectors. No stress tensor, finite partition function, higher-point positivity, or energy bound is assumed.
+The input is exactly Section 2.3 of the [locked Kravchuk–Qiao–Rychkov source](../input/arxiv-2104.02090v2/README.md), with its primary, descendant, adjoint, and single-pair OPE conventions. The available Hilbert space contains the one-insertion conformal modules and the established two-insertion vectors. No stress tensor, finite partition function, higher-point positivity, or energy bound is assumed.
 
 Write \(D\) for radial energy and fix a scalar primary \(\psi\) of dimension \(\delta\). The target from [the conformal transition estimate](conformal-bound.md) is
 

@@ -6,7 +6,7 @@ The subsequent [canonical common-algebra construction](canonical-algebra-model.m
 
 ## Source boundary
 
-The target is [the fixed proposition](../input/108-higher-point-cft-reflection-positivity.md), with authority fixed by [the input guide](../input/README.md). Section 2.3 of [the locked source](../input/arxiv-2104.02090v2/source/paper2.tex) requires the same primary and descendant OPE data in every correlator, with absolute convergence after the specified finite grouping. The source does not require bounds uniform in insertion number, a generating function for arbitrary field products, or norm convergence of repeated OPEs.
+The target is [the fixed proposition](../input/108-higher-point-cft-reflection-positivity.md), with authority fixed by [the input guide](../input/README.md). Section 2.3 of [the locked source](../input/arxiv-2104.02090v2/README.md) requires the same primary and descendant OPE data in every correlator, with absolute convergence after the specified finite grouping. The source does not require bounds uniform in insertion number, a generating function for arbitrary field products, or norm convergence of repeated OPEs.
 
 The abstract counterexamples in [the general seed construction](general-seed.md) and [the radial semigroup construction](semigroup-seed.md) already exclude an argument based only on positive coefficient matrices and scalar iterated convergence. The question here is whether associativity and access to every finite spectator word add a different mechanism.
 

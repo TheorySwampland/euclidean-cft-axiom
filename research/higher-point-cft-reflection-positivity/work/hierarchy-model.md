@@ -4,7 +4,7 @@ Status: research derivation, 2026-11-15; not independently reviewed. No complete
 
 ## Source and hypothesis boundary
 
-The authoritative input is [the fixed proposition](../input/108-higher-point-cft-reflection-positivity.md), with the source boundary fixed by [the input guide](../input/README.md). The relevant assumptions in Section 2.3 of [the locked source](../input/arxiv-2104.02090v2/source/paper2.tex) are real-analytic conformal correlators, a locally finite primary spectrum, positive primary-and-descendant two-point forms, common Hermitian three-point/OPE data, and absolute single-pair OPE convergence in the prescribed finite grouping with every spectator word.
+The authoritative input is [the fixed proposition](../input/108-higher-point-cft-reflection-positivity.md), with the source boundary fixed by [the input guide](../input/README.md). The relevant assumptions in Section 2.3 of [the locked source](../input/arxiv-2104.02090v2/README.md) are real-analytic conformal correlators, a locally finite primary spectrum, positive primary-and-descendant two-point forms, common Hermitian three-point/OPE data, and absolute single-pair OPE convergence in the prescribed finite grouping with every spectator word.
 
 The results below concern explicitly described Gaussian or auxiliary-algebra constructions. They do not assert that an arbitrary system satisfying Section 2.3 has a Wick filtration, a positive Gaussian representation, or a continuous sewing operation. No additional hypothesis is silently added to the target proposition.
 

@@ -4,7 +4,7 @@ Status: historical reduction, updated 2026-11-15. The scalar consequences of the
 
 ## Target
 
-The authoritative problem is [Physics Atlas #108](../input/108-higher-point-cft-reflection-positivity.md), with precisely the axioms of [Kravchuk–Qiao–Rychkov, Section 2.3](../input/arxiv-2104.02090v2/source/paper2.tex). Section 3 supplies positivity on arbitrary finite sums of words of length at most two. The first unknown induction step is length three.
+The authoritative problem is [Physics Atlas #108](../input/108-higher-point-cft-reflection-positivity.md), with precisely the axioms of [Kravchuk–Qiao–Rychkov, Section 2.3](../input/arxiv-2104.02090v2/README.md). Section 3 supplies positivity on arbitrary finite sums of words of length at most two. The first unknown induction step is length three.
 
 Suppose positivity is already established on every finite sum of words of length at most \(N-1\), including arbitrary field labels, components and descendants. No positive space of length-\(N\) words is assumed.
 

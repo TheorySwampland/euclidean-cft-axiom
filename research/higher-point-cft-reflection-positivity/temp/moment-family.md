@@ -1,6 +1,6 @@
 # Moment-family obstruction
 
-Status: research derivation, 2026-11-15; not independently reviewed. This is a no-go result for a specific Gaussian auxiliary-variable construction, not a proof of the fixed CFT proposition. The authoritative input is [the fixed proposition](../input/108-higher-point-cft-reflection-positivity.md); Section 2.3 of [the locked source](../input/arxiv-2104.02090v2/source/paper2.tex) supplies the relevant positivity, spectrum and OPE conditions. No external theorem about the moment problem is needed below.
+Status: research derivation, 2026-11-15; not independently reviewed. This is a no-go result for a specific Gaussian auxiliary-variable construction, not a proof of the fixed CFT proposition. The authoritative input is [the fixed proposition](../input/108-higher-point-cft-reflection-positivity.md); Section 2.3 of [the locked source](../input/arxiv-2104.02090v2/README.md) supplies the relevant positivity, spectrum and OPE conditions. No external theorem about the moment problem is needed below.
 
 ## Model
 

@@ -8,7 +8,7 @@ The later [cylinder-boundary extension](cylinder-boundary.md) proves the same ou
 
 ## Input
 
-The source is [Kravchuk–Qiao–Rychkov v2](../input/arxiv-2104.02090v2/source/paper2.tex), Section 2.3 and the four-point Hilbert-space theorem in Sections 3.1–3.2, especially the source labels `OPEgeneral`, `doublyinf`, `OPEhilbert`, and `HCFTinner`.
+The source is [Kravchuk–Qiao–Rychkov v2](../input/arxiv-2104.02090v2/README.md), Section 2.3 and the four-point Hilbert-space theorem in Sections 3.1–3.2, especially the source labels `OPEgeneral`, `doublyinf`, `OPEhilbert`, and `HCFTinner`.
 
 Let \(\mathcal H\) be the positive Hilbert space of primary and descendant one-insertion states, and let \(D\) be its radial energy operator. Choose an orthonormal homogeneous basis \(\{|A\rangle\}\), with \(D|A\rangle=E_A|A\rangle\). Every bounded energy interval contains finitely many basis states. Four-point positivity identifies two-insertion words with vectors in this same space.
 
